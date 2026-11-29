@@ -1,0 +1,17 @@
+income_group,indicator,mean,sd,reference_n,weight
+High income,ed_4hr_pct,83.441953125,4.26004737147109,320,0.25
+High income,elective_wait_weeks,8.47609375,1.7478230809956,320,-0.25
+High income,avg_length_of_stay_days,7.93640625,3.32795492156383,320,-0.25
+High income,readmission_30d_pct,13.2340625,1.68692232589226,320,-0.25
+Low income,ed_4hr_pct,67.22265625,4.15783033571428,32,0.25
+Low income,elective_wait_weeks,10.45546875,1.83748654730407,32,-0.25
+Low income,avg_length_of_stay_days,5.2109375,0.364431143830697,32,-0.25
+Low income,readmission_30d_pct,13.36796875,1.74687482530187,32,-0.25
+Lower middle income,ed_4hr_pct,73.8875,3.93098667639563,32,0.25
+Lower middle income,elective_wait_weeks,9.80703125,1.57262015606867,32,-0.25
+Lower middle income,avg_length_of_stay_days,5.24765625,0.943633257990591,32,-0.25
+Lower middle income,readmission_30d_pct,13.6109375,1.46845658638373,32,-0.25
+Upper middle income,ed_4hr_pct,80.066875,4.53049179001298,40,0.25
+Upper middle income,elective_wait_weeks,11.5975,2.09690098717131,40,-0.25
+Upper middle income,avg_length_of_stay_days,5.75,1.94046547250911,40,-0.25
+Upper middle income,readmission_30d_pct,13.083125,1.83251353593227,40,-0.25

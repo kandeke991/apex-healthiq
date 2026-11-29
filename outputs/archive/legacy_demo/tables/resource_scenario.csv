@@ -1,0 +1,3 @@
+﻿strategy,transferred_packs,purchased_packs,expired_packs,receiver_stockout_days,receiver_unfilled_packs,donor_stockout_days,donor_unfilled_packs,ending_stock_packs,fulfilled_packs,total_procurement_and_transfer_usd,discarded_pack_mass_kg
+Emergency order only,0,80,60,2,20,0,0,55,130,260,4.8
+Transfer plus smaller order,50,30,10,0,0,0,0,35,150,117.5,0.8

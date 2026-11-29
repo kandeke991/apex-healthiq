@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APEX HealthIQ · Board briefing</title>
+<style>
+:root { color-scheme: dark; font-family: "Segoe UI", Arial, sans-serif; background: #0c1423; color: #f4f7ff; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { position: sticky; top: 0; z-index: 2; display: flex; gap: 1.2rem; align-items: baseline; padding: 1rem 5vw; background: #111d30; }
+header strong { color: #ff9158; white-space: nowrap; }
+nav { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+a { color: #d8e7ff; }
+section { min-height: 88vh; scroll-margin-top: 6rem; max-width: 1320px; margin: 0 auto; padding: 4vw 5vw 1.5rem; display: grid; gap: 1.7rem; align-content: center; }
+section + section { border-top: 1px solid #354259; }
+.label { color: #ffab7d; font-weight: 700; margin: 0 0 .5rem; }
+h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.6rem); line-height: 1; letter-spacing: -.025em; }
+li, .decision { font-size: clamp(1rem, 1.5vw, 1.3rem); line-height: 1.42; margin-bottom: .55rem; }
+small, footer { color: #b8c8e0; }
+img { display: block; width: min(100%, 990px); max-height: 48vh; object-fit: contain; object-position: left center; }
+footer { font-size: .84rem; }
+@media print { :root { color: #17233b; background: #fff; } header { position: static; background: white; } nav { display: none; } section { min-height: 0; break-after: page; } small, footer { color: #263c56; } }
+</style></head><body><header><strong>APEX HealthIQ</strong><nav aria-label='Slides'><a href='#slide-1'>Board recommendation</a><a href='#slide-2'>Recovery</a><a href='#slide-3'>Staffing and resource evidence</a><a href='#slide-4'>Scenario projection</a><a href='#slide-5'>Decision</a></nav></header><main>
+<section id="slide-1">
+  <div class="copy">
+    <p class="label">Board recommendation</p>
+    <h2>Where should the next capacity investment go?</h2>
+    
+    <ul><li>Average ICU occupancy rose from 71.0% before the pandemic to 81.2% during the acute phase. <small>Measured · F-02</small></li><li>Four-hour ED performance bottomed at 63.0% in 2022 Q3. <small>Measured · F-03</small></li></ul>
+  </div>
+  <img src='figures/capacity.png' alt='Where should the next capacity investment go?'>
+  <footer>APEX HealthIQ • Data Source: 10Alytics 2026 Synthetic Scenario (2018–2024) — Simulated figures for analytical evaluation.</footer>
+</section>
+<section id="slide-2">
+  <div class="copy">
+    <p class="label">Recovery</p>
+    <h2>The elective backlog persisted</h2>
+    
+    <ul><li>Elective waits averaged 9.5 weeks in 2019 and 17.8 in 2021. In 2024, 32 of 32 countries were still above their own 2019 level. <small>Measured · F-05</small></li><li>The UK&#x27;s 2024 elective wait was 15.4 weeks, 7.6 weeks above its 2019 annual baseline. <small>Measured · F-08</small></li></ul>
+  </div>
+  <img src='figures/elective_recovery.png' alt='The elective backlog persisted'>
+  <footer>APEX HealthIQ • Data Source: 10Alytics 2026 Synthetic Scenario (2018–2024) — Simulated figures for analytical evaluation.</footer>
+</section>
+<section id="slide-3">
+  <div class="copy">
+    <p class="label">Staffing and resource evidence</p>
+    <h2>Workforce pressure deserves a closer look</h2>
+    
+    <ul><li>Across 1,484 region-surveys, vacancy and burnout were positively associated (Pearson 0.58, Spearman 0.60). <small>Measured · F-13</small></li><li>A one-percentage-point higher vacancy rate was associated with +0.06 weeks of elective wait after adjustment (95% CI -0.03 to +0.14). <small>Model estimate · F-28</small></li><li>A doubling of spending had an inconclusive adjusted association with elective waits (95% CI -1.56 to +4.92). <small>Model estimate · F-29</small></li></ul>
+  </div>
+  <img src='figures/workforce.png' alt='Workforce pressure deserves a closer look'>
+  <footer>APEX HealthIQ • Data Source: 10Alytics 2026 Synthetic Scenario (2018–2024) — Simulated figures for analytical evaluation.</footer>
+</section>
+<section id="slide-4">
+  <div class="copy">
+    <p class="label">Scenario projection</p>
+    <h2>A supply transfer can be tested</h2>
+    
+    <ul><li>The transfer scenario reduced the receiving hospital&#x27;s stockout days from 2 to 0. <small>Scenario projection · F-21</small></li><li>Expired packs fell from 60 to 10 and purchased packs fell from 80 to 30 in the transfer scenario. <small>Scenario projection · F-22</small></li><li>Modeled discarded pack mass fell from 4.8 to 0.8 kg. <small>Scenario projection · F-23</small></li></ul>
+  </div>
+  <img src='figures/resource_scenario.png' alt='A supply transfer can be tested'>
+  <footer>APEX HealthIQ • Data Source: 10Alytics 2026 Synthetic Scenario (2018–2024) — Simulated figures for analytical evaluation.</footer>
+</section>
+<section id="slide-5">
+  <div class="copy">
+    <p class="label">Decision</p>
+    <h2>Start with a targeted operational review</h2>
+    <p class='decision'>Prioritize regional capacity reviews where emergency access and elective waits remain below or behind their own baseline. Confirm the staffing bottleneck with local operating data before committing capital, and pilot a controlled stock-transfer workflow with the procurement and clinical safety teams.</p>
+    <ul><li>The validation-selected last observed quarter forecast had a held-out 2024 MAE of 1.09 weeks. <small>Model estimate · F-34</small></li><li>The 2024 mean length of stay scales to 696 bed-days per 100 stays as a standardized resource-pressure proxy. <small>Measured · F-36</small></li></ul>
+  </div>
+  
+  <footer>APEX HealthIQ • Data Source: 10Alytics 2026 Synthetic Scenario (2018–2024) — Simulated figures for analytical evaluation.</footer>
+</section></main></body></html>

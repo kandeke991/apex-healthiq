@@ -1,0 +1,385 @@
+﻿iso3,country_name,pandemic_phase,surge_observations,valid_observations,threshold_pct,surge_proportion
+AUS,Australia,Acute Pandemic,4,48,80,0.0833333333333333
+AUS,Australia,Post-Pandemic,9,64,80,0.140625
+AUS,Australia,Pre-Pandemic,7,72,80,0.0972222222222222
+AUS,Australia,Recovery,21,40,80,0.525
+AUT,Austria,Acute Pandemic,43,48,80,0.895833333333333
+AUT,Austria,Post-Pandemic,0,64,80,0
+AUT,Austria,Pre-Pandemic,0,72,80,0
+AUT,Austria,Recovery,3,40,80,0.075
+BRA,Brazil,Acute Pandemic,21,24,80,0.875
+BRA,Brazil,Post-Pandemic,15,32,80,0.46875
+BRA,Brazil,Pre-Pandemic,11,36,80,0.305555555555556
+BRA,Brazil,Recovery,12,20,80,0.6
+CAN,Canada,Acute Pandemic,38,48,80,0.791666666666667
+CAN,Canada,Post-Pandemic,1,64,80,0.015625
+CAN,Canada,Pre-Pandemic,0,72,80,0
+CAN,Canada,Recovery,5,40,80,0.125
+CHE,Switzerland,Acute Pandemic,29,48,80,0.604166666666667
+CHE,Switzerland,Post-Pandemic,0,64,80,0
+CHE,Switzerland,Pre-Pandemic,0,72,80,0
+CHE,Switzerland,Recovery,0,40,80,0
+CHN,China,Acute Pandemic,0,24,80,0
+CHN,China,Post-Pandemic,0,32,80,0
+CHN,China,Pre-Pandemic,0,36,80,0
+CHN,China,Recovery,9,20,80,0.45
+DEU,Germany,Acute Pandemic,47,48,80,0.979166666666667
+DEU,Germany,Post-Pandemic,4,64,80,0.0625
+DEU,Germany,Pre-Pandemic,9,72,80,0.125
+DEU,Germany,Recovery,11,40,80,0.275
+DNK,Denmark,Acute Pandemic,46,48,80,0.958333333333333
+DNK,Denmark,Post-Pandemic,8,64,80,0.125
+DNK,Denmark,Pre-Pandemic,17,72,80,0.236111111111111
+DNK,Denmark,Recovery,14,40,80,0.35
+EGY,Egypt,Acute Pandemic,2,24,80,0.0833333333333333
+EGY,Egypt,Post-Pandemic,0,32,80,0
+EGY,Egypt,Pre-Pandemic,0,36,80,0
+EGY,Egypt,Recovery,0,20,80,0
+ESP,Spain,Acute Pandemic,48,48,80,1
+ESP,Spain,Post-Pandemic,43,64,80,0.671875
+ESP,Spain,Pre-Pandemic,49,72,80,0.680555555555556
+ESP,Spain,Recovery,36,40,80,0.9
+ETH,Ethiopia,Acute Pandemic,21,24,80,0.875
+ETH,Ethiopia,Post-Pandemic,0,32,80,0
+ETH,Ethiopia,Pre-Pandemic,0,36,80,0
+ETH,Ethiopia,Recovery,1,20,80,0.05
+FIN,Finland,Acute Pandemic,38,48,80,0.791666666666667
+FIN,Finland,Post-Pandemic,8,64,80,0.125
+FIN,Finland,Pre-Pandemic,12,72,80,0.166666666666667
+FIN,Finland,Recovery,15,40,80,0.375
+FRA,France,Acute Pandemic,46,48,80,0.958333333333333
+FRA,France,Post-Pandemic,9,64,80,0.140625
+FRA,France,Pre-Pandemic,18,72,80,0.25
+FRA,France,Recovery,22,40,80,0.55
+GBR,United Kingdom,Acute Pandemic,72,72,80,1
+GBR,United Kingdom,Post-Pandemic,48,96,80,0.5
+GBR,United Kingdom,Pre-Pandemic,65,108,80,0.601851851851852
+GBR,United Kingdom,Recovery,55,60,80,0.916666666666667
+IND,India,Acute Pandemic,15,24,80,0.625
+IND,India,Post-Pandemic,0,32,80,0
+IND,India,Pre-Pandemic,0,36,80,0
+IND,India,Recovery,1,20,80,0.05
+IRL,Ireland,Acute Pandemic,24,48,80,0.5
+IRL,Ireland,Post-Pandemic,0,64,80,0
+IRL,Ireland,Pre-Pandemic,0,72,80,0
+IRL,Ireland,Recovery,1,40,80,0.025
+ITA,Italy,Acute Pandemic,41,48,80,0.854166666666667
+ITA,Italy,Post-Pandemic,7,64,80,0.109375
+ITA,Italy,Pre-Pandemic,10,72,80,0.138888888888889
+ITA,Italy,Recovery,13,40,80,0.325
+JPN,Japan,Acute Pandemic,0,48,80,0
+JPN,Japan,Post-Pandemic,0,64,80,0
+JPN,Japan,Pre-Pandemic,0,72,80,0
+JPN,Japan,Recovery,2,40,80,0.05
+KEN,Kenya,Acute Pandemic,23,24,80,0.958333333333333
+KEN,Kenya,Post-Pandemic,0,32,80,0
+KEN,Kenya,Pre-Pandemic,0,36,80,0
+KEN,Kenya,Recovery,0,20,80,0
+KOR,South Korea,Acute Pandemic,34,48,80,0.708333333333333
+KOR,South Korea,Post-Pandemic,19,64,80,0.296875
+KOR,South Korea,Pre-Pandemic,17,72,80,0.236111111111111
+KOR,South Korea,Recovery,40,40,80,1
+MEX,Mexico,Acute Pandemic,9,24,80,0.375
+MEX,Mexico,Post-Pandemic,0,32,80,0
+MEX,Mexico,Pre-Pandemic,0,36,80,0
+MEX,Mexico,Recovery,0,20,80,0
+MWI,Malawi,Acute Pandemic,0,24,80,0
+MWI,Malawi,Post-Pandemic,0,32,80,0
+MWI,Malawi,Pre-Pandemic,0,36,80,0
+MWI,Malawi,Recovery,0,20,80,0
+NGA,Nigeria,Acute Pandemic,17,24,80,0.708333333333333
+NGA,Nigeria,Post-Pandemic,0,32,80,0
+NGA,Nigeria,Pre-Pandemic,0,36,80,0
+NGA,Nigeria,Recovery,0,20,80,0
+NLD,Netherlands,Acute Pandemic,42,48,80,0.875
+NLD,Netherlands,Post-Pandemic,0,64,80,0
+NLD,Netherlands,Pre-Pandemic,0,72,80,0
+NLD,Netherlands,Recovery,4,40,80,0.1
+NOR,Norway,Acute Pandemic,2,48,80,0.0416666666666667
+NOR,Norway,Post-Pandemic,1,64,80,0.015625
+NOR,Norway,Pre-Pandemic,0,72,80,0
+NOR,Norway,Recovery,21,40,80,0.525
+NZL,New Zealand,Acute Pandemic,12,48,80,0.25
+NZL,New Zealand,Post-Pandemic,9,64,80,0.140625
+NZL,New Zealand,Pre-Pandemic,5,72,80,0.0694444444444444
+NZL,New Zealand,Recovery,25,40,80,0.625
+RWA,Rwanda,Acute Pandemic,3,24,80,0.125
+RWA,Rwanda,Post-Pandemic,0,32,80,0
+RWA,Rwanda,Pre-Pandemic,0,36,80,0
+RWA,Rwanda,Recovery,0,20,80,0
+SWE,Sweden,Acute Pandemic,44,48,80,0.916666666666667
+SWE,Sweden,Post-Pandemic,5,64,80,0.078125
+SWE,Sweden,Pre-Pandemic,5,72,80,0.0694444444444444
+SWE,Sweden,Recovery,7,40,80,0.175
+TUR,Türkiye,Acute Pandemic,24,24,80,1
+TUR,Türkiye,Post-Pandemic,0,32,80,0
+TUR,Türkiye,Pre-Pandemic,3,36,80,0.0833333333333333
+TUR,Türkiye,Recovery,3,20,80,0.15
+UGA,Uganda,Acute Pandemic,4,24,80,0.166666666666667
+UGA,Uganda,Post-Pandemic,0,32,80,0
+UGA,Uganda,Pre-Pandemic,0,36,80,0
+UGA,Uganda,Recovery,0,20,80,0
+USA,United States,Acute Pandemic,39,72,80,0.541666666666667
+USA,United States,Post-Pandemic,1,96,80,0.0104166666666667
+USA,United States,Pre-Pandemic,0,108,80,0
+USA,United States,Recovery,0,60,80,0
+ZAF,South Africa,Acute Pandemic,20,24,80,0.833333333333333
+ZAF,South Africa,Post-Pandemic,1,32,80,0.03125
+ZAF,South Africa,Pre-Pandemic,3,36,80,0.0833333333333333
+ZAF,South Africa,Recovery,3,20,80,0.15
+AUS,Australia,Acute Pandemic,0,48,85,0
+AUS,Australia,Post-Pandemic,0,64,85,0
+AUS,Australia,Pre-Pandemic,0,72,85,0
+AUS,Australia,Recovery,2,40,85,0.05
+AUT,Austria,Acute Pandemic,28,48,85,0.583333333333333
+AUT,Austria,Post-Pandemic,0,64,85,0
+AUT,Austria,Pre-Pandemic,0,72,85,0
+AUT,Austria,Recovery,0,40,85,0
+BRA,Brazil,Acute Pandemic,13,24,85,0.541666666666667
+BRA,Brazil,Post-Pandemic,0,32,85,0
+BRA,Brazil,Pre-Pandemic,2,36,85,0.0555555555555556
+BRA,Brazil,Recovery,1,20,85,0.05
+CAN,Canada,Acute Pandemic,15,48,85,0.3125
+CAN,Canada,Post-Pandemic,0,64,85,0
+CAN,Canada,Pre-Pandemic,0,72,85,0
+CAN,Canada,Recovery,0,40,85,0
+CHE,Switzerland,Acute Pandemic,4,48,85,0.0833333333333333
+CHE,Switzerland,Post-Pandemic,0,64,85,0
+CHE,Switzerland,Pre-Pandemic,0,72,85,0
+CHE,Switzerland,Recovery,0,40,85,0
+CHN,China,Acute Pandemic,0,24,85,0
+CHN,China,Post-Pandemic,0,32,85,0
+CHN,China,Pre-Pandemic,0,36,85,0
+CHN,China,Recovery,1,20,85,0.05
+DEU,Germany,Acute Pandemic,36,48,85,0.75
+DEU,Germany,Post-Pandemic,0,64,85,0
+DEU,Germany,Pre-Pandemic,0,72,85,0
+DEU,Germany,Recovery,1,40,85,0.025
+DNK,Denmark,Acute Pandemic,34,48,85,0.708333333333333
+DNK,Denmark,Post-Pandemic,0,64,85,0
+DNK,Denmark,Pre-Pandemic,1,72,85,0.0138888888888889
+DNK,Denmark,Recovery,0,40,85,0
+EGY,Egypt,Acute Pandemic,0,24,85,0
+EGY,Egypt,Post-Pandemic,0,32,85,0
+EGY,Egypt,Pre-Pandemic,0,36,85,0
+EGY,Egypt,Recovery,0,20,85,0
+ESP,Spain,Acute Pandemic,48,48,85,1
+ESP,Spain,Post-Pandemic,5,64,85,0.078125
+ESP,Spain,Pre-Pandemic,8,72,85,0.111111111111111
+ESP,Spain,Recovery,14,40,85,0.35
+ETH,Ethiopia,Acute Pandemic,13,24,85,0.541666666666667
+ETH,Ethiopia,Post-Pandemic,0,32,85,0
+ETH,Ethiopia,Pre-Pandemic,0,36,85,0
+ETH,Ethiopia,Recovery,0,20,85,0
+FIN,Finland,Acute Pandemic,15,48,85,0.3125
+FIN,Finland,Post-Pandemic,0,64,85,0
+FIN,Finland,Pre-Pandemic,0,72,85,0
+FIN,Finland,Recovery,1,40,85,0.025
+FRA,France,Acute Pandemic,34,48,85,0.708333333333333
+FRA,France,Post-Pandemic,0,64,85,0
+FRA,France,Pre-Pandemic,1,72,85,0.0138888888888889
+FRA,France,Recovery,2,40,85,0.05
+GBR,United Kingdom,Acute Pandemic,69,72,85,0.958333333333333
+GBR,United Kingdom,Post-Pandemic,2,96,85,0.0208333333333333
+GBR,United Kingdom,Pre-Pandemic,9,108,85,0.0833333333333333
+GBR,United Kingdom,Recovery,16,60,85,0.266666666666667
+IND,India,Acute Pandemic,6,24,85,0.25
+IND,India,Post-Pandemic,0,32,85,0
+IND,India,Pre-Pandemic,0,36,85,0
+IND,India,Recovery,0,20,85,0
+IRL,Ireland,Acute Pandemic,4,48,85,0.0833333333333333
+IRL,Ireland,Post-Pandemic,0,64,85,0
+IRL,Ireland,Pre-Pandemic,0,72,85,0
+IRL,Ireland,Recovery,0,40,85,0
+ITA,Italy,Acute Pandemic,19,48,85,0.395833333333333
+ITA,Italy,Post-Pandemic,0,64,85,0
+ITA,Italy,Pre-Pandemic,0,72,85,0
+ITA,Italy,Recovery,0,40,85,0
+JPN,Japan,Acute Pandemic,0,48,85,0
+JPN,Japan,Post-Pandemic,0,64,85,0
+JPN,Japan,Pre-Pandemic,0,72,85,0
+JPN,Japan,Recovery,0,40,85,0
+KEN,Kenya,Acute Pandemic,14,24,85,0.583333333333333
+KEN,Kenya,Post-Pandemic,0,32,85,0
+KEN,Kenya,Pre-Pandemic,0,36,85,0
+KEN,Kenya,Recovery,0,20,85,0
+KOR,South Korea,Acute Pandemic,7,48,85,0.145833333333333
+KOR,South Korea,Post-Pandemic,3,64,85,0.046875
+KOR,South Korea,Pre-Pandemic,0,72,85,0
+KOR,South Korea,Recovery,32,40,85,0.8
+MEX,Mexico,Acute Pandemic,1,24,85,0.0416666666666667
+MEX,Mexico,Post-Pandemic,0,32,85,0
+MEX,Mexico,Pre-Pandemic,0,36,85,0
+MEX,Mexico,Recovery,0,20,85,0
+MWI,Malawi,Acute Pandemic,0,24,85,0
+MWI,Malawi,Post-Pandemic,0,32,85,0
+MWI,Malawi,Pre-Pandemic,0,36,85,0
+MWI,Malawi,Recovery,0,20,85,0
+NGA,Nigeria,Acute Pandemic,12,24,85,0.5
+NGA,Nigeria,Post-Pandemic,0,32,85,0
+NGA,Nigeria,Pre-Pandemic,0,36,85,0
+NGA,Nigeria,Recovery,0,20,85,0
+NLD,Netherlands,Acute Pandemic,29,48,85,0.604166666666667
+NLD,Netherlands,Post-Pandemic,0,64,85,0
+NLD,Netherlands,Pre-Pandemic,0,72,85,0
+NLD,Netherlands,Recovery,0,40,85,0
+NOR,Norway,Acute Pandemic,0,48,85,0
+NOR,Norway,Post-Pandemic,0,64,85,0
+NOR,Norway,Pre-Pandemic,0,72,85,0
+NOR,Norway,Recovery,3,40,85,0.075
+NZL,New Zealand,Acute Pandemic,1,48,85,0.0208333333333333
+NZL,New Zealand,Post-Pandemic,0,64,85,0
+NZL,New Zealand,Pre-Pandemic,0,72,85,0
+NZL,New Zealand,Recovery,5,40,85,0.125
+RWA,Rwanda,Acute Pandemic,0,24,85,0
+RWA,Rwanda,Post-Pandemic,0,32,85,0
+RWA,Rwanda,Pre-Pandemic,0,36,85,0
+RWA,Rwanda,Recovery,0,20,85,0
+SWE,Sweden,Acute Pandemic,19,48,85,0.395833333333333
+SWE,Sweden,Post-Pandemic,0,64,85,0
+SWE,Sweden,Pre-Pandemic,0,72,85,0
+SWE,Sweden,Recovery,0,40,85,0
+TUR,Türkiye,Acute Pandemic,10,24,85,0.416666666666667
+TUR,Türkiye,Post-Pandemic,0,32,85,0
+TUR,Türkiye,Pre-Pandemic,0,36,85,0
+TUR,Türkiye,Recovery,0,20,85,0
+UGA,Uganda,Acute Pandemic,0,24,85,0
+UGA,Uganda,Post-Pandemic,0,32,85,0
+UGA,Uganda,Pre-Pandemic,0,36,85,0
+UGA,Uganda,Recovery,0,20,85,0
+USA,United States,Acute Pandemic,8,72,85,0.111111111111111
+USA,United States,Post-Pandemic,0,96,85,0
+USA,United States,Pre-Pandemic,0,108,85,0
+USA,United States,Recovery,0,60,85,0
+ZAF,South Africa,Acute Pandemic,13,24,85,0.541666666666667
+ZAF,South Africa,Post-Pandemic,0,32,85,0
+ZAF,South Africa,Pre-Pandemic,0,36,85,0
+ZAF,South Africa,Recovery,0,20,85,0
+AUS,Australia,Acute Pandemic,0,48,90,0
+AUS,Australia,Post-Pandemic,0,64,90,0
+AUS,Australia,Pre-Pandemic,0,72,90,0
+AUS,Australia,Recovery,0,40,90,0
+AUT,Austria,Acute Pandemic,2,48,90,0.0416666666666667
+AUT,Austria,Post-Pandemic,0,64,90,0
+AUT,Austria,Pre-Pandemic,0,72,90,0
+AUT,Austria,Recovery,0,40,90,0
+BRA,Brazil,Acute Pandemic,0,24,90,0
+BRA,Brazil,Post-Pandemic,0,32,90,0
+BRA,Brazil,Pre-Pandemic,0,36,90,0
+BRA,Brazil,Recovery,0,20,90,0
+CAN,Canada,Acute Pandemic,2,48,90,0.0416666666666667
+CAN,Canada,Post-Pandemic,0,64,90,0
+CAN,Canada,Pre-Pandemic,0,72,90,0
+CAN,Canada,Recovery,0,40,90,0
+CHE,Switzerland,Acute Pandemic,0,48,90,0
+CHE,Switzerland,Post-Pandemic,0,64,90,0
+CHE,Switzerland,Pre-Pandemic,0,72,90,0
+CHE,Switzerland,Recovery,0,40,90,0
+CHN,China,Acute Pandemic,0,24,90,0
+CHN,China,Post-Pandemic,0,32,90,0
+CHN,China,Pre-Pandemic,0,36,90,0
+CHN,China,Recovery,0,20,90,0
+DEU,Germany,Acute Pandemic,12,48,90,0.25
+DEU,Germany,Post-Pandemic,0,64,90,0
+DEU,Germany,Pre-Pandemic,0,72,90,0
+DEU,Germany,Recovery,0,40,90,0
+DNK,Denmark,Acute Pandemic,5,48,90,0.104166666666667
+DNK,Denmark,Post-Pandemic,0,64,90,0
+DNK,Denmark,Pre-Pandemic,0,72,90,0
+DNK,Denmark,Recovery,0,40,90,0
+EGY,Egypt,Acute Pandemic,0,24,90,0
+EGY,Egypt,Post-Pandemic,0,32,90,0
+EGY,Egypt,Pre-Pandemic,0,36,90,0
+EGY,Egypt,Recovery,0,20,90,0
+ESP,Spain,Acute Pandemic,32,48,90,0.666666666666667
+ESP,Spain,Post-Pandemic,0,64,90,0
+ESP,Spain,Pre-Pandemic,0,72,90,0
+ESP,Spain,Recovery,0,40,90,0
+ETH,Ethiopia,Acute Pandemic,5,24,90,0.208333333333333
+ETH,Ethiopia,Post-Pandemic,0,32,90,0
+ETH,Ethiopia,Pre-Pandemic,0,36,90,0
+ETH,Ethiopia,Recovery,0,20,90,0
+FIN,Finland,Acute Pandemic,0,48,90,0
+FIN,Finland,Post-Pandemic,0,64,90,0
+FIN,Finland,Pre-Pandemic,0,72,90,0
+FIN,Finland,Recovery,0,40,90,0
+FRA,France,Acute Pandemic,9,48,90,0.1875
+FRA,France,Post-Pandemic,0,64,90,0
+FRA,France,Pre-Pandemic,0,72,90,0
+FRA,France,Recovery,0,40,90,0
+GBR,United Kingdom,Acute Pandemic,30,72,90,0.416666666666667
+GBR,United Kingdom,Post-Pandemic,0,96,90,0
+GBR,United Kingdom,Pre-Pandemic,0,108,90,0
+GBR,United Kingdom,Recovery,1,60,90,0.0166666666666667
+IND,India,Acute Pandemic,0,24,90,0
+IND,India,Post-Pandemic,0,32,90,0
+IND,India,Pre-Pandemic,0,36,90,0
+IND,India,Recovery,0,20,90,0
+IRL,Ireland,Acute Pandemic,0,48,90,0
+IRL,Ireland,Post-Pandemic,0,64,90,0
+IRL,Ireland,Pre-Pandemic,0,72,90,0
+IRL,Ireland,Recovery,0,40,90,0
+ITA,Italy,Acute Pandemic,0,48,90,0
+ITA,Italy,Post-Pandemic,0,64,90,0
+ITA,Italy,Pre-Pandemic,0,72,90,0
+ITA,Italy,Recovery,0,40,90,0
+JPN,Japan,Acute Pandemic,0,48,90,0
+JPN,Japan,Post-Pandemic,0,64,90,0
+JPN,Japan,Pre-Pandemic,0,72,90,0
+JPN,Japan,Recovery,0,40,90,0
+KEN,Kenya,Acute Pandemic,1,24,90,0.0416666666666667
+KEN,Kenya,Post-Pandemic,0,32,90,0
+KEN,Kenya,Pre-Pandemic,0,36,90,0
+KEN,Kenya,Recovery,0,20,90,0
+KOR,South Korea,Acute Pandemic,0,48,90,0
+KOR,South Korea,Post-Pandemic,0,64,90,0
+KOR,South Korea,Pre-Pandemic,0,72,90,0
+KOR,South Korea,Recovery,8,40,90,0.2
+MEX,Mexico,Acute Pandemic,0,24,90,0
+MEX,Mexico,Post-Pandemic,0,32,90,0
+MEX,Mexico,Pre-Pandemic,0,36,90,0
+MEX,Mexico,Recovery,0,20,90,0
+MWI,Malawi,Acute Pandemic,0,24,90,0
+MWI,Malawi,Post-Pandemic,0,32,90,0
+MWI,Malawi,Pre-Pandemic,0,36,90,0
+MWI,Malawi,Recovery,0,20,90,0
+NGA,Nigeria,Acute Pandemic,3,24,90,0.125
+NGA,Nigeria,Post-Pandemic,0,32,90,0
+NGA,Nigeria,Pre-Pandemic,0,36,90,0
+NGA,Nigeria,Recovery,0,20,90,0
+NLD,Netherlands,Acute Pandemic,10,48,90,0.208333333333333
+NLD,Netherlands,Post-Pandemic,0,64,90,0
+NLD,Netherlands,Pre-Pandemic,0,72,90,0
+NLD,Netherlands,Recovery,0,40,90,0
+NOR,Norway,Acute Pandemic,0,48,90,0
+NOR,Norway,Post-Pandemic,0,64,90,0
+NOR,Norway,Pre-Pandemic,0,72,90,0
+NOR,Norway,Recovery,0,40,90,0
+NZL,New Zealand,Acute Pandemic,0,48,90,0
+NZL,New Zealand,Post-Pandemic,0,64,90,0
+NZL,New Zealand,Pre-Pandemic,0,72,90,0
+NZL,New Zealand,Recovery,0,40,90,0
+RWA,Rwanda,Acute Pandemic,0,24,90,0
+RWA,Rwanda,Post-Pandemic,0,32,90,0
+RWA,Rwanda,Pre-Pandemic,0,36,90,0
+RWA,Rwanda,Recovery,0,20,90,0
+SWE,Sweden,Acute Pandemic,0,48,90,0
+SWE,Sweden,Post-Pandemic,0,64,90,0
+SWE,Sweden,Pre-Pandemic,0,72,90,0
+SWE,Sweden,Recovery,0,40,90,0
+TUR,Türkiye,Acute Pandemic,0,24,90,0
+TUR,Türkiye,Post-Pandemic,0,32,90,0
+TUR,Türkiye,Pre-Pandemic,0,36,90,0
+TUR,Türkiye,Recovery,0,20,90,0
+UGA,Uganda,Acute Pandemic,0,24,90,0
+UGA,Uganda,Post-Pandemic,0,32,90,0
+UGA,Uganda,Pre-Pandemic,0,36,90,0
+UGA,Uganda,Recovery,0,20,90,0
+USA,United States,Acute Pandemic,0,72,90,0
+USA,United States,Post-Pandemic,0,96,90,0
+USA,United States,Pre-Pandemic,0,108,90,0
+USA,United States,Recovery,0,60,90,0
+ZAF,South Africa,Acute Pandemic,2,24,90,0.0833333333333333
+ZAF,South Africa,Post-Pandemic,0,32,90,0
+ZAF,South Africa,Pre-Pandemic,0,36,90,0
+ZAF,South Africa,Recovery,0,20,90,0

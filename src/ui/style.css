@@ -1,0 +1,191 @@
+/* Shared component style. Streamlit data-testid selectors scope overrides to framework elements. */
+:root {
+  --apex-shadow: 0 10px 35px rgba(17, 24, 39, .05);
+  --apex-radius: 18px;
+  --apex-orange-dark: #a83d00;
+  --apex-muted-on-slate: #5d6b80;
+  --apex-warm: #fff2e8;
+  --apex-border-hover: color-mix(in srgb, var(--apex-orange) 43%, var(--apex-border));
+  --apex-nav-shadow: 0 6px 16px rgba(17, 24, 39, .11), 0 2px 5px rgba(17, 24, 39, .06);
+  --apex-font: "Aptos", "Segoe UI", system-ui, sans-serif;
+}
+.stApp { color: var(--apex-charcoal); background: var(--apex-slate); }
+.stApp, .stApp p, .stApp h1, .stApp h2, .stApp h3, .stApp button { font-family: var(--apex-font); }
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stMainMenu"], [data-testid="stToolbarActions"], [data-testid="stAppDeployButton"],
+[data-testid="stDecoration"], [data-testid="stStatusWidget"] { display: none; }
+.stApp:has(.st-key-welcome_hero) :is([data-testid="stSidebar"], [data-testid="stExpandSidebarButton"], [data-testid="stSidebarCollapsedControl"]) {
+  display: none;
+}
+[data-testid="stMainBlockContainer"] { max-width: 1510px; padding: 2.7rem 2.5rem 1rem; }
+[data-testid="stSidebar"] {
+  border-right: 1px solid var(--apex-border);
+  background: var(--apex-white);
+}
+[data-testid="stSidebar"][aria-expanded="true"] { width: 263px; min-width: 263px; }
+[data-testid="stSidebarContent"] { width: 100%; }
+[data-testid="stSidebarUserContent"] { padding: 2rem .95rem 1rem; }
+[data-testid="stSidebarUserContent"] [data-testid="stVerticalBlock"] { gap: .18rem; }
+.apex-sidebar-brand { display: flex; align-items: center; gap: .65rem; margin: 0 .3rem .9rem; }
+.apex-brand-symbol {
+  width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center;
+  color: var(--apex-orange); background: var(--apex-charcoal); font-weight: 850; font-size: 20px;
+}
+.apex-brand-title { font-size: 16px; line-height: 1.2; font-weight: 800; }
+.apex-brand-subtitle { color: var(--apex-muted); font-size: 11px; line-height: 1.35; }
+.apex-nav-heading {
+  margin: .8rem 0 .22rem .55rem; font-size: 10px; letter-spacing: .105em;
+  color: var(--apex-muted); font-weight: 800;
+}
+[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"] {
+  position: relative;
+  border: 1px solid transparent; border-radius: 10px; min-height: 38px; padding: .4rem .6rem;
+  transition: background-color 180ms ease, border-color 220ms ease, box-shadow 250ms ease, transform 250ms ease;
+}
+[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"] p { font-size: .875rem; white-space: normal; line-height: 1.35; }
+[data-testid="stSidebar"] .st-key-active_navigation [data-testid="stPageLink-NavLink"],
+[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"][aria-current="page"] {
+  color: var(--apex-orange-dark);
+  background: linear-gradient(var(--apex-white), var(--apex-warm));
+  border-color: #ffd5b7;
+  box-shadow: inset 3px 0 var(--apex-orange), var(--apex-nav-shadow);
+  font-weight: 750;
+}
+[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"]:focus-visible {
+  outline: 2px solid var(--apex-orange-dark);
+  outline-offset: 2px;
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-testid="stSidebar"] [data-testid="stPageLink"]:hover [data-testid="stPageLink-NavLink"] {
+    border-color: var(--apex-border-hover);
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-testid="stSidebar"] [data-testid="stPageLink"]:hover [data-testid="stPageLink-NavLink"] {
+    z-index: 1;
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: var(--apex-nav-shadow);
+  }
+  [data-testid="stSidebar"] .st-key-active_navigation [data-testid="stPageLink"]:hover [data-testid="stPageLink-NavLink"],
+  [data-testid="stSidebar"] [data-testid="stPageLink"]:hover [data-testid="stPageLink-NavLink"][aria-current="page"] {
+    box-shadow: inset 3px 0 var(--apex-orange), var(--apex-nav-shadow);
+  }
+  [data-testid="stSidebar"] [data-testid="stPageLink"]:hover [data-testid="stPageLink-NavLink"]:active {
+    transform: scale(.99);
+  }
+}
+.apex-eyebrow {
+  color: var(--apex-orange-dark); font-size: .76rem; line-height: 1.3;
+  margin: 0; letter-spacing: .11em; text-transform: uppercase; font-weight: 800;
+}
+.stApp p.apex-intro { color: var(--apex-muted-on-slate); max-width: 68ch; margin: 0 0 .65rem; line-height: 1.55; }
+.stApp h1 { letter-spacing: -.045em; font-size: clamp(2.15rem, 3.5vw, 3.45rem); padding: .08em 0; }
+.stApp h2 { letter-spacing: -.03em; font-size: 1.45rem; padding: .24em 0; }
+.stApp h3 { letter-spacing: -.02em; font-size: 1.13rem; padding: .14em 0; }
+.st-key-welcome_hero, .st-key-workspace_pending {
+  background: var(--apex-white); border: 1px solid var(--apex-border);
+  border-radius: 23px; padding: clamp(1.25rem, 3.1vw, 3rem); box-shadow: var(--apex-shadow);
+}
+.st-key-welcome_hero [data-testid="stHorizontalBlock"] { align-items: center; }
+.apex-product { font-size: 1.1rem; font-weight: 750; color: var(--apex-charcoal); margin: 1.05rem 0 .4rem; }
+.st-key-welcome_hero .apex-hero-title {
+  padding: 0; margin: 0; font-size: clamp(2.75rem, 5.25vw, 5.45rem);
+  color: var(--apex-charcoal); font-weight: 850; line-height: .99; letter-spacing: -.063em; text-wrap: balance;
+}
+.st-key-welcome_hero .apex-hero-title span { color: #b74000; }
+.stApp p.apex-hero-subtitle { font-size: 1.1rem; font-weight: 750; line-height: 1.4; margin: 1rem 0 .4rem; }
+.stApp p.apex-hero-description { color: var(--apex-muted); max-width: 50ch; margin: 0 0 .9rem; line-height: 1.55; }
+.st-key-hero_art {
+  background: radial-gradient(circle at 50% 55%, #fff2e8 0 55%, #fff 55.2%);
+  border-radius: 22px; justify-items: center; overflow: hidden;
+}
+.st-key-hero_art [data-testid="stImage"] img { object-fit: contain; max-height: 410px; mix-blend-mode: multiply; }
+.st-key-enter_platform { max-width: 15rem; }
+.st-key-enter_platform [data-testid="stPageLink-NavLink"] {
+  justify-content: center; padding: .63rem .85rem; border-radius: 9px;
+  font-weight: 750; min-height: 43px; transition: background-color 140ms ease;
+  background: var(--apex-orange); color: var(--apex-charcoal);
+}
+.st-key-enter_platform [data-testid="stPageLink-NavLink"]:hover { background: #ff8531; }
+.apex-card-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; margin-bottom: .45rem; }
+.apex-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.apex-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.apex-grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.apex-card-grid, [class*="st-key-card_slot_"] { margin-block-start: .625rem; }
+.apex-card {
+  min-height: 102px; padding: 1rem; background: var(--apex-white);
+  border: 1px solid var(--apex-border); border-radius: 14px; box-shadow: var(--apex-shadow);
+  min-width: 0; overflow-wrap: anywhere;
+}
+.apex-card-slot { display: flex; min-width: 0; }
+.apex-card-slot > .apex-card { flex: 1; }
+
+/* The slot keeps its layout and hover area as the card surface moves. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :is(.apex-card-slot, [class*="st-key-card_slot_"]):not(:is(.apex-card-slot, [class*="st-key-card_slot_"]) *) {
+    position: relative;
+
+    & > .apex-card,
+    & > [data-testid="stLayoutWrapper"] > :is([data-testid="stVerticalBlock"], [data-testid="stExpander"]) {
+      transition: transform 280ms ease, box-shadow 280ms ease, border-color 280ms ease;
+    }
+
+    & > [data-testid="stLayoutWrapper"] > [data-testid="stExpander"] {
+      border-color: var(--apex-border);
+
+      & > details { border-color: inherit; }
+    }
+
+    &:hover:not(:has(details[open])) {
+      z-index: 1;
+
+      & > .apex-card,
+      & > [data-testid="stLayoutWrapper"] > :is([data-testid="stVerticalBlock"], [data-testid="stExpander"]) {
+        transform: translateY(-7px) scale(1.02);
+        box-shadow: 0 14px 30px rgba(17, 24, 39, .13), 0 3px 8px rgba(17, 24, 39, .06);
+        border-color: var(--apex-border-hover);
+      }
+    }
+  }
+}
+.apex-card-value { font-size: clamp(1.45rem, 2.5vw, 2.05rem); line-height: 1.1; font-weight: 820; letter-spacing: -.04em; }
+.apex-card-label { font-size: .85rem; line-height: 1.35; margin-top: .4rem; font-weight: 700; }
+.apex-card-note { color: var(--apex-muted); font-size: .72rem; line-height: 1.3; margin-top: .4rem; }
+.apex-disclosure {
+  padding: .85rem 1rem; border: 1px solid var(--apex-border); border-left: 3px solid var(--apex-orange);
+  background: #fff; border-radius: 9px; color: var(--apex-muted); line-height: 1.45; font-size: .87rem;
+}
+[class*="st-key-panel_"], [data-testid="stVerticalBlockBorderWrapper"] {
+  background: var(--apex-white); border-radius: var(--apex-radius);
+}
+.st-key-panel_global_map .choroplethlayer { transition: opacity 140ms ease; }
+[data-testid="stExpander"] { background: var(--apex-white); border-radius: .65rem; }
+[data-testid="stExpander"] summary { font-weight: 650; }
+[data-testid="stCaptionContainer"] { opacity: 1; }
+[data-testid="stCaptionContainer"] p { color: var(--apex-muted-on-slate); }
+.st-key-source_footer { margin-top: .6rem; border-top: 1px solid #dbe2eb; padding-top: .85rem; }
+.st-key-source_footer p { font-size: .75rem; }
+.stApp [role="tab"][aria-selected="true"], .stApp [data-testid="stMarkdownContainer"] a {
+  color: var(--apex-orange-dark);
+}
+.stApp :is(button, a, summary, input, [tabindex]):focus-visible {
+  outline: 2px solid #a83d00;
+  outline-offset: 2px;
+}
+.st-key-panel_board_briefing { border-top: 3px solid var(--apex-orange); }
+@media (max-width: 1100px) {
+  [data-testid="stMainBlockContainer"] { padding-inline: 1.6rem; }
+  .apex-grid-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  [data-testid="stMainBlockContainer"] { padding: 3.3rem .95rem 1rem; }
+  .apex-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-key-welcome_hero .apex-hero-title { font-size: clamp(2.6rem, 10vw, 4.25rem); }
+  .st-key-hero_art [data-testid="stImage"] img { max-height: 250px; }
+}
+@media (max-width: 360px) {
+  .apex-card-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stApp * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,6 @@
+﻿signal,period,quarters_from_icu_peak,frequency
+ICU occupancy peak,2021 Q1,0,Quarterly
+ED four-hour trough,2022 Q3,6,Quarterly
+Burnout survey peak,2022 Q4,7,Annual Q4
+Vacancy survey peak,2022 Q4,7,Annual Q4
+Elective wait peak,2021 Q3,2,Quarterly

@@ -1,0 +1,13 @@
+﻿index,peer,alternate_weights,spearman_rho,n
+strain,All countries,Access focused,0.947947214076,32
+strain,All countries,Balanced,0.983870967742,32
+recovery,All countries,Access focused,0.969208211144,32
+recovery,All countries,Balanced,0.989002932551,32
+efficiency,High income,Access focused,0.982456140351,19
+efficiency,Low income,Access focused,0.4,4
+efficiency,Lower middle income,Access focused,0.8,4
+efficiency,Upper middle income,Access focused,1,5
+efficiency,High income,Balanced,0.978947368421,19
+efficiency,Low income,Balanced,0.8,4
+efficiency,Lower middle income,Balanced,1,4
+efficiency,Upper middle income,Balanced,1,5

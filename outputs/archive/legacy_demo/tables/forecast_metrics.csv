@@ -1,0 +1,7 @@
+﻿split,model,mae_weeks,rmse_weeks,bias_actual_minus_forecast_weeks,n,selected_on_validation
+Validation,Last observed quarter,1.20294811321,1.57410876251,-0.319693396226,848,True
+Validation,Trailing four-quarter mean,1.32765330189,1.73956838675,-1.00383254717,848,False
+Validation,Ridge with lagged signals,1.20902504465,1.55478769377,0.0748114592859,848,False
+Test,Last observed quarter,1.09375,1.4417175619,-0.238797169811,848,True
+Test,Trailing four-quarter mean,1.04372051887,1.35558087137,-0.661291273585,848,False
+Test,Ridge with lagged signals,1.10774010099,1.43380813843,-0.0574932153366,848,False

@@ -1,0 +1,889 @@
+metric,split,model,scope,group,n,mae,rmse,bias_actual_minus_prediction
+elective_wait_weeks,Validation,Last observation,Overall,All,848,1.20294811320755,1.57410876251497,-0.319693396226415
+elective_wait_weeks,Validation,Last observation,Income group,High income,640,1.15046875,1.50749689054406,-0.31953125
+elective_wait_weeks,Validation,Last observation,Income group,Low income,64,1.359375,1.751695607119,-0.26875
+elective_wait_weeks,Validation,Last observation,Income group,Lower middle income,64,1.1609375,1.48413484899452,-0.2703125
+elective_wait_weeks,Validation,Last observation,Income group,Upper middle income,80,1.53125,1.96662782447519,-0.40125
+elective_wait_weeks,Validation,Last observation,Country,AUS,32,1.303125,1.67117099663679,-0.653125
+elective_wait_weeks,Validation,Last observation,Country,AUT,32,0.99375,1.18822346383161,-0.0624999999999999
+elective_wait_weeks,Validation,Last observation,Country,BRA,16,1.9375,2.38065117142348,-0.2
+elective_wait_weeks,Validation,Last observation,Country,CAN,32,1.0875,1.35277492584687,-0.4625
+elective_wait_weeks,Validation,Last observation,Country,CHE,32,1.571875,1.90189050683787,-0.571875
+elective_wait_weeks,Validation,Last observation,Country,CHN,16,1.1125,1.42565774293833,-0.45
+elective_wait_weeks,Validation,Last observation,Country,DEU,32,0.509375,0.620735450896757,-0.0906250000000001
+elective_wait_weeks,Validation,Last observation,Country,DNK,32,0.559375,0.717417242614087,-0.128125
+elective_wait_weeks,Validation,Last observation,Country,EGY,16,0.668750000000001,0.825000000000001,-0.20625
+elective_wait_weeks,Validation,Last observation,Country,ESP,32,1.278125,1.87308235270102,-0.446875
+elective_wait_weeks,Validation,Last observation,Country,ETH,16,1.225,1.57361049818562,-0.4625
+elective_wait_weeks,Validation,Last observation,Country,FIN,32,0.75625,0.959166304662544,-0.125
+elective_wait_weeks,Validation,Last observation,Country,FRA,32,1.91875,2.21655701483179,-1.0625
+elective_wait_weeks,Validation,Last observation,Country,GBR,48,1.37083333333333,1.67082813798028,0.0958333333333333
+elective_wait_weeks,Validation,Last observation,Country,IND,16,1.2625,1.69336942218761,-0.5375
+elective_wait_weeks,Validation,Last observation,Country,IRL,32,1.01875,1.2737739202857,-0.2125
+elective_wait_weeks,Validation,Last observation,Country,ITA,32,1.8625,2.16766002869454,-0.3
+elective_wait_weeks,Validation,Last observation,Country,JPN,32,1.41875,1.75570498660794,-0.46875
+elective_wait_weeks,Validation,Last observation,Country,KEN,16,1.45,1.73241161390704,-0.225
+elective_wait_weeks,Validation,Last observation,Country,KOR,32,1.453125,1.95280247337,-0.571875
+elective_wait_weeks,Validation,Last observation,Country,MEX,16,0.975,1.31956432203966,-0.5
+elective_wait_weeks,Validation,Last observation,Country,MWI,16,1.575,2.01928205063087,-0.1375
+elective_wait_weeks,Validation,Last observation,Country,NGA,16,1.2625,1.50374532418226,-0.1125
+elective_wait_weeks,Validation,Last observation,Country,NLD,32,1.453125,1.79626348289999,-0.534375
+elective_wait_weeks,Validation,Last observation,Country,NOR,32,0.659375,0.84354164094015,-0.121875
+elective_wait_weeks,Validation,Last observation,Country,NZL,32,0.965625,1.19255503017681,-0.353125
+elective_wait_weeks,Validation,Last observation,Country,RWA,16,1.11875,1.43853223808158,-0.14375
+elective_wait_weeks,Validation,Last observation,Country,SWE,32,0.925,1.14209237805004,-0.11875
+elective_wait_weeks,Validation,Last observation,Country,TUR,16,1.81875,2.1772976369803,-0.23125
+elective_wait_weeks,Validation,Last observation,Country,UGA,16,1.51875,1.91066088042855,-0.33125
+elective_wait_weeks,Validation,Last observation,Country,USA,48,0.8125,0.996033801300605,-0.166666666666667
+elective_wait_weeks,Validation,Last observation,Country,ZAF,16,1.8125,2.27073776557312,-0.625
+elective_wait_weeks,Validation,Ridge,Overall,All,848,1.20902504464678,1.55478769377126,0.0748114592859481
+elective_wait_weeks,Validation,Ridge,Income group,High income,640,1.12780547526698,1.47585636432261,-7.7353869493435e-05
+elective_wait_weeks,Validation,Ridge,Income group,Low income,64,1.59570764683287,1.92736664668781,0.738040326966521
+elective_wait_weeks,Validation,Ridge,Income group,Lower middle income,64,1.26798854520622,1.53244446598464,0.207300898571409
+elective_wait_weeks,Validation,Ridge,Income group,Upper middle income,80,1.50226471748874,1.82984915773993,0.0373473189566535
+elective_wait_weeks,Validation,Ridge,Country,AUS,32,1.26045701146557,1.52519240094989,-0.161470159621733
+elective_wait_weeks,Validation,Ridge,Country,AUT,32,1.19829699255697,1.4823909719185,0.952475597411502
+elective_wait_weeks,Validation,Ridge,Country,BRA,16,1.9384336547229,2.25870193758143,0.320862101620973
+elective_wait_weeks,Validation,Ridge,Country,CAN,32,1.10457083518969,1.32904007055332,-0.533806140634541
+elective_wait_weeks,Validation,Ridge,Country,CHE,32,1.43603957004847,1.77375234049788,0.140973676374281
+elective_wait_weeks,Validation,Ridge,Country,CHN,16,1.10178956160161,1.31548980482771,-0.228822337868763
+elective_wait_weeks,Validation,Ridge,Country,DEU,32,0.562520499692032,0.709356363717964,0.123214074760542
+elective_wait_weeks,Validation,Ridge,Country,DNK,32,0.513873758493366,0.692218143000905,-0.171861511581518
+elective_wait_weeks,Validation,Ridge,Country,EGY,16,0.995676689178591,1.19959994754162,0.819500763546463
+elective_wait_weeks,Validation,Ridge,Country,ESP,32,1.26151498380385,1.85706541730771,-0.439314086635563
+elective_wait_weeks,Validation,Ridge,Country,ETH,16,1.29233359653539,1.55648073309202,0.0171786647423411
+elective_wait_weeks,Validation,Ridge,Country,FIN,32,0.826683267819544,1.04624555904483,-0.409046707515892
+elective_wait_weeks,Validation,Ridge,Country,FRA,32,1.45648262018557,1.82283645154976,-0.0520090955971286
+elective_wait_weeks,Validation,Ridge,Country,GBR,48,1.31168836383052,1.60704577216206,0.143018280002521
+elective_wait_weeks,Validation,Ridge,Country,IND,16,1.2651039190697,1.54597532231733,0.1100394400014
+elective_wait_weeks,Validation,Ridge,Country,IRL,32,1.09691707853762,1.49003543857257,0.630244994205504
+elective_wait_weeks,Validation,Ridge,Country,ITA,32,1.66052122189936,1.9604901609471,0.166318526198781
+elective_wait_weeks,Validation,Ridge,Country,JPN,32,1.25836991278043,1.56640630958331,-0.0227318278595419
+elective_wait_weeks,Validation,Ridge,Country,KEN,16,1.46293652640091,1.76154619603369,-0.175414187393463
+elective_wait_weeks,Validation,Ridge,Country,KOR,32,1.50591529581909,1.95862725944422,-0.594141901036122
+elective_wait_weeks,Validation,Ridge,Country,MEX,16,0.986202497937627,1.19001961519057,0.185428402760184
+elective_wait_weeks,Validation,Ridge,Country,MWI,16,2.14111700216552,2.40185195227575,1.33190278196728
+elective_wait_weeks,Validation,Ridge,Country,NGA,16,1.34823704617568,1.56889114765526,0.0750775781312359
+elective_wait_weeks,Validation,Ridge,Country,NLD,32,1.41506004470584,1.77862789203837,0.57950138950858
+elective_wait_weeks,Validation,Ridge,Country,NOR,32,0.673395734841664,0.861282815970186,0.190964883655961
+elective_wait_weeks,Validation,Ridge,Country,NZL,32,1.18861744290591,1.47199268708811,-0.857826367237868
+elective_wait_weeks,Validation,Ridge,Country,RWA,16,1.41538681201508,1.65710498874893,0.841464497655741
+elective_wait_weeks,Validation,Ridge,Country,SWE,32,0.911813654643815,1.20642116415549,0.321161288646245
+elective_wait_weeks,Validation,Ridge,Country,TUR,16,1.81337523873108,2.16069388966249,0.0323928838963862
+elective_wait_weeks,Validation,Ridge,Country,UGA,16,1.53399317661551,1.98026431220291,0.761615363500719
+elective_wait_weeks,Validation,Ridge,Country,USA,48,0.838351356136706,1.00776415262406,-0.0524807536234263
+elective_wait_weeks,Validation,Ridge,Country,ZAF,16,1.67152263445049,1.95569605552726,-0.123124455625513
+elective_wait_weeks,Validation,Random forest,Overall,All,848,1.14787022176935,1.48058750545239,-0.0964566437497516
+elective_wait_weeks,Validation,Random forest,Income group,High income,640,1.11263515095675,1.44354646314353,-0.134829216543499
+elective_wait_weeks,Validation,Random forest,Income group,Low income,64,1.21820017973024,1.512869797024,0.110139319562623
+elective_wait_weeks,Validation,Random forest,Income group,Lower middle income,64,1.12196688620853,1.3944113365884,-0.235295249105101
+elective_wait_weeks,Validation,Random forest,Income group,Upper middle income,80,1.39420949035014,1.78312638393408,0.156318052234605
+elective_wait_weeks,Validation,Random forest,Country,AUS,32,1.24041753754658,1.52110158643728,-0.334453249889108
+elective_wait_weeks,Validation,Random forest,Country,AUT,32,1.02532044960037,1.25740709751778,0.528442716606865
+elective_wait_weeks,Validation,Random forest,Country,BRA,16,1.87571093288857,2.20755393561599,0.55152850311391
+elective_wait_weeks,Validation,Random forest,Country,CAN,32,1.12998921936708,1.41167961836749,-0.586076434112502
+elective_wait_weeks,Validation,Random forest,Country,CHE,32,1.50589861283653,1.79112810537884,0.0916274487380028
+elective_wait_weeks,Validation,Random forest,Country,CHN,16,0.805649193196629,0.971510883506307,-0.286050051476845
+elective_wait_weeks,Validation,Random forest,Country,DEU,32,0.477681222144441,0.590642178363852,-0.0738343635084069
+elective_wait_weeks,Validation,Random forest,Country,DNK,32,0.480965903700808,0.629708020651125,-0.295848601177949
+elective_wait_weeks,Validation,Random forest,Country,EGY,16,0.689514990977772,0.88115509239594,-0.477571028012777
+elective_wait_weeks,Validation,Random forest,Country,ESP,32,1.47128091558717,1.91306054649538,-0.727551748044531
+elective_wait_weeks,Validation,Random forest,Country,ETH,16,1.09537824000311,1.37240489351728,0.0430465080703932
+elective_wait_weeks,Validation,Random forest,Country,FIN,32,0.812994165245939,1.00855160268495,-0.410160407289191
+elective_wait_weeks,Validation,Random forest,Country,FRA,32,1.49151340676546,1.93641830204901,-0.0216101028113366
+elective_wait_weeks,Validation,Random forest,Country,GBR,48,1.29735014584089,1.62615623539905,0.518878561050542
+elective_wait_weeks,Validation,Random forest,Country,IND,16,1.05151828414868,1.28862185517405,-0.053454555464966
+elective_wait_weeks,Validation,Random forest,Country,IRL,32,1.04030726811428,1.39186139781756,0.515272854133474
+elective_wait_weeks,Validation,Random forest,Country,ITA,32,1.54194949132678,1.7735082252028,0.14964192691908
+elective_wait_weeks,Validation,Random forest,Country,JPN,32,1.27474787372452,1.54652908944748,0.0172032568973517
+elective_wait_weeks,Validation,Random forest,Country,KEN,16,1.482082049192,1.74220345597695,-0.179838910895694
+elective_wait_weeks,Validation,Random forest,Country,KOR,32,1.44217346814194,1.90459509814742,-0.61633030311631
+elective_wait_weeks,Validation,Random forest,Country,MEX,16,0.815268580726591,1.06817411529883,-0.0252542046805919
+elective_wait_weeks,Validation,Random forest,Country,MWI,16,1.27753355468515,1.5581184338469,0.362673165754123
+elective_wait_weeks,Validation,Random forest,Country,NGA,16,1.26475222051566,1.51831434094508,-0.230316502046966
+elective_wait_weeks,Validation,Random forest,Country,NLD,32,1.38517669599281,1.77297906986474,0.559303504975994
+elective_wait_weeks,Validation,Random forest,Country,NOR,32,0.76361969614988,0.865913080643981,-0.424981253737418
+elective_wait_weeks,Validation,Random forest,Country,NZL,32,1.10732579785802,1.34532453110769,-0.923369621959106
+elective_wait_weeks,Validation,Random forest,Country,RWA,16,1.23079865004458,1.41934929858137,-0.261796562799989
+elective_wait_weeks,Validation,Random forest,Country,SWE,32,0.774799295245959,1.02089039392543,-0.146137196683408
+elective_wait_weeks,Validation,Random forest,Country,TUR,16,1.56802588314548,2.01484238577506,0.172957535817581
+elective_wait_weeks,Validation,Random forest,Country,UGA,16,1.2690902741881,1.68205808875991,0.296634167225965
+elective_wait_weeks,Validation,Random forest,Country,USA,48,0.893677854016747,1.03113101785075,-0.517360398924857
+elective_wait_weeks,Validation,Random forest,Country,ZAF,16,1.90639286179344,2.20906879699889,0.368408478398968
+elective_wait_weeks,Validation,Gradient boosting,Overall,All,848,1.14190434653516,1.4786293919405,-0.104408939272984
+elective_wait_weeks,Validation,Gradient boosting,Income group,High income,640,1.09194164605274,1.42745173039184,-0.165218902149098
+elective_wait_weeks,Validation,Gradient boosting,Income group,Low income,64,1.3256221708228,1.6405413064169,0.132728825780433
+elective_wait_weeks,Validation,Gradient boosting,Income group,Lower middle income,64,1.1297068514769,1.40351976310708,-0.0843446391375547
+elective_wait_weeks,Validation,Gradient boosting,Income group,Upper middle income,80,1.40438968701101,1.77350313525137,0.176309111584846
+elective_wait_weeks,Validation,Gradient boosting,Country,AUS,32,1.23707822854008,1.55633094797061,-0.591006557174547
+elective_wait_weeks,Validation,Gradient boosting,Country,AUT,32,0.990714673546599,1.2051236535109,0.305284589968241
+elective_wait_weeks,Validation,Gradient boosting,Country,BRA,16,1.88458284461002,2.21217520229553,0.594909713153868
+elective_wait_weeks,Validation,Gradient boosting,Country,CAN,32,1.06589807665728,1.33911515415688,-0.415177404346664
+elective_wait_weeks,Validation,Gradient boosting,Country,CHE,32,1.42804088164002,1.70875862735872,-0.292880693398765
+elective_wait_weeks,Validation,Gradient boosting,Country,CHN,16,0.891287461325503,1.13092662599809,-0.320378055633077
+elective_wait_weeks,Validation,Gradient boosting,Country,DEU,32,0.493562392594041,0.599227340904814,-0.0149310395533926
+elective_wait_weeks,Validation,Gradient boosting,Country,DNK,32,0.504436851305997,0.715698994104687,-0.317303314649615
+elective_wait_weeks,Validation,Gradient boosting,Country,EGY,16,0.727884168592086,0.920047563886015,-0.354057149321775
+elective_wait_weeks,Validation,Gradient boosting,Country,ESP,32,1.24793867689776,1.79802459751847,-0.435605657346681
+elective_wait_weeks,Validation,Gradient boosting,Country,ETH,16,1.20590454386857,1.47313414996563,0.213012986089917
+elective_wait_weeks,Validation,Gradient boosting,Country,FIN,32,0.878770444871965,1.04217807192358,-0.541734320903504
+elective_wait_weeks,Validation,Gradient boosting,Country,FRA,32,1.46472504916018,1.87884979938666,0.143483033998269
+elective_wait_weeks,Validation,Gradient boosting,Country,GBR,48,1.25292670636093,1.59206887332802,0.379592749102927
+elective_wait_weeks,Validation,Gradient boosting,Country,IND,16,1.08810082723938,1.368693806879,-0.0628793572379008
+elective_wait_weeks,Validation,Gradient boosting,Country,IRL,32,0.958948759634306,1.24086263588765,0.103245971750686
+elective_wait_weeks,Validation,Gradient boosting,Country,ITA,32,1.5903679179407,1.85852335152347,0.297916207006195
+elective_wait_weeks,Validation,Gradient boosting,Country,JPN,32,1.34538458702722,1.65228653197504,-0.226034884590187
+elective_wait_weeks,Validation,Gradient boosting,Country,KEN,16,1.44320886954072,1.73308111813956,0.111312707059617
+elective_wait_weeks,Validation,Gradient boosting,Country,KOR,32,1.49003735089845,1.94580626345904,-0.672821086572999
+elective_wait_weeks,Validation,Gradient boosting,Country,MEX,16,0.844097621818428,1.11863437228715,-0.162778311256696
+elective_wait_weeks,Validation,Gradient boosting,Country,MWI,16,1.50339323695552,1.8349778387131,0.422326633071583
+elective_wait_weeks,Validation,Gradient boosting,Country,NGA,16,1.25963354053541,1.46836319855656,-0.0317547570501596
+elective_wait_weeks,Validation,Gradient boosting,Country,NLD,32,1.33403335560822,1.72527166267713,0.400873927339043
+elective_wait_weeks,Validation,Gradient boosting,Country,NOR,32,0.746710066604493,0.882307749078731,-0.311787286381905
+elective_wait_weeks,Validation,Gradient boosting,Country,NZL,32,1.09622916429858,1.3576702062829,-0.847701826126829
+elective_wait_weeks,Validation,Gradient boosting,Country,RWA,16,1.24533944706783,1.5086996639156,-0.248269938771629
+elective_wait_weeks,Validation,Gradient boosting,Country,SWE,32,0.840802175163963,1.0651789903034,0.0231484494897717
+elective_wait_weeks,Validation,Gradient boosting,Country,TUR,16,1.60909747980819,2.05072363950981,0.147251862796483
+elective_wait_weeks,Validation,Gradient boosting,Country,UGA,16,1.34785145539927,1.71815614656469,0.143845622731862
+elective_wait_weeks,Validation,Gradient boosting,Country,USA,48,0.830509472749073,0.965885065293056,-0.320490183428972
+elective_wait_weeks,Validation,Gradient boosting,Country,ZAF,16,1.79288302749293,2.02411521168702,0.62254034886365
+elective_wait_weeks,Test,Last observation,Overall,All,848,1.09375,1.44171756190382,-0.238797169811321
+elective_wait_weeks,Test,Last observation,Income group,High income,640,1.0075,1.31508079599696,-0.21
+elective_wait_weeks,Test,Last observation,Income group,Low income,64,1.21875,1.49174813557785,-0.3375
+elective_wait_weeks,Test,Last observation,Income group,Lower middle income,64,1.259375,1.78867968065833,-0.196875
+elective_wait_weeks,Test,Last observation,Income group,Upper middle income,80,1.55125,1.96402011191332,-0.42375
+elective_wait_weeks,Test,Last observation,Country,AUS,32,0.934375,1.17911513432743,-0.271875
+elective_wait_weeks,Test,Last observation,Country,AUT,32,1.140625,1.39452052691956,-0.228125
+elective_wait_weeks,Test,Last observation,Country,BRA,16,1.21875,1.61187003198149,-0.14375
+elective_wait_weeks,Test,Last observation,Country,CAN,32,1.065625,1.32770949382762,-0.209375
+elective_wait_weeks,Test,Last observation,Country,CHE,32,1.003125,1.29578644073782,-0.096875
+elective_wait_weeks,Test,Last observation,Country,CHN,16,1.05625,1.23718430316586,-0.39375
+elective_wait_weeks,Test,Last observation,Country,DEU,32,0.671875,0.788788628214175,-0.00937499999999991
+elective_wait_weeks,Test,Last observation,Country,DNK,32,0.840625,0.988527945988377,-0.00312500000000002
+elective_wait_weeks,Test,Last observation,Country,EGY,16,0.64375,0.724137417898012,-0.15625
+elective_wait_weeks,Test,Last observation,Country,ESP,32,0.83125,1.01919085553198,-0.15
+elective_wait_weeks,Test,Last observation,Country,ETH,16,1.11875,1.31124940419434,-0.34375
+elective_wait_weeks,Test,Last observation,Country,FIN,32,0.628125,0.899131525417722,0.015625
+elective_wait_weeks,Test,Last observation,Country,FRA,32,1.615625,2.06314383890217,-0.690625
+elective_wait_weeks,Test,Last observation,Country,GBR,48,1.35625,1.6530905399685,-0.235416666666667
+elective_wait_weeks,Test,Last observation,Country,IND,16,1.09375,1.53887133965124,-0.39375
+elective_wait_weeks,Test,Last observation,Country,IRL,32,1.05625,1.37772457334549,-0.45
+elective_wait_weeks,Test,Last observation,Country,ITA,32,1.634375,2.05357919253191,-0.403125
+elective_wait_weeks,Test,Last observation,Country,JPN,32,0.9125,1.11018016555873,-0.0625
+elective_wait_weeks,Test,Last observation,Country,KEN,16,1.21875,1.42762915352692,-0.20625
+elective_wait_weeks,Test,Last observation,Country,KOR,32,1.028125,1.31065346297181,-0.065625
+elective_wait_weeks,Test,Last observation,Country,MEX,16,1,1.24398553046247,-0.1125
+elective_wait_weeks,Test,Last observation,Country,MWI,16,1.78125,2.06291662458763,-0.85625
+elective_wait_weeks,Test,Last observation,Country,NGA,16,2.08125,2.80479500142167,-0.03125
+elective_wait_weeks,Test,Last observation,Country,NLD,32,1.10625,1.45301410867204,-0.5375
+elective_wait_weeks,Test,Last observation,Country,NOR,32,0.74375,0.94505290857179,-0.11875
+elective_wait_weeks,Test,Last observation,Country,NZL,32,0.70625,0.893728146585974,-0.05
+elective_wait_weeks,Test,Last observation,Country,RWA,16,0.7375,0.897217922246318,-0.15
+elective_wait_weeks,Test,Last observation,Country,SWE,32,1.01875,1.31315459866689,-0.125
+elective_wait_weeks,Test,Last observation,Country,TUR,16,1.80625,2.09329286054293,-0.64375
+elective_wait_weeks,Test,Last observation,Country,UGA,16,1.2375,1.45645116636295,0
+elective_wait_weeks,Test,Last observation,Country,USA,48,0.785416666666667,0.97178958627884,-0.260416666666667
+elective_wait_weeks,Test,Last observation,Country,ZAF,16,2.675,3.03788577797125,-0.825
+elective_wait_weeks,Test,Ridge,Overall,All,848,1.10774010098611,1.43380813843241,-0.0574932153365503
+elective_wait_weeks,Test,Ridge,Income group,High income,640,1.02156981420703,1.30247407037582,-0.0838854843741207
+elective_wait_weeks,Test,Ridge,Income group,Low income,64,1.22866888970458,1.48550478773101,0.325418214042967
+elective_wait_weeks,Test,Ridge,Income group,Lower middle income,64,1.30955974758351,1.81782730158965,0.0634445212130004
+elective_wait_weeks,Test,Ridge,Income group,Upper middle income,80,1.53890364696609,1.95219239697813,-0.249434395779241
+elective_wait_weeks,Test,Ridge,Country,AUS,32,0.892459339416666,1.10572546082092,-0.0127049376893796
+elective_wait_weeks,Test,Ridge,Country,AUT,32,1.21801869811708,1.46546953157448,0.518547391242006
+elective_wait_weeks,Test,Ridge,Country,BRA,16,1.19040365826037,1.57718616060766,0.151111993452419
+elective_wait_weeks,Test,Ridge,Country,CAN,32,1.06144823128896,1.39387133351979,-0.567489744388794
+elective_wait_weeks,Test,Ridge,Country,CHE,32,0.91156191366816,1.26680919623925,0.321495049452258
+elective_wait_weeks,Test,Ridge,Country,CHN,16,0.972305879741728,1.14460553390683,-0.142644804292936
+elective_wait_weeks,Test,Ridge,Country,DEU,32,0.72171351841399,0.839442500985563,-0.038641267430526
+elective_wait_weeks,Test,Ridge,Country,DNK,32,0.950096048964992,1.11778991051922,-0.238214099546219
+elective_wait_weeks,Test,Ridge,Country,EGY,16,0.679182505517919,0.916453404328972,0.604567991265709
+elective_wait_weeks,Test,Ridge,Country,ESP,32,0.885455669280859,1.11936353026038,-0.451995163975231
+elective_wait_weeks,Test,Ridge,Country,ETH,16,1.09086982541097,1.25619738162781,-0.162778236684667
+elective_wait_weeks,Test,Ridge,Country,FIN,32,0.792297677664301,1.0217080942402,-0.492026009388313
+elective_wait_weeks,Test,Ridge,Country,FRA,32,1.55048975370444,1.9693598498682,-0.214946921302979
+elective_wait_weeks,Test,Ridge,Country,GBR,48,1.31094465184038,1.59200719460685,-0.295275360876213
+elective_wait_weeks,Test,Ridge,Country,IND,16,1.20496400666317,1.58852375031582,0.0985864368858881
+elective_wait_weeks,Test,Ridge,Country,IRL,32,1.04243918910548,1.24948542997238,0.205175761861085
+elective_wait_weeks,Test,Ridge,Country,ITA,32,1.53865679781942,1.95358709331253,-0.153888134755601
+elective_wait_weeks,Test,Ridge,Country,JPN,32,0.848075425270535,1.07879606250587,0.295950570879678
+elective_wait_weeks,Test,Ridge,Country,KEN,16,1.26529590691548,1.45953214278244,-0.401525345192966
+elective_wait_weeks,Test,Ridge,Country,KOR,32,1.09916781716416,1.33825626312505,-0.117427777902002
+elective_wait_weeks,Test,Ridge,Country,MEX,16,1.03626252823896,1.28818216923872,0.289484107302827
+elective_wait_weeks,Test,Ridge,Country,MWI,16,1.60401735965417,1.86629644970423,0.247591099147012
+elective_wait_weeks,Test,Ridge,Country,NGA,16,2.08879657123749,2.77929051561368,-0.0478509981066297
+elective_wait_weeks,Test,Ridge,Country,NLD,32,1.16151968635809,1.35801092773238,0.252225900910012
+elective_wait_weeks,Test,Ridge,Country,NOR,32,0.809407199217623,1.02434101046624,0.345216213273542
+elective_wait_weeks,Test,Ridge,Country,NZL,32,0.78213981940754,0.969497545632681,-0.490334510807025
+elective_wait_weeks,Test,Ridge,Country,RWA,16,0.910397283933197,1.00703493783387,0.515335242808698
+elective_wait_weeks,Test,Ridge,Country,SWE,32,1.04384590455725,1.25017966672132,0.128358019270978
+elective_wait_weeks,Test,Ridge,Country,TUR,16,1.8259420216415,2.12884769403492,-0.885220447029259
+elective_wait_weeks,Test,Ridge,Country,UGA,16,1.30939108981998,1.6588201324079,0.701524750900823
+elective_wait_weeks,Test,Ridge,Country,USA,48,0.770791077973689,0.949028544516084,-0.349397990581057
+elective_wait_weeks,Test,Ridge,Country,ZAF,16,2.66960414694789,3.01101842490066,-0.659902828329256
+elective_wait_weeks,Test,Random forest,Overall,All,848,1.09859027537599,1.41253119497757,-0.368570569154796
+elective_wait_weeks,Test,Random forest,Income group,High income,640,1.0257560786041,1.29463683623556,-0.368555929737716
+elective_wait_weeks,Test,Random forest,Income group,Low income,64,1.15066068404319,1.46384809241462,-0.428080510334907
+elective_wait_weeks,Test,Random forest,Income group,Lower middle income,64,1.37320946430731,1.86900796338088,-0.421391747827017
+elective_wait_weeks,Test,Random forest,Income group,Upper middle income,80,1.41991217147228,1.79779878966933,-0.278822788609573
+elective_wait_weeks,Test,Random forest,Country,AUS,32,0.902620425064539,1.17397980333337,-0.513931666409013
+elective_wait_weeks,Test,Random forest,Country,AUT,32,1.15107627648861,1.38668312857233,-0.125965319843023
+elective_wait_weeks,Test,Random forest,Country,BRA,16,1.16930567220807,1.50518901012828,0.262991452250029
+elective_wait_weeks,Test,Random forest,Country,CAN,32,1.11841208216403,1.41153998744368,-0.793164782142917
+elective_wait_weeks,Test,Random forest,Country,CHE,32,1.01353549950971,1.28876036633029,-0.181730388418066
+elective_wait_weeks,Test,Random forest,Country,CHN,16,1.00686552922995,1.26801047557121,-0.492888746042755
+elective_wait_weeks,Test,Random forest,Country,DEU,32,0.678997812561787,0.821063496982381,-0.305944547745157
+elective_wait_weeks,Test,Random forest,Country,DNK,32,0.836089583784218,1.0029906502903,-0.339249337862941
+elective_wait_weeks,Test,Random forest,Country,EGY,16,0.820605161579649,0.979966296510262,-0.776274774187146
+elective_wait_weeks,Test,Random forest,Country,ESP,32,1.11406425306207,1.43318837945188,-0.786994096651542
+elective_wait_weeks,Test,Random forest,Country,ETH,16,0.967306400895787,1.27973186257565,-0.553427785844763
+elective_wait_weeks,Test,Random forest,Country,FIN,32,0.765098447906672,0.994039758054327,-0.475309230189632
+elective_wait_weeks,Test,Random forest,Country,FRA,32,1.49740366342763,1.88966032485927,-0.378509912286922
+elective_wait_weeks,Test,Random forest,Country,GBR,48,1.24515785424386,1.4762217510132,0.105244588731654
+elective_wait_weeks,Test,Random forest,Country,IND,16,1.04302009868393,1.41337514234897,-0.0685337527581581
+elective_wait_weeks,Test,Random forest,Country,IRL,32,0.975137911705457,1.21335289726572,-0.188558029917666
+elective_wait_weeks,Test,Random forest,Country,ITA,32,1.56026331815356,1.92908925029507,-0.293607245807966
+elective_wait_weeks,Test,Random forest,Country,JPN,32,0.831682040580926,0.980823268170551,-0.233284644468822
+elective_wait_weeks,Test,Random forest,Country,KEN,16,1.53134047030341,1.74307100033856,-0.530318106313251
+elective_wait_weeks,Test,Random forest,Country,KOR,32,1.04716615632231,1.28203022152879,-0.156508368590594
+elective_wait_weeks,Test,Random forest,Country,MEX,16,0.946323323581997,1.15813967095034,0.0292076539094054
+elective_wait_weeks,Test,Random forest,Country,MWI,16,1.86271512711922,2.10237712482171,-0.797059457154653
+elective_wait_weeks,Test,Random forest,Country,NGA,16,2.09787212666227,2.82427040511302,-0.310440358049511
+elective_wait_weeks,Test,Random forest,Country,NLD,32,1.10846466010155,1.32154429336337,-0.129838501140202
+elective_wait_weeks,Test,Random forest,Country,NOR,32,0.76957637554537,1.01731006783677,-0.468264946087228
+elective_wait_weeks,Test,Random forest,Country,NZL,32,0.942848757785578,1.09995290017779,-0.724102731218621
+elective_wait_weeks,Test,Random forest,Country,RWA,16,0.775250578207441,1.01384984477956,-0.594365907495382
+elective_wait_weeks,Test,Random forest,Country,SWE,32,0.976400961769669,1.21809265304575,-0.275216016531114
+elective_wait_weeks,Test,Random forest,Country,TUR,16,1.73450919611942,2.05172213285046,-0.887613754199541
+elective_wait_weeks,Test,Random forest,Country,UGA,16,0.997370629950303,1.2189381558714,0.232531109155169
+elective_wait_weeks,Test,Random forest,Country,USA,48,0.90569770985503,1.07424717751282,-0.772537141693584
+elective_wait_weeks,Test,Random forest,Country,ZAF,16,2.24255713622195,2.59540106928697,-0.305810548965004
+elective_wait_weeks,Test,Gradient boosting,Overall,All,848,1.09082334986694,1.40096207273533,-0.337801681926057
+elective_wait_weeks,Test,Gradient boosting,Income group,High income,640,1.02930044322903,1.3136494950984,-0.363373578703644
+elective_wait_weeks,Test,Gradient boosting,Income group,Low income,64,1.16690613131224,1.44149274042652,-0.312483943547005
+elective_wait_weeks,Test,Gradient boosting,Income group,Lower middle income,64,1.22518627857303,1.71549308424858,-0.321575376812204
+elective_wait_weeks,Test,Gradient boosting,Income group,Upper middle income,80,1.41465003484905,1.72699446668209,-0.166461742499684
+elective_wait_weeks,Test,Gradient boosting,Country,AUS,32,0.915221391376336,1.20278046123423,-0.541409202046273
+elective_wait_weeks,Test,Gradient boosting,Country,AUT,32,1.11741445097334,1.375257350405,-0.212504738263727
+elective_wait_weeks,Test,Gradient boosting,Country,BRA,16,1.18013418684863,1.52791662175085,0.301026007788197
+elective_wait_weeks,Test,Gradient boosting,Country,CAN,32,1.0564834668624,1.37103874262139,-0.601033569923654
+elective_wait_weeks,Test,Gradient boosting,Country,CHE,32,1.06926013107395,1.29554370130049,-0.32169610594419
+elective_wait_weeks,Test,Gradient boosting,Country,CHN,16,1.04187090703355,1.2286033006489,-0.411411886110391
+elective_wait_weeks,Test,Gradient boosting,Country,DEU,32,0.718081493636468,0.868290059078139,-0.332267007658729
+elective_wait_weeks,Test,Gradient boosting,Country,DNK,32,0.89557855677188,1.09096132503363,-0.383178555901481
+elective_wait_weeks,Test,Gradient boosting,Country,EGY,16,0.724044908452249,0.835299588002798,-0.551335575686355
+elective_wait_weeks,Test,Gradient boosting,Country,ESP,32,0.94549982458228,1.18847226408172,-0.573276409675049
+elective_wait_weeks,Test,Gradient boosting,Country,ETH,16,0.994020787226544,1.17472119520286,-0.265054373662021
+elective_wait_weeks,Test,Gradient boosting,Country,FIN,32,0.812788476368901,1.01883832643377,-0.558902691922657
+elective_wait_weeks,Test,Gradient boosting,Country,FRA,32,1.5739194076915,1.96062504529449,-0.248405873790873
+elective_wait_weeks,Test,Gradient boosting,Country,GBR,48,1.34520291915373,1.63505567791444,-0.069552926809667
+elective_wait_weeks,Test,Gradient boosting,Country,IND,16,0.995181766995952,1.38117459689579,-0.245277718620247
+elective_wait_weeks,Test,Gradient boosting,Country,IRL,32,0.999732121480849,1.27998478240408,-0.364693809629637
+elective_wait_weeks,Test,Gradient boosting,Country,ITA,32,1.54859696244631,1.97953077639922,-0.21780276626544
+elective_wait_weeks,Test,Gradient boosting,Country,JPN,32,0.898353144926015,1.08726454562789,-0.219309319487508
+elective_wait_weeks,Test,Gradient boosting,Country,KEN,16,1.18303177037813,1.42686745636897,-0.152330200207896
+elective_wait_weeks,Test,Gradient boosting,Country,KOR,32,1.0279252535011,1.28147713670517,-0.0330528439760025
+elective_wait_weeks,Test,Gradient boosting,Country,MEX,16,1.05574297592601,1.27130090153554,-0.0597414650759285
+elective_wait_weeks,Test,Gradient boosting,Country,MWI,16,1.79021359849965,1.98896733398229,-0.647838743773035
+elective_wait_weeks,Test,Gradient boosting,Country,NGA,16,1.99848666846581,2.67027090040432,-0.33735801273432
+elective_wait_weeks,Test,Gradient boosting,Country,NLD,32,1.07041338317071,1.35317697960199,-0.36451569195538
+elective_wait_weeks,Test,Gradient boosting,Country,NOR,32,0.759688974065854,0.971500127702653,-0.450836477903992
+elective_wait_weeks,Test,Gradient boosting,Country,NZL,32,0.876858121150709,1.05468138650754,-0.608835499542048
+elective_wait_weeks,Test,Gradient boosting,Country,RWA,16,0.796593272533297,1.06013139753391,-0.641645525583673
+elective_wait_weeks,Test,Gradient boosting,Country,SWE,32,1.03801163612716,1.2777935146005,-0.239638273659707
+elective_wait_weeks,Test,Gradient boosting,Country,TUR,16,1.66875570634365,1.91094438897212,-0.708330872931849
+elective_wait_weeks,Test,Gradient boosting,Country,UGA,16,1.08679686698946,1.36079600258992,0.304602868830709
+elective_wait_weeks,Test,Gradient boosting,Country,USA,48,0.829585126429517,0.989033806071792,-0.594522230874689
+elective_wait_weeks,Test,Gradient boosting,Country,ZAF,16,2.12674639809341,2.40845172805598,0.0461495038315498
+ed_4hr_pct,Validation,Last observation,Overall,All,848,3.20082547169811,4.02349086908184,1.38077830188679
+ed_4hr_pct,Validation,Last observation,Income group,High income,640,3.08703125,3.90323383555226,1.31171875
+ed_4hr_pct,Validation,Last observation,Income group,Low income,64,4.1296875,5.00195274367921,1.6453125
+ed_4hr_pct,Validation,Last observation,Income group,Lower middle income,64,3.70625,4.54958789342507,1.44375
+ed_4hr_pct,Validation,Last observation,Income group,Upper middle income,80,2.96375,3.62510344679983,1.67125
+ed_4hr_pct,Validation,Last observation,Country,AUS,32,3.70625,4.53107327241571,1.6375
+ed_4hr_pct,Validation,Last observation,Country,AUT,32,4.640625,5.87943981175078,2.246875
+ed_4hr_pct,Validation,Last observation,Country,BRA,16,3.64375,4.31661035999313,1.16875
+ed_4hr_pct,Validation,Last observation,Country,CAN,32,3.021875,3.74954163865398,1.603125
+ed_4hr_pct,Validation,Last observation,Country,CHE,32,2.609375,3.27581096829472,0.765625
+ed_4hr_pct,Validation,Last observation,Country,CHN,16,3.83125,4.65584310302656,1.83125
+ed_4hr_pct,Validation,Last observation,Country,DEU,32,2.8875,3.86053752733994,1.5
+ed_4hr_pct,Validation,Last observation,Country,DNK,32,3.025,3.63593179253957,1.13125
+ed_4hr_pct,Validation,Last observation,Country,EGY,16,2.6875,3.36024552674355,1.8
+ed_4hr_pct,Validation,Last observation,Country,ESP,32,3.103125,3.88003704879219,1.296875
+ed_4hr_pct,Validation,Last observation,Country,ETH,16,3.88125,4.55706868502111,1.50625
+ed_4hr_pct,Validation,Last observation,Country,FIN,32,2.609375,3.1642040863383,1.146875
+ed_4hr_pct,Validation,Last observation,Country,FRA,32,2.171875,2.8875270561503,1.484375
+ed_4hr_pct,Validation,Last observation,Country,GBR,48,3.225,3.90688494839559,1.11666666666667
+ed_4hr_pct,Validation,Last observation,Country,IND,16,3.45625,4.02624204438829,1.39375
+ed_4hr_pct,Validation,Last observation,Country,IRL,32,2.853125,3.59344020403847,1.071875
+ed_4hr_pct,Validation,Last observation,Country,ITA,32,2.046875,2.54613677951519,0.884375000000001
+ed_4hr_pct,Validation,Last observation,Country,JPN,32,3.60625,4.35244184337942,1.14375
+ed_4hr_pct,Validation,Last observation,Country,KEN,16,2.99375,3.55307965010637,0.91875
+ed_4hr_pct,Validation,Last observation,Country,KOR,32,3.459375,4.21941198509935,1.984375
+ed_4hr_pct,Validation,Last observation,Country,MEX,16,2.90625,3.38424659267022,2.38125
+ed_4hr_pct,Validation,Last observation,Country,MWI,16,3.6,4.40908153700972,1.5125
+ed_4hr_pct,Validation,Last observation,Country,NGA,16,5.6875,6.53213211746364,1.6625
+ed_4hr_pct,Validation,Last observation,Country,NLD,32,3.38125,4.13808530603225,1.375
+ed_4hr_pct,Validation,Last observation,Country,NOR,32,3.2,3.886675957679,1.44375
+ed_4hr_pct,Validation,Last observation,Country,NZL,32,2.675,3.43729544845944,0.40625
+ed_4hr_pct,Validation,Last observation,Country,RWA,16,4.725,5.62394434538607,1.7375
+ed_4hr_pct,Validation,Last observation,Country,SWE,32,3.85,4.68974946025904,1.78125
+ed_4hr_pct,Validation,Last observation,Country,TUR,16,1.86875,2.26232734147824,0.993749999999999
+ed_4hr_pct,Validation,Last observation,Country,UGA,16,4.3125,5.3143673188819,1.825
+ed_4hr_pct,Validation,Last observation,Country,USA,48,2.70416666666667,3.48431007039653,1.10416666666667
+ed_4hr_pct,Validation,Last observation,Country,ZAF,16,2.56875,2.97079534805075,1.98125
+ed_4hr_pct,Validation,Ridge,Overall,All,848,3.45900993928818,4.2783971640294,2.16271559865932
+ed_4hr_pct,Validation,Ridge,Income group,High income,640,3.34318110340733,4.16677635352183,2.11820811721344
+ed_4hr_pct,Validation,Ridge,Income group,Low income,64,4.00022251945052,4.86221908987085,1.61010573190966
+ed_4hr_pct,Validation,Ridge,Income group,Lower middle income,64,3.75056996736029,4.64403526504717,2.08366876575965
+ed_4hr_pct,Validation,Ridge,Income group,Upper middle income,80,3.71942253974746,4.35509362112667,3.02410080994584
+ed_4hr_pct,Validation,Ridge,Country,AUS,32,3.63294233115789,4.5339543687234,1.66553944454244
+ed_4hr_pct,Validation,Ridge,Country,AUT,32,4.39730336898607,5.55918113827275,2.01730194958899
+ed_4hr_pct,Validation,Ridge,Country,BRA,16,3.95621710018447,4.79589690601949,2.58356196168112
+ed_4hr_pct,Validation,Ridge,Country,CAN,32,3.59508362005847,4.41094730912985,2.90892869067862
+ed_4hr_pct,Validation,Ridge,Country,CHE,32,2.80944232425406,3.42304995388251,1.42579877830478
+ed_4hr_pct,Validation,Ridge,Country,CHN,16,4.19873340451454,4.99052944113926,2.68712373952179
+ed_4hr_pct,Validation,Ridge,Country,DEU,32,3.14576321692939,4.02723400261435,2.18515837590173
+ed_4hr_pct,Validation,Ridge,Country,DNK,32,3.04478228469114,3.66937312969201,1.65293586488259
+ed_4hr_pct,Validation,Ridge,Country,EGY,16,2.41773734969722,3.13520952044265,1.35947056844132
+ed_4hr_pct,Validation,Ridge,Country,ESP,32,3.65607723126439,4.47872843208075,2.65954400752282
+ed_4hr_pct,Validation,Ridge,Country,ETH,16,3.92743485464145,4.75357905528731,2.39328777663629
+ed_4hr_pct,Validation,Ridge,Country,FIN,32,2.84317617219585,3.43568328267753,1.89040111461782
+ed_4hr_pct,Validation,Ridge,Country,FRA,32,3.43430964282276,4.07878129030798,3.28773982068616
+ed_4hr_pct,Validation,Ridge,Country,GBR,48,3.78465018300416,4.61407446136182,2.84993914472152
+ed_4hr_pct,Validation,Ridge,Country,IND,16,3.74588875834753,4.26385322202381,2.09526507689136
+ed_4hr_pct,Validation,Ridge,Country,IRL,32,2.8926359479779,3.65307633358409,1.5926140336915
+ed_4hr_pct,Validation,Ridge,Country,ITA,32,2.71278784119026,3.30266838184933,2.26896590121147
+ed_4hr_pct,Validation,Ridge,Country,JPN,32,3.59101016716956,4.31663952539554,1.63109969866897
+ed_4hr_pct,Validation,Ridge,Country,KEN,16,3.17379438163016,3.83477460164056,2.1860614728898
+ed_4hr_pct,Validation,Ridge,Country,KOR,32,3.89317481789127,4.70756955367379,2.97806726162588
+ed_4hr_pct,Validation,Ridge,Country,MEX,16,3.39888977328325,3.82857938385375,3.029675680252
+ed_4hr_pct,Validation,Ridge,Country,MWI,16,3.62847892819643,4.3678750641662,1.57955370969825
+ed_4hr_pct,Validation,Ridge,Country,NGA,16,5.66485937976626,6.59945262052713,2.69387794481612
+ed_4hr_pct,Validation,Ridge,Country,NLD,32,3.86011397028888,4.7162820854251,2.74866768005646
+ed_4hr_pct,Validation,Ridge,Country,NOR,32,3.1214262324788,3.83700697584575,1.56880205164169
+ed_4hr_pct,Validation,Ridge,Country,NZL,32,2.79561263834766,3.52503108357885,1.28970593765448
+ed_4hr_pct,Validation,Ridge,Country,RWA,16,4.41289911921031,5.23841164797501,0.711440115305176
+ed_4hr_pct,Validation,Ridge,Country,SWE,32,3.71478518547315,4.55946289978721,1.81437207394071
+ed_4hr_pct,Validation,Ridge,Country,TUR,16,2.96246153407662,3.36723246934721,2.78351087455584
+ed_4hr_pct,Validation,Ridge,Country,UGA,16,4.03207717575392,5.04468977311259,1.75614132599893
+ed_4hr_pct,Validation,Ridge,Country,USA,48,2.69747986697524,3.58339304544805,1.66907396131299
+ed_4hr_pct,Validation,Ridge,Country,ZAF,16,4.08081088667844,4.57514113517276,4.03663179371842
+ed_4hr_pct,Validation,Random forest,Overall,All,848,3.50050716418721,4.30639877051099,2.4192929478523
+ed_4hr_pct,Validation,Random forest,Income group,High income,640,3.36506968222971,4.14362431148161,2.30881923456214
+ed_4hr_pct,Validation,Random forest,Income group,Low income,64,4.20024027771342,5.27480762674797,2.81394699450335
+ed_4hr_pct,Validation,Random forest,Income group,Lower middle income,64,4.07187162964127,4.94922162503108,2.74902373090179
+ed_4hr_pct,Validation,Random forest,Income group,Upper middle income,80,3.56712895666302,4.16725980676402,2.72357479041316
+ed_4hr_pct,Validation,Random forest,Country,AUS,32,3.33207898050641,4.10441643743114,1.37222977428419
+ed_4hr_pct,Validation,Random forest,Country,AUT,32,4.48511098449169,5.75625813217687,2.99995377478252
+ed_4hr_pct,Validation,Random forest,Country,BRA,16,3.0902541743842,3.8458040538741,1.0240313810937
+ed_4hr_pct,Validation,Random forest,Country,CAN,32,3.95471871411542,4.72178037103193,3.47109505877653
+ed_4hr_pct,Validation,Random forest,Country,CHE,32,3.30873693944549,3.86418950513015,2.62875887698421
+ed_4hr_pct,Validation,Random forest,Country,CHN,16,4.12901543288307,4.96562623106833,2.4530260842426
+ed_4hr_pct,Validation,Random forest,Country,DEU,32,3.27212919282532,4.05193030899608,2.49771082619245
+ed_4hr_pct,Validation,Random forest,Country,DNK,32,3.09944884336529,3.75544102147971,1.79170442008794
+ed_4hr_pct,Validation,Random forest,Country,EGY,16,3.59131719359169,4.36219822239185,2.97852780342662
+ed_4hr_pct,Validation,Random forest,Country,ESP,32,4.05599447381896,4.78360914036735,3.34521379927317
+ed_4hr_pct,Validation,Random forest,Country,ETH,16,4.43617173211982,5.22059204364422,3.09350892986378
+ed_4hr_pct,Validation,Random forest,Country,FIN,32,3.14592459775035,3.89643481468838,1.71150312268406
+ed_4hr_pct,Validation,Random forest,Country,FRA,32,3.41307782577808,3.84568951718047,3.28673396334044
+ed_4hr_pct,Validation,Random forest,Country,GBR,48,3.51900102354591,4.37060219739398,3.04783376026343
+ed_4hr_pct,Validation,Random forest,Country,IND,16,3.61925957459931,4.07422512275904,2.06837829757888
+ed_4hr_pct,Validation,Random forest,Country,IRL,32,3.05901046994355,3.77971502437208,1.75095322166398
+ed_4hr_pct,Validation,Random forest,Country,ITA,32,3.13978029245128,3.69832390725671,2.60765170066321
+ed_4hr_pct,Validation,Random forest,Country,JPN,32,3.31832299208945,4.10895276227795,1.81990869392709
+ed_4hr_pct,Validation,Random forest,Country,KEN,16,3.41907331658996,4.30245465176046,2.75558465378778
+ed_4hr_pct,Validation,Random forest,Country,KOR,32,3.36178103569884,4.14803371994037,2.62002659675031
+ed_4hr_pct,Validation,Random forest,Country,MEX,16,3.26626230733182,3.76762913265973,2.7907036180135
+ed_4hr_pct,Validation,Random forest,Country,MWI,16,3.7482768715969,4.45991804053481,2.76431674778842
+ed_4hr_pct,Validation,Random forest,Country,NGA,16,5.65783643378412,6.62117656175143,3.19360416881389
+ed_4hr_pct,Validation,Random forest,Country,NLD,32,3.72007807384851,4.56824800343236,3.10182689693861
+ed_4hr_pct,Validation,Random forest,Country,NOR,32,3.24165729619947,3.9287349031028,1.88073045901108
+ed_4hr_pct,Validation,Random forest,Country,NZL,32,2.91047977818387,3.46165150727936,1.45724830717958
+ed_4hr_pct,Validation,Random forest,Country,RWA,16,4.31064797841423,5.79511378418894,2.67120888061328
+ed_4hr_pct,Validation,Random forest,Country,SWE,32,3.16638426578184,3.88163434552368,0.638540663297496
+ed_4hr_pct,Validation,Random forest,Country,TUR,16,3.52612203140503,3.84959438093267,3.52612203140503
+ed_4hr_pct,Validation,Random forest,Country,UGA,16,4.30586452872272,5.52861537915672,2.72675341974793
+ed_4hr_pct,Validation,Random forest,Country,USA,48,2.69211823532097,3.53533401432744,1.74856259667379
+ed_4hr_pct,Validation,Random forest,Country,ZAF,16,3.823990837311,4.28581528054017,3.823990837311
+ed_4hr_pct,Validation,Gradient boosting,Overall,All,848,3.42390239392436,4.22200197397135,2.19437260500168
+ed_4hr_pct,Validation,Gradient boosting,Income group,High income,640,3.33589629087613,4.11841621758824,2.17650738736514
+ed_4hr_pct,Validation,Gradient boosting,Income group,Low income,64,3.97866172059328,4.87438567648131,1.93475126316342
+ed_4hr_pct,Validation,Gradient boosting,Income group,Lower middle income,64,3.89008376418499,4.82190134012006,2.49590390750829
+ed_4hr_pct,Validation,Gradient boosting,Income group,Upper middle income,80,3.31119866076662,3.95589122034591,2.30376637755938
+ed_4hr_pct,Validation,Gradient boosting,Country,AUS,32,3.42527584591284,4.22087447093414,1.37555407558202
+ed_4hr_pct,Validation,Gradient boosting,Country,AUT,32,4.42663925361313,5.59843892975161,2.61036465565626
+ed_4hr_pct,Validation,Gradient boosting,Country,BRA,16,3.28783188745218,4.13986038185372,1.26771289213649
+ed_4hr_pct,Validation,Gradient boosting,Country,CAN,32,3.78095706995418,4.52109286506947,3.14054886821723
+ed_4hr_pct,Validation,Gradient boosting,Country,CHE,32,3.48031359375319,4.01569201327439,2.58090022596824
+ed_4hr_pct,Validation,Gradient boosting,Country,CHN,16,3.77377530296779,4.5793108717965,1.52113394773598
+ed_4hr_pct,Validation,Gradient boosting,Country,DEU,32,2.98787752213678,3.92195364276152,2.00561118304917
+ed_4hr_pct,Validation,Gradient boosting,Country,DNK,32,3.04937896230213,3.63711259633163,1.64918440538687
+ed_4hr_pct,Validation,Gradient boosting,Country,EGY,16,2.75057460345061,3.55040719822539,1.88267267005405
+ed_4hr_pct,Validation,Gradient boosting,Country,ESP,32,3.95910654002215,4.71154558289668,3.2249439454759
+ed_4hr_pct,Validation,Gradient boosting,Country,ETH,16,4.25522980952739,5.05196426813502,2.96762826024932
+ed_4hr_pct,Validation,Gradient boosting,Country,FIN,32,2.87220423641382,3.5628250127514,1.59969154346843
+ed_4hr_pct,Validation,Gradient boosting,Country,FRA,32,3.50298174838606,4.03577086362481,3.4253229608799
+ed_4hr_pct,Validation,Gradient boosting,Country,GBR,48,3.66947073329243,4.53827585257216,2.99046552208966
+ed_4hr_pct,Validation,Gradient boosting,Country,IND,16,3.65501112269224,4.10157698335698,1.98819570734444
+ed_4hr_pct,Validation,Gradient boosting,Country,IRL,32,3.08129428013852,3.812958957485,1.98202359019821
+ed_4hr_pct,Validation,Gradient boosting,Country,ITA,32,3.00363981949434,3.59442363007577,2.60284140125865
+ed_4hr_pct,Validation,Gradient boosting,Country,JPN,32,3.25479025056988,4.02162459072172,1.62541945166322
+ed_4hr_pct,Validation,Gradient boosting,Country,KEN,16,3.3727421625156,4.29334099123684,2.87931784570797
+ed_4hr_pct,Validation,Gradient boosting,Country,KOR,32,3.3942915757299,4.15454711388035,2.456260497069
+ed_4hr_pct,Validation,Gradient boosting,Country,MEX,16,2.97472664341865,3.54009711489394,2.36372299847423
+ed_4hr_pct,Validation,Gradient boosting,Country,MWI,16,3.52670848165308,4.17267729459131,1.81467864880078
+ed_4hr_pct,Validation,Gradient boosting,Country,NGA,16,5.78200716808151,6.71876686935612,3.23342940692672
+ed_4hr_pct,Validation,Gradient boosting,Country,NLD,32,4.04753444463485,4.90506439640468,3.30822673178263
+ed_4hr_pct,Validation,Gradient boosting,Country,NOR,32,3.04828009010644,3.68413810497251,1.57104192538486
+ed_4hr_pct,Validation,Gradient boosting,Country,NZL,32,2.82087749194018,3.47180730020009,1.1887272283182
+ed_4hr_pct,Validation,Gradient boosting,Country,RWA,16,4.42030976166533,5.46035808721332,1.5658209725558
+ed_4hr_pct,Validation,Gradient boosting,Country,SWE,32,3.22552334222458,3.98229357851907,0.672475176190175
+ed_4hr_pct,Validation,Gradient boosting,Country,TUR,16,3.1719386125651,3.53652965055193,3.11565324425829
+ed_4hr_pct,Validation,Gradient boosting,Country,UGA,16,3.71239882952732,4.72117079551651,1.39087717104776
+ed_4hr_pct,Validation,Gradient boosting,Country,USA,48,2.56850243350063,3.3047156244054,1.35020773241283
+ed_4hr_pct,Validation,Gradient boosting,Country,ZAF,16,3.34772085742935,3.88555210261556,3.25060880519192
+ed_4hr_pct,Test,Last observation,Overall,All,848,2.68278301886792,3.40915803250099,0.469811320754717
+ed_4hr_pct,Test,Last observation,Income group,High income,640,2.53234375,3.1640337190049,0.48203125
+ed_4hr_pct,Test,Last observation,Income group,Low income,64,3.0734375,4.13968975286796,0.7140625
+ed_4hr_pct,Test,Last observation,Income group,Lower middle income,64,3.4640625,4.36686744131305,0.129687499999999
+ed_4hr_pct,Test,Last observation,Income group,Upper middle income,80,2.94875,3.76070139734598,0.44875
+ed_4hr_pct,Test,Last observation,Country,AUS,32,3.01875,3.62629287289375,0.31875
+ed_4hr_pct,Test,Last observation,Country,AUT,32,3.040625,3.9062849998432,1.146875
+ed_4hr_pct,Test,Last observation,Country,BRA,16,3.6625,4.45210624311684,-0.0750000000000002
+ed_4hr_pct,Test,Last observation,Country,CAN,32,1.79375,2.38628895987053,0.3875
+ed_4hr_pct,Test,Last observation,Country,CHE,32,2.665625,3.25446808249828,0.615625
+ed_4hr_pct,Test,Last observation,Country,CHN,16,3.46875,3.83886376418857,0.431249999999999
+ed_4hr_pct,Test,Last observation,Country,DEU,32,2.490625,3.12324950972541,0.346875
+ed_4hr_pct,Test,Last observation,Country,DNK,32,2.203125,2.60294304586174,0.790624999999999
+ed_4hr_pct,Test,Last observation,Country,EGY,16,3.98125,4.62567562632747,0.268749999999999
+ed_4hr_pct,Test,Last observation,Country,ESP,32,1.640625,2.1785172709896,0.334375
+ed_4hr_pct,Test,Last observation,Country,ETH,16,2.675,3.56054771067598,0.0625
+ed_4hr_pct,Test,Last observation,Country,FIN,32,2.353125,2.82560834157885,0.221875
+ed_4hr_pct,Test,Last observation,Country,FRA,32,2.13125,2.51271765226418,0.418749999999999
+ed_4hr_pct,Test,Last observation,Country,GBR,48,2.57708333333333,3.11612071867143,0.59375
+ed_4hr_pct,Test,Last observation,Country,IND,16,3.88125,4.50104154613129,-0.00625000000000053
+ed_4hr_pct,Test,Last observation,Country,IRL,32,3.496875,4.71317965921097,0.640625
+ed_4hr_pct,Test,Last observation,Country,ITA,32,2.278125,2.76411152090505,0.428124999999999
+ed_4hr_pct,Test,Last observation,Country,JPN,32,2.66875,3.19736219405935,-0.206249999999999
+ed_4hr_pct,Test,Last observation,Country,KEN,16,1.6625,2.0591260281974,0.525
+ed_4hr_pct,Test,Last observation,Country,KOR,32,2.340625,3.11784180163138,0.834375000000001
+ed_4hr_pct,Test,Last observation,Country,MEX,16,3.75625,4.78127859468574,0.86875
+ed_4hr_pct,Test,Last observation,Country,MWI,16,3.05625,4.04065279379459,0.70625
+ed_4hr_pct,Test,Last observation,Country,NGA,16,4.33125,5.51197559863975,-0.268750000000002
+ed_4hr_pct,Test,Last observation,Country,NLD,32,2.875,3.2377654331344,0.3
+ed_4hr_pct,Test,Last observation,Country,NOR,32,2.43125,2.83405628031625,0.643749999999999
+ed_4hr_pct,Test,Last observation,Country,NZL,32,2.4125,2.83196045170126,0.14375
+ed_4hr_pct,Test,Last observation,Country,RWA,16,4.15,5.14113314357837,1.25
+ed_4hr_pct,Test,Last observation,Country,SWE,32,3.05625,3.72650976115721,0.31875
+ed_4hr_pct,Test,Last observation,Country,TUR,16,1.7,2.31192560433938,0.512500000000001
+ed_4hr_pct,Test,Last observation,Country,UGA,16,2.4125,3.62111861169998,0.837499999999999
+ed_4hr_pct,Test,Last observation,Country,USA,48,2.58958333333333,3.17991745175877,0.710416666666667
+ed_4hr_pct,Test,Last observation,Country,ZAF,16,2.15625,2.81968526612457,0.50625
+ed_4hr_pct,Test,Ridge,Overall,All,848,2.77543498771269,3.49688767061305,1.06712980303428
+ed_4hr_pct,Test,Ridge,Income group,High income,640,2.62227504049632,3.2836262634079,1.0993245544736
+ed_4hr_pct,Test,Ridge,Income group,Low income,64,3.00858819507953,3.96701308342736,0.494409095089441
+ed_4hr_pct,Test,Ridge,Income group,Lower middle income,64,3.5541944141021,4.28625918342458,0.664649040329669
+ed_4hr_pct,Test,Ridge,Income group,Upper middle income,80,3.19118445843864,4.00926275793813,1.58973296803927
+ed_4hr_pct,Test,Ridge,Country,AUS,32,2.92854744897035,3.46423257920384,-0.138243915607229
+ed_4hr_pct,Test,Ridge,Country,AUT,32,2.90976215571219,3.66952188340939,0.983561315949642
+ed_4hr_pct,Test,Ridge,Country,BRA,16,3.72661602184096,4.51360903337855,1.01153343377227
+ed_4hr_pct,Test,Ridge,Country,CAN,32,2.10971896105912,2.70263762420357,1.43094326874819
+ed_4hr_pct,Test,Ridge,Country,CHE,32,2.69219456221338,3.32693171477567,1.03603502205656
+ed_4hr_pct,Test,Ridge,Country,CHN,16,3.25114615407183,3.81166641223199,0.926599233056852
+ed_4hr_pct,Test,Ridge,Country,DEU,32,2.38636527163795,3.07509673062891,0.863311182262613
+ed_4hr_pct,Test,Ridge,Country,DNK,32,2.37953274271789,2.80409563521496,1.29228438082282
+ed_4hr_pct,Test,Ridge,Country,EGY,16,3.96918369150463,4.4691358225159,-0.327928580322449
+ed_4hr_pct,Test,Ridge,Country,ESP,32,1.96193013992068,2.58393592059979,1.53452767002086
+ed_4hr_pct,Test,Ridge,Country,ETH,16,2.73017336204286,3.49746375268555,0.526647114484675
+ed_4hr_pct,Test,Ridge,Country,FIN,32,2.29016672898347,2.87759695586787,0.847510317607493
+ed_4hr_pct,Test,Ridge,Country,FRA,32,2.52056603315572,3.02627936431431,1.78639926285209
+ed_4hr_pct,Test,Ridge,Country,GBR,48,3.2493473891487,3.9267838458793,2.49364115560268
+ed_4hr_pct,Test,Ridge,Country,IND,16,3.79347678860531,4.36798522044313,0.633263146609436
+ed_4hr_pct,Test,Ridge,Country,IRL,32,3.51979722244861,4.71117842888276,1.10768996909522
+ed_4hr_pct,Test,Ridge,Country,ITA,32,2.48764657346428,3.0217704020611,1.57643643461496
+ed_4hr_pct,Test,Ridge,Country,JPN,32,2.59312338369566,3.10506235283763,-0.0662504622163109
+ed_4hr_pct,Test,Ridge,Country,KEN,16,2.21154302253073,2.60853309413951,1.69604758104431
+ed_4hr_pct,Test,Ridge,Country,KOR,32,2.46707501520283,3.30345682215439,1.57406328097798
+ed_4hr_pct,Test,Ridge,Country,MEX,16,3.80490457120743,4.7267578817795,1.39968958782937
+ed_4hr_pct,Test,Ridge,Country,MWI,16,2.83481129054755,3.71456775832498,0.519721152923303
+ed_4hr_pct,Test,Ridge,Country,NGA,16,4.24257415376774,5.25653463420917,0.657214013987375
+ed_4hr_pct,Test,Ridge,Country,NLD,32,2.76833413413368,3.30838417983416,1.10676815766055
+ed_4hr_pct,Test,Ridge,Country,NOR,32,2.33876294518472,2.76145281923341,0.696650486076486
+ed_4hr_pct,Test,Ridge,Country,NZL,32,2.35827449974574,2.77866554075029,0.575997796389403
+ed_4hr_pct,Test,Ridge,Country,RWA,16,3.97556014225568,4.87935334494601,-0.0416888230892107
+ed_4hr_pct,Test,Ridge,Country,SWE,32,3.00996958182266,3.65401703050067,0.295586154014031
+ed_4hr_pct,Test,Ridge,Country,TUR,16,2.29135595083511,3.09285896736516,2.06926879280465
+ed_4hr_pct,Test,Ridge,Country,UGA,16,2.49380798547203,3.62083081888161,0.972956936038996
+ed_4hr_pct,Test,Ridge,Country,USA,48,2.56647488408967,3.23690620478853,1.16183935649512
+ed_4hr_pct,Test,Ridge,Country,ZAF,16,2.88189959423784,3.68258812544096,2.54157379273318
+ed_4hr_pct,Test,Random forest,Overall,All,848,3.20126939874044,3.98335782925587,1.9195947357739
+ed_4hr_pct,Test,Random forest,Income group,High income,640,2.97635548425401,3.71013624078501,1.82331988500886
+ed_4hr_pct,Test,Random forest,Income group,Low income,64,3.96193639665997,4.82389811538914,2.57165054413265
+ed_4hr_pct,Test,Random forest,Income group,Lower middle income,64,4.10789850179703,4.8918176887673,1.64854894996731
+ed_4hr_pct,Test,Random forest,Income group,Upper middle income,80,3.66674383385095,4.5067608825799,2.38498552385251
+ed_4hr_pct,Test,Random forest,Country,AUS,32,2.96305772204067,3.47055925806292,0.333378293758676
+ed_4hr_pct,Test,Random forest,Country,AUT,32,3.61277997098072,4.59732610284168,2.55653862759351
+ed_4hr_pct,Test,Random forest,Country,BRA,16,3.18445911707566,4.11215959003996,1.19742645261863
+ed_4hr_pct,Test,Random forest,Country,CAN,32,2.36060435082845,2.89945869207289,1.72300029836429
+ed_4hr_pct,Test,Random forest,Country,CHE,32,3.35054598420118,3.98948183978974,2.18804527931908
+ed_4hr_pct,Test,Random forest,Country,CHN,16,3.98307371539686,4.74003539565994,1.68228779324347
+ed_4hr_pct,Test,Random forest,Country,DEU,32,2.7769113168884,3.39478111100212,1.47822178565858
+ed_4hr_pct,Test,Random forest,Country,DNK,32,2.65083408343701,3.10974269254552,1.54081450622744
+ed_4hr_pct,Test,Random forest,Country,EGY,16,4.51349708417812,5.10603769063332,0.445713218195193
+ed_4hr_pct,Test,Random forest,Country,ESP,32,2.64713555826484,3.18882438264991,2.43420923031658
+ed_4hr_pct,Test,Random forest,Country,ETH,16,3.49794187001078,3.97459605617886,2.09826343330016
+ed_4hr_pct,Test,Random forest,Country,FIN,32,2.3309099858393,2.89117526007795,-0.00654978386645055
+ed_4hr_pct,Test,Random forest,Country,FRA,32,3.58205110865355,4.25347473577945,3.54684731352695
+ed_4hr_pct,Test,Random forest,Country,GBR,48,4.24899083441299,4.98909432962256,4.03710973065145
+ed_4hr_pct,Test,Random forest,Country,IND,16,4.30929465254405,4.92324976440778,1.54048076184935
+ed_4hr_pct,Test,Random forest,Country,IRL,32,3.66157332791559,4.89985185900168,1.96172229556121
+ed_4hr_pct,Test,Random forest,Country,ITA,32,2.7297457024714,3.38321187868729,2.31391683819054
+ed_4hr_pct,Test,Random forest,Country,JPN,32,2.713534140369,3.15860866189524,1.15314575557727
+ed_4hr_pct,Test,Random forest,Country,KEN,16,2.95828810603217,3.50652038246619,2.74608563000798
+ed_4hr_pct,Test,Random forest,Country,KOR,32,2.89025086859897,3.81973050835038,2.47657632289495
+ed_4hr_pct,Test,Random forest,Country,MEX,16,4.26704441806731,5.18747191452363,2.22674284402056
+ed_4hr_pct,Test,Random forest,Country,MWI,16,3.68117823081459,4.51709549726353,2.29614864515497
+ed_4hr_pct,Test,Random forest,Country,NGA,16,4.65051416443376,5.75446147497629,1.86191618981672
+ed_4hr_pct,Test,Random forest,Country,NLD,32,3.03013949926806,3.91004343591809,2.73010961724481
+ed_4hr_pct,Test,Random forest,Country,NOR,32,2.63184342791603,3.20827170046005,1.3227970107966
+ed_4hr_pct,Test,Random forest,Country,NZL,32,2.48573877601491,2.96749149596892,0.741705916847211
+ed_4hr_pct,Test,Random forest,Country,RWA,16,4.73829105545406,5.73399905019481,2.68754281673793
+ed_4hr_pct,Test,Random forest,Country,SWE,32,2.8504758756906,3.4472530167108,0.0214372682103792
+ed_4hr_pct,Test,Random forest,Country,TUR,16,3.46136814793803,4.13866783082195,3.46136814793803
+ed_4hr_pct,Test,Random forest,Country,UGA,16,3.93033443036047,4.89894493353352,3.20464728133756
+ed_4hr_pct,Test,Random forest,Country,USA,48,2.5903278227214,3.30204001336045,1.2632110186523
+ed_4hr_pct,Test,Random forest,Country,ZAF,16,3.4377737707769,4.25890125969637,3.35710238144189
+ed_4hr_pct,Test,Gradient boosting,Overall,All,848,2.98043993982192,3.71959606542836,1.5240028452237
+ed_4hr_pct,Test,Gradient boosting,Income group,High income,640,2.83917480613776,3.54947271591167,1.54189324462098
+ed_4hr_pct,Test,Gradient boosting,Income group,Low income,64,3.11137500685034,3.99043693237022,1.26316178050576
+ed_4hr_pct,Test,Gradient boosting,Income group,Lower middle income,64,3.9135292648286,4.60974649133787,1.29017924336563
+ed_4hr_pct,Test,Gradient boosting,Income group,Upper middle income,80,3.25934149566712,4.0157755969376,1.7766113833063
+ed_4hr_pct,Test,Gradient boosting,Country,AUS,32,2.85261053244638,3.30979015206718,-0.310281656909839
+ed_4hr_pct,Test,Gradient boosting,Country,AUT,32,2.92180886452975,3.86205503217248,1.6911882536604
+ed_4hr_pct,Test,Gradient boosting,Country,BRA,16,3.24922995136529,3.93365188448795,0.780348273143704
+ed_4hr_pct,Test,Gradient boosting,Country,CAN,32,2.31078484114558,2.92528722317743,1.5613901980823
+ed_4hr_pct,Test,Gradient boosting,Country,CHE,32,3.2380685724043,4.0240077680851,2.04288503158946
+ed_4hr_pct,Test,Gradient boosting,Country,CHN,16,3.23155043007402,3.85259156056448,0.819289825690869
+ed_4hr_pct,Test,Gradient boosting,Country,DEU,32,2.67122934535027,3.36996842750621,1.11707256660573
+ed_4hr_pct,Test,Gradient boosting,Country,DNK,32,2.5963872050705,3.01220187296799,1.53606445413454
+ed_4hr_pct,Test,Gradient boosting,Country,EGY,16,4.38057264592712,4.80982840508086,-0.45771040245607
+ed_4hr_pct,Test,Gradient boosting,Country,ESP,32,2.48357453450657,3.17694743779139,2.28332536555781
+ed_4hr_pct,Test,Gradient boosting,Country,ETH,16,3.21918017518014,3.82892480164093,1.98856070862908
+ed_4hr_pct,Test,Gradient boosting,Country,FIN,32,2.26628364241332,2.82601434595199,0.311454528898751
+ed_4hr_pct,Test,Gradient boosting,Country,FRA,32,3.16718732116204,3.83413645600771,2.85099288456121
+ed_4hr_pct,Test,Gradient boosting,Country,GBR,48,3.65909544026548,4.37928763435081,3.14604830724479
+ed_4hr_pct,Test,Gradient boosting,Country,IND,16,3.70282248230139,4.27236217439076,0.981015569041734
+ed_4hr_pct,Test,Gradient boosting,Country,IRL,32,3.55064999007665,4.70926916789633,1.86914681639225
+ed_4hr_pct,Test,Gradient boosting,Country,ITA,32,2.82376970736597,3.457785288379,2.32040064152773
+ed_4hr_pct,Test,Gradient boosting,Country,JPN,32,2.5807483131282,3.07656192027544,0.458053634741894
+ed_4hr_pct,Test,Gradient boosting,Country,KEN,16,3.0120263876949,3.561255860602,2.85576353146659
+ed_4hr_pct,Test,Gradient boosting,Country,KOR,32,2.78308864619354,3.57259591523499,2.1095346706473
+ed_4hr_pct,Test,Gradient boosting,Country,MEX,16,3.75960452337024,4.68229726926143,1.51578170112606
+ed_4hr_pct,Test,Gradient boosting,Country,MWI,16,2.89053895592926,3.89399255220398,1.63373860694817
+ed_4hr_pct,Test,Gradient boosting,Country,NGA,16,4.55869554339098,5.5613828961372,1.78164827541027
+ed_4hr_pct,Test,Gradient boosting,Country,NLD,32,3.18124245822157,4.0188808241202,2.64631312003544
+ed_4hr_pct,Test,Gradient boosting,Country,NOR,32,2.56823891356631,3.14213944668625,1.25185037000416
+ed_4hr_pct,Test,Gradient boosting,Country,NZL,32,2.70058464553067,3.11106647191905,0.964384607200715
+ed_4hr_pct,Test,Gradient boosting,Country,RWA,16,3.6186930142474,4.5289974251431,0.276447317284065
+ed_4hr_pct,Test,Gradient boosting,Country,SWE,32,2.85455566174504,3.4985127745631,-0.353975855743383
+ed_4hr_pct,Test,Gradient boosting,Country,TUR,16,3.10109694674765,3.82554748436006,3.07198765162317
+ed_4hr_pct,Test,Gradient boosting,Country,UGA,16,2.71708788204457,3.65495373906473,1.15390048916171
+ed_4hr_pct,Test,Gradient boosting,Country,USA,48,2.49602651166688,3.16994487269182,1.17932853371056
+ed_4hr_pct,Test,Gradient boosting,Country,ZAF,16,2.95522562677838,3.7091061013542,2.69564946494768
+icu_occupancy_pct,Validation,Last observation,Overall,All,848,3.45306603773585,4.36316053008834,-0.529481132075472
+icu_occupancy_pct,Validation,Last observation,Income group,High income,640,3.3134375,4.16916508428246,-0.610625
+icu_occupancy_pct,Validation,Last observation,Income group,Low income,64,3.778125,4.7414396547884,-0.0218749999999999
+icu_occupancy_pct,Validation,Last observation,Income group,Lower middle income,64,3.965625,5.10866298555698,-0.26875
+icu_occupancy_pct,Validation,Last observation,Income group,Upper middle income,80,3.9,4.88617948913054,-0.495
+icu_occupancy_pct,Validation,Last observation,Country,AUS,32,3.440625,4.14129357809851,-0.759374999999999
+icu_occupancy_pct,Validation,Last observation,Country,AUT,32,3.259375,3.97983196881476,-0.546875
+icu_occupancy_pct,Validation,Last observation,Country,BRA,16,2.38125,3.07194970661956,-0.968750000000001
+icu_occupancy_pct,Validation,Last observation,Country,CAN,32,3.5875,4.03198152277512,-0.58125
+icu_occupancy_pct,Validation,Last observation,Country,CHE,32,2.865625,3.60836701292981,-0.284375000000001
+icu_occupancy_pct,Validation,Last observation,Country,CHN,16,3.74375,4.60061137241563,-1.86875
+icu_occupancy_pct,Validation,Last observation,Country,DEU,32,4.140625,5.24025881994392,-0.315624999999999
+icu_occupancy_pct,Validation,Last observation,Country,DNK,32,3.346875,4.03898966326976,-0.403125000000001
+icu_occupancy_pct,Validation,Last observation,Country,EGY,16,4.35,5.44380381718518,-0.2125
+icu_occupancy_pct,Validation,Last observation,Country,ESP,32,3.278125,3.90724487330907,-0.134375000000001
+icu_occupancy_pct,Validation,Last observation,Country,ETH,16,4.4625,5.39073278877742,-0.999999999999999
+icu_occupancy_pct,Validation,Last observation,Country,FIN,32,3.278125,3.74270123039497,-0.346874999999999
+icu_occupancy_pct,Validation,Last observation,Country,FRA,32,2.45,3.37768411785353,-0.193750000000001
+icu_occupancy_pct,Validation,Last observation,Country,GBR,48,2.47291666666667,3.01810508984252,-0.489583333333333
+icu_occupancy_pct,Validation,Last observation,Country,IND,16,4.81875,5.86690932263317,-0.818750000000001
+icu_occupancy_pct,Validation,Last observation,Country,IRL,32,3.96875,4.84361693365609,-0.2125
+icu_occupancy_pct,Validation,Last observation,Country,ITA,32,2.696875,3.08499392219823,-0.203125
+icu_occupancy_pct,Validation,Last observation,Country,JPN,32,4.44375,5.72854693617849,-1.2625
+icu_occupancy_pct,Validation,Last observation,Country,KEN,16,3.2,4.71142229056153,0.362500000000001
+icu_occupancy_pct,Validation,Last observation,Country,KOR,32,3.196875,4.25965814356035,-2.084375
+icu_occupancy_pct,Validation,Last observation,Country,MEX,16,4.725,5.72723755400455,-0.35
+icu_occupancy_pct,Validation,Last observation,Country,MWI,16,4.425,5.52290684332082,0.325
+icu_occupancy_pct,Validation,Last observation,Country,NGA,16,3.49375,4.2591812593502,-0.40625
+icu_occupancy_pct,Validation,Last observation,Country,NLD,32,2.76875,3.43538571342433,-0.562499999999999
+icu_occupancy_pct,Validation,Last observation,Country,NOR,32,3.9,4.7776824925899,-2.5375
+icu_occupancy_pct,Validation,Last observation,Country,NZL,32,3.56875,4.42111411298103,-1.18125
+icu_occupancy_pct,Validation,Last observation,Country,RWA,16,2.4125,2.89870660812715,-0.3
+icu_occupancy_pct,Validation,Last observation,Country,SWE,32,2.346875,3.09278394007729,0.221875
+icu_occupancy_pct,Validation,Last observation,Country,TUR,16,5.69375,6.55453087566151,0.80625
+icu_occupancy_pct,Validation,Last observation,Country,UGA,16,3.8125,4.68614980554399,0.8875
+icu_occupancy_pct,Validation,Last observation,Country,USA,48,4.01458333333333,5.13636950254425,-0.0604166666666671
+icu_occupancy_pct,Validation,Last observation,Country,ZAF,16,2.95625,3.60667783424026,-0.0937499999999991
+icu_occupancy_pct,Validation,Ridge,Overall,All,848,3.24727948765956,4.1590613412229,-1.11057073177666
+icu_occupancy_pct,Validation,Ridge,Income group,High income,640,3.09503998821665,3.93585763417335,-1.06635477470595
+icu_occupancy_pct,Validation,Ridge,Income group,Low income,64,3.57773355026686,4.52126630643308,-1.50814643309575
+icu_occupancy_pct,Validation,Ridge,Income group,Lower middle income,64,4.01744954518456,5.33266901717303,-2.0638203262176
+icu_occupancy_pct,Validation,Ridge,Income group,Upper middle income,80,3.58469618709697,4.50837202595493,-0.383638151734292
+icu_occupancy_pct,Validation,Ridge,Country,AUS,32,2.97640916686203,3.69067741940836,0.372934918458397
+icu_occupancy_pct,Validation,Ridge,Country,AUT,32,3.37630211113062,4.09526250174658,-2.41013754521408
+icu_occupancy_pct,Validation,Ridge,Country,BRA,16,3.16552481400349,3.66750867945716,1.20638576254755
+icu_occupancy_pct,Validation,Ridge,Country,CAN,32,3.46202841544709,4.25314829314059,-1.63529091530358
+icu_occupancy_pct,Validation,Ridge,Country,CHE,32,2.65232362160132,3.41319962584607,-1.3821609271911
+icu_occupancy_pct,Validation,Ridge,Country,CHN,16,3.75012217583659,4.50476618990066,-2.25281036779435
+icu_occupancy_pct,Validation,Ridge,Country,DEU,32,3.78962904055889,4.68383571734998,-1.09364484905379
+icu_occupancy_pct,Validation,Ridge,Country,DNK,32,2.970469380531,3.56367050423625,-1.14407875012968
+icu_occupancy_pct,Validation,Ridge,Country,EGY,16,5.34948509414671,7.00367482947779,-5.1868750037545
+icu_occupancy_pct,Validation,Ridge,Country,ESP,32,2.71362288734546,3.37524863163744,0.26186552235529
+icu_occupancy_pct,Validation,Ridge,Country,ETH,16,3.44133705018419,4.42660958326205,-0.790311311203301
+icu_occupancy_pct,Validation,Ridge,Country,FIN,32,2.97140720762442,3.45305652391331,-1.3683642396955
+icu_occupancy_pct,Validation,Ridge,Country,FRA,32,2.21238188881555,3.04296109849048,0.779776507260701
+icu_occupancy_pct,Validation,Ridge,Country,GBR,48,2.21190231682769,2.73818600365549,0.212743950618605
+icu_occupancy_pct,Validation,Ridge,Country,IND,16,4.7492808464265,5.6994471325853,-1.69917986258545
+icu_occupancy_pct,Validation,Ridge,Country,IRL,32,3.81617418300004,4.62838122861617,-2.02157033688795
+icu_occupancy_pct,Validation,Ridge,Country,ITA,32,2.29632345537766,2.80189532022661,-0.958819705088022
+icu_occupancy_pct,Validation,Ridge,Country,JPN,32,4.08763908136026,5.20386969702102,-2.21204727485053
+icu_occupancy_pct,Validation,Ridge,Country,KEN,16,2.8321050337718,4.20979806667999,0.530197516644101
+icu_occupancy_pct,Validation,Ridge,Country,KOR,32,3.00944355949888,3.60478154999091,0.600227425224495
+icu_occupancy_pct,Validation,Ridge,Country,MEX,16,3.72361136276201,5.00645747789774,-2.00507225451448
+icu_occupancy_pct,Validation,Ridge,Country,MWI,16,4.19397702180573,5.43525747423083,-2.42147694785641
+icu_occupancy_pct,Validation,Ridge,Country,NGA,16,3.13892720639322,3.80681978696792,-1.89942395517456
+icu_occupancy_pct,Validation,Ridge,Country,NLD,32,3.11882585033413,3.99522087018631,-2.62699717741421
+icu_occupancy_pct,Validation,Ridge,Country,NOR,32,4.1315369155783,5.0023292753847,-3.08409892875626
+icu_occupancy_pct,Validation,Ridge,Country,NZL,32,3.16921766072458,4.14863856318986,-1.53364407967328
+icu_occupancy_pct,Validation,Ridge,Country,RWA,16,3.20234114290325,3.80086493918978,-2.75596752819497
+icu_occupancy_pct,Validation,Ridge,Country,SWE,32,2.15388618751521,2.79069030102838,-0.212456801712231
+icu_occupancy_pct,Validation,Ridge,Country,TUR,16,4.64446243574094,5.53739216370998,-0.0505057626475649
+icu_occupancy_pct,Validation,Ridge,Country,UGA,16,3.47327898617428,4.26426143135904,-0.0648299451283076
+icu_occupancy_pct,Validation,Ridge,Country,USA,48,3.78355045052408,4.89193035298457,-1.31846950825042
+icu_occupancy_pct,Validation,Ridge,Country,ZAF,16,2.63976014714185,3.48657781065967,1.18381186373739
+icu_occupancy_pct,Validation,Random forest,Overall,All,848,3.28917826857845,4.15500547340469,-1.33058857742748
+icu_occupancy_pct,Validation,Random forest,Income group,High income,640,3.19078437201174,4.01448384678883,-1.41106836805222
+icu_occupancy_pct,Validation,Random forest,Income group,Low income,64,3.39187688088939,4.16559404252039,-0.279087528575064
+icu_occupancy_pct,Validation,Random forest,Income group,Lower middle income,64,3.89408818562998,5.10498410548295,-2.11919716687208
+icu_occupancy_pct,Validation,Random forest,Income group,Upper middle income,80,3.51024261762213,4.39773504501614,-0.897064219955809
+icu_occupancy_pct,Validation,Random forest,Country,AUS,32,2.8619974515519,3.50497285184256,-0.337171815017432
+icu_occupancy_pct,Validation,Random forest,Country,AUT,32,3.40985834541404,4.24294024693707,-2.61565030178615
+icu_occupancy_pct,Validation,Random forest,Country,BRA,16,2.70200736520071,3.25109887502046,-0.365874643352589
+icu_occupancy_pct,Validation,Random forest,Country,CAN,32,3.56235324483916,4.19394289107529,-1.67155618136579
+icu_occupancy_pct,Validation,Random forest,Country,CHE,32,3.13482737720779,4.03385118112593,-2.25530492718461
+icu_occupancy_pct,Validation,Random forest,Country,CHN,16,3.70078621269595,4.34012955682727,-2.22046606950628
+icu_occupancy_pct,Validation,Random forest,Country,DEU,32,3.56818533406957,4.42699461863291,-1.02828497846382
+icu_occupancy_pct,Validation,Random forest,Country,DNK,32,2.91967012139013,3.43818838436999,-1.0963120613153
+icu_occupancy_pct,Validation,Random forest,Country,EGY,16,4.19709733750158,5.73763457517563,-3.7042747375862
+icu_occupancy_pct,Validation,Random forest,Country,ESP,32,2.95410113932547,3.59635624329763,-0.032624700770628
+icu_occupancy_pct,Validation,Random forest,Country,ETH,16,3.35013856990444,4.29171326758485,-0.620214791236298
+icu_occupancy_pct,Validation,Random forest,Country,FIN,32,3.08595109456598,3.60933833202049,-1.75274000595084
+icu_occupancy_pct,Validation,Random forest,Country,FRA,32,2.27238873129991,3.04895510417226,0.502751881412042
+icu_occupancy_pct,Validation,Random forest,Country,GBR,48,2.49760725464069,3.06927397680359,-0.155353016306276
+icu_occupancy_pct,Validation,Random forest,Country,IND,16,5.00356697992621,5.97076839578804,-2.20557899844527
+icu_occupancy_pct,Validation,Random forest,Country,IRL,32,4.02050925539176,4.84867731675851,-2.90282305248271
+icu_occupancy_pct,Validation,Random forest,Country,ITA,32,2.5458807310773,3.10548410257741,-1.10394415622904
+icu_occupancy_pct,Validation,Random forest,Country,JPN,32,4.01004041116838,5.20374079081602,-2.35925906924343
+icu_occupancy_pct,Validation,Random forest,Country,KEN,16,2.94033461196992,4.26938685288235,-0.295335390210019
+icu_occupancy_pct,Validation,Random forest,Country,KOR,32,3.1267653665111,4.00033142128027,-1.34559781642012
+icu_occupancy_pct,Validation,Random forest,Country,MEX,16,3.64942118599163,4.97344023275478,-2.07740810993101
+icu_occupancy_pct,Validation,Random forest,Country,MWI,16,4.04486686325834,4.82720518759295,-1.54257740296246
+icu_occupancy_pct,Validation,Random forest,Country,NGA,16,3.43535381312223,4.17675244837152,-2.27159954124683
+icu_occupancy_pct,Validation,Random forest,Country,NLD,32,3.60298084409157,4.29886231630357,-2.84347178971804
+icu_occupancy_pct,Validation,Random forest,Country,NOR,32,4.16854761514371,5.09563373149785,-3.38401826126702
+icu_occupancy_pct,Validation,Random forest,Country,NZL,32,3.29486281698492,4.11926312214325,-1.30837451727143
+icu_occupancy_pct,Validation,Random forest,Country,RWA,16,2.2576048420352,2.59700502566296,-0.682909158071042
+icu_occupancy_pct,Validation,Random forest,Country,SWE,32,2.08774219469875,2.61119241582265,-0.484630543474185
+icu_occupancy_pct,Validation,Random forest,Country,TUR,16,4.94562643770498,5.72777792809197,0.130901846514823
+icu_occupancy_pct,Validation,Random forest,Country,UGA,16,3.9148972483596,4.57641203463136,1.72935123796955
+icu_occupancy_pct,Validation,Random forest,Country,USA,48,3.62840965569488,4.68317420168235,-1.31288369335772
+icu_occupancy_pct,Validation,Random forest,Country,ZAF,16,2.55337188651738,3.12273140428202,0.0475258764960067
+icu_occupancy_pct,Validation,Gradient boosting,Overall,All,848,3.3526520663295,4.2730857977107,-1.48684527692852
+icu_occupancy_pct,Validation,Gradient boosting,Income group,High income,640,3.20068523575396,4.06332687927261,-1.47895222646742
+icu_occupancy_pct,Validation,Gradient boosting,Income group,Low income,64,3.70730905795655,4.56812474065966,-1.02753746387016
+icu_occupancy_pct,Validation,Gradient boosting,Income group,Lower middle income,64,4.26027627322178,5.54967610264251,-2.5121055107576
+icu_occupancy_pct,Validation,Gradient boosting,Income group,Upper middle income,80,3.55856175211831,4.48662927728585,-1.09722774400079
+icu_occupancy_pct,Validation,Gradient boosting,Country,AUS,32,3.00807911065313,3.64204491159926,-0.413714611835681
+icu_occupancy_pct,Validation,Gradient boosting,Country,AUT,32,3.58129532310044,4.45618803448237,-2.85861029388066
+icu_occupancy_pct,Validation,Gradient boosting,Country,BRA,16,2.85457291838114,3.3995743532887,-0.181737679494564
+icu_occupancy_pct,Validation,Gradient boosting,Country,CAN,32,3.57750671762266,4.38792783895386,-2.29810407437721
+icu_occupancy_pct,Validation,Gradient boosting,Country,CHE,32,3.1105471022843,3.95402512048284,-2.15784264764166
+icu_occupancy_pct,Validation,Gradient boosting,Country,CHN,16,3.77970447404759,4.50435607475695,-2.28152565530681
+icu_occupancy_pct,Validation,Gradient boosting,Country,DEU,32,3.58938675115799,4.51929577731436,-0.797279050646195
+icu_occupancy_pct,Validation,Gradient boosting,Country,DNK,32,2.82883650142083,3.41774066696107,-0.553404286160156
+icu_occupancy_pct,Validation,Gradient boosting,Country,EGY,16,5.40669399965505,7.02450388326645,-5.23159625626623
+icu_occupancy_pct,Validation,Gradient boosting,Country,ESP,32,2.78803883256134,3.47345955884759,-0.294173473921012
+icu_occupancy_pct,Validation,Gradient boosting,Country,ETH,16,3.56292681530504,4.71869081518691,-0.793966247708819
+icu_occupancy_pct,Validation,Gradient boosting,Country,FIN,32,3.06531162941203,3.61015819124414,-1.48004373603614
+icu_occupancy_pct,Validation,Gradient boosting,Country,FRA,32,2.16196109411758,2.89272087820927,0.18162990480077
+icu_occupancy_pct,Validation,Gradient boosting,Country,GBR,48,2.26010520208992,2.81073405130799,-0.413074594167017
+icu_occupancy_pct,Validation,Gradient boosting,Country,IND,16,5.20264661039227,6.22951719351874,-2.24596165691369
+icu_occupancy_pct,Validation,Gradient boosting,Country,IRL,32,4.23850256190369,5.15380319968139,-3.10765617468955
+icu_occupancy_pct,Validation,Gradient boosting,Country,ITA,32,2.61457564907164,3.10193852087816,-1.49444546970965
+icu_occupancy_pct,Validation,Gradient boosting,Country,JPN,32,4.4732845599651,5.71546802182633,-3.22068603997183
+icu_occupancy_pct,Validation,Gradient boosting,Country,KEN,16,2.92234921662627,4.17180977720199,-0.0379237725929258
+icu_occupancy_pct,Validation,Gradient boosting,Country,KOR,32,3.01163155632275,3.67202988315811,-0.71234335570072
+icu_occupancy_pct,Validation,Gradient boosting,Country,MEX,16,3.86178327297889,5.21339754977113,-2.41651932295251
+icu_occupancy_pct,Validation,Gradient boosting,Country,MWI,16,4.47391498687927,5.36333177217458,-2.35862441181168
+icu_occupancy_pct,Validation,Gradient boosting,Country,NGA,16,3.50941526621351,4.20012896104824,-2.53294035725756
+icu_occupancy_pct,Validation,Gradient boosting,Country,NLD,32,3.4502572091623,4.36160797336187,-3.05274986524075
+icu_occupancy_pct,Validation,Gradient boosting,Country,NOR,32,3.95680083579233,4.80434668064081,-2.97132286401895
+icu_occupancy_pct,Validation,Gradient boosting,Country,NZL,32,3.28193688916624,4.13673344879914,-1.18709960067442
+icu_occupancy_pct,Validation,Gradient boosting,Country,RWA,16,2.67872206537122,3.31846474576037,-1.83092052166807
+icu_occupancy_pct,Validation,Gradient boosting,Country,SWE,32,2.13436143947797,2.66962473721507,0.210985917847633
+icu_occupancy_pct,Validation,Gradient boosting,Country,TUR,16,4.59741239287378,5.53588226886166,-0.149631040066481
+icu_occupancy_pct,Validation,Gradient boosting,Country,UGA,16,4.11367236427067,4.62898213523303,0.873361325707922
+icu_occupancy_pct,Validation,Gradient boosting,Country,USA,48,3.83415543250131,4.9059105209539,-1.83504861082778
+icu_occupancy_pct,Validation,Gradient boosting,Country,ZAF,16,2.69933570231017,3.31321225106362,-0.456725022183578
+icu_occupancy_pct,Test,Last observation,Overall,All,848,3.50058962264151,4.37951249763956,-0.014504716981132
+icu_occupancy_pct,Test,Last observation,Income group,High income,640,3.355,4.1726827401565,0.0753125000000001
+icu_occupancy_pct,Test,Last observation,Income group,Low income,64,5.25625,6.26927029246626,-0.36875
+icu_occupancy_pct,Test,Last observation,Income group,Lower middle income,64,3.6734375,4.45387822577133,-0.2859375
+icu_occupancy_pct,Test,Last observation,Income group,Upper middle income,80,3.1225,4.08735856024401,-0.2325
+icu_occupancy_pct,Test,Last observation,Country,AUS,32,4.075,4.74828916558375,0.84375
+icu_occupancy_pct,Test,Last observation,Country,AUT,32,3.753125,4.51043928015886,0.403125
+icu_occupancy_pct,Test,Last observation,Country,BRA,16,2.85625,3.4911495241539,0.51875
+icu_occupancy_pct,Test,Last observation,Country,CAN,32,3.521875,4.21288944787304,0.534375
+icu_occupancy_pct,Test,Last observation,Country,CHE,32,3.9,4.85199701154071,-0.34375
+icu_occupancy_pct,Test,Last observation,Country,CHN,16,2.825,3.74215846805022,-0.575
+icu_occupancy_pct,Test,Last observation,Country,DEU,32,2.86875,3.5665109000254,0.0312499999999996
+icu_occupancy_pct,Test,Last observation,Country,DNK,32,3.4,4.08158976380527,0.35
+icu_occupancy_pct,Test,Last observation,Country,EGY,16,3.11875,3.70835205987781,-0.44375
+icu_occupancy_pct,Test,Last observation,Country,ESP,32,3.496875,4.50163164863586,-0.153124999999999
+icu_occupancy_pct,Test,Last observation,Country,ETH,16,4.73125,5.45028668970725,-0.96875
+icu_occupancy_pct,Test,Last observation,Country,FIN,32,2.8375,3.44927528620144,0.600000000000001
+icu_occupancy_pct,Test,Last observation,Country,FRA,32,3.10625,3.96917812651435,-0.0562500000000004
+icu_occupancy_pct,Test,Last observation,Country,GBR,48,2.62708333333333,3.29624154656987,0.364583333333334
+icu_occupancy_pct,Test,Last observation,Country,IND,16,4.1375,5.03239505603445,-0.237499999999999
+icu_occupancy_pct,Test,Last observation,Country,IRL,32,3.384375,4.2103666704932,-0.0343749999999998
+icu_occupancy_pct,Test,Last observation,Country,ITA,32,3.046875,3.66004610626697,-0.190624999999999
+icu_occupancy_pct,Test,Last observation,Country,JPN,32,3.84375,4.8328304336072,-0.69375
+icu_occupancy_pct,Test,Last observation,Country,KEN,16,3.08125,3.99163187180381,0.16875
+icu_occupancy_pct,Test,Last observation,Country,KOR,32,2.6875,3.44918468627008,-0.0437500000000006
+icu_occupancy_pct,Test,Last observation,Country,MEX,16,3.65,4.84716411935886,-0.0625000000000009
+icu_occupancy_pct,Test,Last observation,Country,MWI,16,6.63125,7.74003391465438,0.443750000000001
+icu_occupancy_pct,Test,Last observation,Country,NGA,16,4.35625,4.93336852464926,-0.63125
+icu_occupancy_pct,Test,Last observation,Country,NLD,32,3.646875,4.60512621976857,0.0718749999999988
+icu_occupancy_pct,Test,Last observation,Country,NOR,32,3.65625,4.33589667773576,0.581250000000001
+icu_occupancy_pct,Test,Last observation,Country,NZL,32,3.25625,4.175,-0.131249999999999
+icu_occupancy_pct,Test,Last observation,Country,RWA,16,4.9,6.07834270175679,-0.2875
+icu_occupancy_pct,Test,Last observation,Country,SWE,32,2.7625,3.73036526361696,-0.53125
+icu_occupancy_pct,Test,Last observation,Country,TUR,16,2.54375,3.33719567900955,-0.71875
+icu_occupancy_pct,Test,Last observation,Country,UGA,16,4.7625,5.53669576552658,-0.662500000000001
+icu_occupancy_pct,Test,Last observation,Country,USA,48,3.94375,4.67058615165163,-0.185416666666667
+icu_occupancy_pct,Test,Last observation,Country,ZAF,16,3.7375,4.76536987021994,-0.325000000000001
+icu_occupancy_pct,Test,Ridge,Overall,All,848,3.36297598684438,4.28823574251174,-1.19983556532861
+icu_occupancy_pct,Test,Ridge,Income group,High income,640,3.16549809687472,4.01658995956819,-1.01098962865046
+icu_occupancy_pct,Test,Ridge,Income group,Low income,64,4.81388988389771,5.96902901922345,-2.09675881822467
+icu_occupancy_pct,Test,Ridge,Income group,Lower middle income,64,4.16528321236517,5.10120089039552,-2.56724548435708
+icu_occupancy_pct,Test,Ridge,Income group,Upper middle income,80,3.14022220854236,4.06667329790949,-0.899136521214239
+icu_occupancy_pct,Test,Ridge,Country,AUS,32,3.86593028539797,4.41374893600619,1.31477991802475
+icu_occupancy_pct,Test,Ridge,Country,AUT,32,3.80604033312129,4.78995420075283,-1.99763707213341
+icu_occupancy_pct,Test,Ridge,Country,BRA,16,2.67757180269869,3.43843756158565,2.00429064155035
+icu_occupancy_pct,Test,Ridge,Country,CAN,32,3.19774559549186,3.75723215508489,-0.994184895935927
+icu_occupancy_pct,Test,Ridge,Country,CHE,32,3.57034578137575,4.31646197343163,-1.51689273818582
+icu_occupancy_pct,Test,Ridge,Country,CHN,16,3.31042411797494,4.1820263508891,-2.73345156161686
+icu_occupancy_pct,Test,Ridge,Country,DEU,32,2.56330982872827,3.34055233600168,-0.990210991355183
+icu_occupancy_pct,Test,Ridge,Country,DNK,32,3.0499132561038,3.67401570726503,-0.509941571634494
+icu_occupancy_pct,Test,Ridge,Country,EGY,16,5.68896177850854,6.56686761440717,-5.68896177850854
+icu_occupancy_pct,Test,Ridge,Country,ESP,32,3.00012235811404,3.94095435535256,-0.154788779967327
+icu_occupancy_pct,Test,Ridge,Country,ETH,16,4.31248019138849,5.05109958187719,-1.09103058107522
+icu_occupancy_pct,Test,Ridge,Country,FIN,32,2.51824465621357,3.11253486327675,-0.485836720588252
+icu_occupancy_pct,Test,Ridge,Country,FRA,32,2.82473886595248,3.57750215545309,0.265519064167551
+icu_occupancy_pct,Test,Ridge,Country,GBR,48,2.41562185287311,2.9566735675738,0.952741770266744
+icu_occupancy_pct,Test,Ridge,Country,IND,16,3.8240588063874,4.83668033181861,-2.14021923066835
+icu_occupancy_pct,Test,Ridge,Country,IRL,32,3.36258500934036,4.44503322196429,-2.66102572016934
+icu_occupancy_pct,Test,Ridge,Country,ITA,32,2.86499445827664,3.54027456597434,-1.45745441560152
+icu_occupancy_pct,Test,Ridge,Country,JPN,32,3.96675445905885,5.11835516944535,-2.64506616391074
+icu_occupancy_pct,Test,Ridge,Country,KEN,16,2.71181004736586,3.59942334295229,0.0448908836514361
+icu_occupancy_pct,Test,Ridge,Country,KOR,32,2.13192668562627,3.013546067316,0.505431823462691
+icu_occupancy_pct,Test,Ridge,Country,MEX,16,3.88968508304344,4.97432216628841,-2.35508595468265
+icu_occupancy_pct,Test,Ridge,Country,MWI,16,5.35595705613486,7.0423711821004,-2.52281279639946
+icu_occupancy_pct,Test,Ridge,Country,NGA,16,4.43630221719889,4.96144402342179,-2.48469181190286
+icu_occupancy_pct,Test,Ridge,Country,NLD,32,3.97571658431127,4.95012224835009,-2.69087870091134
+icu_occupancy_pct,Test,Ridge,Country,NOR,32,3.59342408793662,4.39208945308,-2.17293844409192
+icu_occupancy_pct,Test,Ridge,Country,NZL,32,3.16498164085034,4.05837063328396,-1.59627130508537
+icu_occupancy_pct,Test,Ridge,Country,RWA,16,5.17408825590495,6.11986862572284,-3.03557552805789
+icu_occupancy_pct,Test,Ridge,Country,SWE,32,2.67480392085676,3.70129056578244,-1.11084399291989
+icu_occupancy_pct,Test,Ridge,Country,TUR,16,2.56947302038191,3.33681230506694,-1.32458026455334
+icu_occupancy_pct,Test,Ridge,Country,UGA,16,4.41303403216253,5.4731927501872,-1.73761636736611
+icu_occupancy_pct,Test,Ridge,Country,USA,48,3.70330090095244,4.48429677565745,-1.83377634771582
+icu_occupancy_pct,Test,Ridge,Country,ZAF,16,3.2539570186128,4.18315239047324,-0.0868554667686947
+icu_occupancy_pct,Test,Random forest,Overall,All,848,3.43019903434538,4.367361443898,-1.66421753448482
+icu_occupancy_pct,Test,Random forest,Income group,High income,640,3.25276336876681,4.1436445096379,-1.54754915601475
+icu_occupancy_pct,Test,Random forest,Income group,Low income,64,4.51621813552049,5.58107602839074,-1.65386599479103
+icu_occupancy_pct,Test,Random forest,Income group,Lower middle income,64,4.35844501805462,5.35137412640508,-3.27235107848578
+icu_occupancy_pct,Test,Random forest,Income group,Upper middle income,80,3.23827229106642,4.1226153212602,-1.31933895879956
+icu_occupancy_pct,Test,Random forest,Country,AUS,32,3.37709715742184,3.87076360086056,0.098537676745452
+icu_occupancy_pct,Test,Random forest,Country,AUT,32,3.49088737561475,4.54489890235936,-2.13889896137303
+icu_occupancy_pct,Test,Random forest,Country,BRA,16,2.73426059641882,3.36682897386084,0.844435408185952
+icu_occupancy_pct,Test,Random forest,Country,CAN,32,3.1137713708393,3.77063731851637,-1.08048770119096
+icu_occupancy_pct,Test,Random forest,Country,CHE,32,3.60918526567617,4.44623148318435,-2.74546148986834
+icu_occupancy_pct,Test,Random forest,Country,CHN,16,3.09378555617868,4.02259470334454,-2.62639326008299
+icu_occupancy_pct,Test,Random forest,Country,DEU,32,2.44541933634206,3.10302384338281,-1.2451809835314
+icu_occupancy_pct,Test,Random forest,Country,DNK,32,3.06875267195484,3.64137975725875,-0.161578905033114
+icu_occupancy_pct,Test,Random forest,Country,EGY,16,5.36072291313021,6.2547317228069,-5.27059983690229
+icu_occupancy_pct,Test,Random forest,Country,ESP,32,3.13540388396446,4.16816458302477,-0.581325412991233
+icu_occupancy_pct,Test,Random forest,Country,ETH,16,4.6890378745763,5.71113858910245,-2.0773867369804
+icu_occupancy_pct,Test,Random forest,Country,FIN,32,2.77965352113752,3.34754240549893,-1.17270164416502
+icu_occupancy_pct,Test,Random forest,Country,FRA,32,2.90730466002245,3.7187931049874,-0.143399311833464
+icu_occupancy_pct,Test,Random forest,Country,GBR,48,2.50136465807726,3.137320403514,0.124103323413469
+icu_occupancy_pct,Test,Random forest,Country,IND,16,4.36786026713924,5.40005071447276,-3.06530236143101
+icu_occupancy_pct,Test,Random forest,Country,IRL,32,3.79442798810661,4.98874034781579,-3.44212557196525
+icu_occupancy_pct,Test,Random forest,Country,ITA,32,2.86884092534,3.59207466576449,-1.50262496267682
+icu_occupancy_pct,Test,Random forest,Country,JPN,32,4.09026721200365,5.33465340159594,-3.14968236838253
+icu_occupancy_pct,Test,Random forest,Country,KEN,16,2.54971032709299,3.46104498794819,-1.38713840019106
+icu_occupancy_pct,Test,Random forest,Country,KOR,32,2.44097470163723,3.16830574315393,-1.020659726885
+icu_occupancy_pct,Test,Random forest,Country,MEX,16,4.21269192513908,5.1060748469752,-2.79607321154279
+icu_occupancy_pct,Test,Random forest,Country,MWI,16,4.68367967166985,5.90349683939184,-1.74573921509742
+icu_occupancy_pct,Test,Random forest,Country,NGA,16,5.15548656485604,5.85557606997507,-3.36636371541876
+icu_occupancy_pct,Test,Random forest,Country,NLD,32,4.37788281628561,5.37891943829095,-3.52159507013574
+icu_occupancy_pct,Test,Random forest,Country,NOR,32,4.15803961769867,5.10234678646591,-3.31455392392279
+icu_occupancy_pct,Test,Random forest,Country,NZL,32,3.3915051096178,4.27413646685701,-2.08739619719449
+icu_occupancy_pct,Test,Random forest,Country,RWA,16,4.22083634554762,5.11570192371745,-2.45265626921246
+icu_occupancy_pct,Test,Random forest,Country,SWE,32,2.58546916467717,3.57094956364583,-1.26469106674456
+icu_occupancy_pct,Test,Random forest,Country,TUR,16,2.67202489802591,3.46146317192226,-0.952470729241099
+icu_occupancy_pct,Test,Random forest,Country,UGA,16,4.47131865028818,5.56370860575389,-0.339681757873842
+icu_occupancy_pct,Test,Random forest,Country,USA,48,3.77889173992016,4.57782403525488,-1.77554165617799
+icu_occupancy_pct,Test,Random forest,Country,ZAF,16,3.47859847956961,4.40559329890484,-1.0661930013169
+icu_occupancy_pct,Test,Gradient boosting,Overall,All,848,3.47003331806978,4.39035804771376,-1.64132119464553
+icu_occupancy_pct,Test,Gradient boosting,Income group,High income,640,3.25120616748436,4.1101078477822,-1.44711161284556
+icu_occupancy_pct,Test,Gradient boosting,Income group,Low income,64,4.70303226521999,5.84606186743058,-1.88718663917943
+icu_occupancy_pct,Test,Gradient boosting,Income group,Lower middle income,64,4.62050941320081,5.54767523938395,-3.36484320020892
+icu_occupancy_pct,Test,Gradient boosting,Income group,Upper middle income,80,3.31387048892808,4.14863592578551,-1.61948788896742
+icu_occupancy_pct,Test,Gradient boosting,Country,AUS,32,3.49451158954201,3.9886642226869,0.593544550072566
+icu_occupancy_pct,Test,Gradient boosting,Country,AUT,32,3.52514634328538,4.64755923021858,-2.28407772104099
+icu_occupancy_pct,Test,Gradient boosting,Country,BRA,16,2.52823005454654,3.04107849664284,0.691724395210004
+icu_occupancy_pct,Test,Gradient boosting,Country,CAN,32,3.22571248014722,3.85218702212384,-1.50686382706589
+icu_occupancy_pct,Test,Gradient boosting,Country,CHE,32,3.62508309832362,4.42375745677969,-2.25687836787567
+icu_occupancy_pct,Test,Gradient boosting,Country,CHN,16,3.34353137272431,4.30657739325791,-2.96511387914933
+icu_occupancy_pct,Test,Gradient boosting,Country,DEU,32,2.42627481173045,3.09624357421816,-0.725985906471383
+icu_occupancy_pct,Test,Gradient boosting,Country,DNK,32,3.30885257741235,3.78142509590908,0.146414772233932
+icu_occupancy_pct,Test,Gradient boosting,Country,EGY,16,6.83887429740667,7.42524602952711,-6.83887429740667
+icu_occupancy_pct,Test,Gradient boosting,Country,ESP,32,2.93570057689559,3.93303894015652,-0.716484196660774
+icu_occupancy_pct,Test,Gradient boosting,Country,ETH,16,4.42388264777479,5.34793665742274,-1.592565835617
+icu_occupancy_pct,Test,Gradient boosting,Country,FIN,32,2.69620822392654,3.19396896152525,-0.59059799490283
+icu_occupancy_pct,Test,Gradient boosting,Country,FRA,32,2.86807794184871,3.67557447439468,-0.506509061624802
+icu_occupancy_pct,Test,Gradient boosting,Country,GBR,48,2.30441873974765,2.80362021571771,-0.0163926984115662
+icu_occupancy_pct,Test,Gradient boosting,Country,IND,16,4.43240977475649,5.51960182602469,-3.33334649203548
+icu_occupancy_pct,Test,Gradient boosting,Country,IRL,32,3.89702580792754,5.03072741990647,-3.5788336300252
+icu_occupancy_pct,Test,Gradient boosting,Country,ITA,32,2.85447612049294,3.66585135582189,-1.79275741093927
+icu_occupancy_pct,Test,Gradient boosting,Country,JPN,32,4.57101097765101,5.7298821862076,-3.65342352738309
+icu_occupancy_pct,Test,Gradient boosting,Country,KEN,16,2.66809993868848,3.50050890894593,-0.608201145546707
+icu_occupancy_pct,Test,Gradient boosting,Country,KOR,32,2.40719083379872,2.99226269137934,-1.02508224058062
+icu_occupancy_pct,Test,Gradient boosting,Country,MEX,16,4.35663181416025,5.25374795840473,-2.77546010616233
+icu_occupancy_pct,Test,Gradient boosting,Country,MWI,16,5.11696328822561,6.71884554813735,-2.32305937499268
+icu_occupancy_pct,Test,Gradient boosting,Country,NGA,16,4.5426536419516,5.02523200541248,-2.67895086584683
+icu_occupancy_pct,Test,Gradient boosting,Country,NLD,32,4.49069282199359,5.46099737153637,-3.5839461581801
+icu_occupancy_pct,Test,Gradient boosting,Country,NOR,32,3.72974142180685,4.49145223869895,-2.3325573393424
+icu_occupancy_pct,Test,Gradient boosting,Country,NZL,32,3.25709204343522,4.11185437120867,-1.42375926948219
+icu_occupancy_pct,Test,Gradient boosting,Country,RWA,16,4.62124688377885,5.3885262298092,-2.12810238170566
+icu_occupancy_pct,Test,Gradient boosting,Country,SWE,32,2.56602373002292,3.46526202053313,-0.632877555266281
+icu_occupancy_pct,Test,Gradient boosting,Country,TUR,16,2.74221298213248,3.51715779655088,-1.49297180262711
+icu_occupancy_pct,Test,Gradient boosting,Country,UGA,16,4.65003624110073,5.82462277838066,-1.50501896440238
+icu_occupancy_pct,Test,Gradient boosting,Country,USA,48,3.79244922655012,4.59290779557555,-2.03131221650589
+icu_occupancy_pct,Test,Gradient boosting,Country,ZAF,16,3.59874622107679,4.27654841904624,-1.55561805210833

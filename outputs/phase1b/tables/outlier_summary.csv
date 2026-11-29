@@ -1,0 +1,99 @@
+﻿category,valid_metric_values,flagged_metric_values,flagged_percent,dataset,dimension
+avg_length_of_stay_days,5936,597,10.0572776280323,fact_health_performance.csv,metric
+beds_per_1000,5936,527,8.87803234501348,fact_health_performance.csv,metric
+cancer_incidence_per_100k,5936,0,0,fact_health_performance.csv,metric
+cardiovascular_prevalence_pct,5936,0,0,fact_health_performance.csv,metric
+diabetes_prevalence_pct,5936,499,8.40633423180593,fact_health_performance.csv,metric
+ed_4hr_pct,5936,176,2.96495956873315,fact_health_performance.csv,metric
+elective_wait_weeks,5936,136,2.2911051212938,fact_health_performance.csv,metric
+excess_mortality_per_100k,5936,82,1.38140161725067,fact_health_performance.csv,metric
+health_spend_per_capita_usd,5936,766,12.9043126684636,fact_health_performance.csv,metric
+icu_occupancy_pct,5936,74,1.2466307277628,fact_health_performance.csv,metric
+mortality_per_1000,5936,73,1.22978436657682,fact_health_performance.csv,metric
+readmission_30d_pct,5936,97,1.63409703504043,fact_health_performance.csv,metric
+respiratory_illness_pct,5936,40,0.673854447439353,fact_health_performance.csv,metric
+Australia,2912,82,2.81593406593407,fact_health_performance.csv,country_name
+Austria,2912,23,0.789835164835165,fact_health_performance.csv,country_name
+Brazil,1456,126,8.65384615384615,fact_health_performance.csv,country_name
+Canada,2912,1,0.0343406593406593,fact_health_performance.csv,country_name
+China,1456,171,11.7445054945055,fact_health_performance.csv,country_name
+Denmark,2912,3,0.103021978021978,fact_health_performance.csv,country_name
+Egypt,1456,29,1.99175824175824,fact_health_performance.csv,country_name
+Ethiopia,1456,45,3.09065934065934,fact_health_performance.csv,country_name
+Finland,2912,5,0.171703296703297,fact_health_performance.csv,country_name
+France,2912,66,2.26648351648352,fact_health_performance.csv,country_name
+Germany,2912,18,0.618131868131868,fact_health_performance.csv,country_name
+India,1456,0,0,fact_health_performance.csv,country_name
+Ireland,2912,8,0.274725274725275,fact_health_performance.csv,country_name
+Italy,2912,48,1.64835164835165,fact_health_performance.csv,country_name
+Japan,2912,507,17.4107142857143,fact_health_performance.csv,country_name
+Kenya,1456,30,2.06043956043956,fact_health_performance.csv,country_name
+Malawi,1456,47,3.22802197802198,fact_health_performance.csv,country_name
+Mexico,1456,14,0.961538461538462,fact_health_performance.csv,country_name
+Netherlands,2912,9,0.309065934065934,fact_health_performance.csv,country_name
+New Zealand,2912,2,0.0686813186813187,fact_health_performance.csv,country_name
+Nigeria,1456,43,2.9532967032967,fact_health_performance.csv,country_name
+Norway,2912,34,1.16758241758242,fact_health_performance.csv,country_name
+Rwanda,1456,13,0.892857142857143,fact_health_performance.csv,country_name
+South Africa,1456,31,2.12912087912088,fact_health_performance.csv,country_name
+South Korea,2912,494,16.9642857142857,fact_health_performance.csv,country_name
+Spain,2912,176,6.04395604395604,fact_health_performance.csv,country_name
+Sweden,2912,46,1.57967032967033,fact_health_performance.csv,country_name
+Switzerland,2912,231,7.93269230769231,fact_health_performance.csv,country_name
+Türkiye,1456,73,5.01373626373626,fact_health_performance.csv,country_name
+Uganda,1456,16,1.0989010989011,fact_health_performance.csv,country_name
+United Kingdom,4368,3,0.0686813186813187,fact_health_performance.csv,country_name
+United States,4368,673,15.4075091575092,fact_health_performance.csv,country_name
+High income,58240,2429,4.17067307692308,fact_health_performance.csv,income_group
+Low income,5824,121,2.07760989010989,fact_health_performance.csv,income_group
+Lower middle income,5824,102,1.75137362637363,fact_health_performance.csv,income_group
+Upper middle income,7280,415,5.70054945054945,fact_health_performance.csv,income_group
+Acute Pandemic,16536,684,4.13642960812772,fact_health_performance.csv,pandemic_phase
+Post-Pandemic,22048,816,3.70101596516691,fact_health_performance.csv,pandemic_phase
+Pre-Pandemic,24804,1012,4.07998709885502,fact_health_performance.csv,pandemic_phase
+Recovery,13780,555,4.02757619738752,fact_health_performance.csv,pandemic_phase
+burnout_index,1484,20,1.34770889487871,workforce.csv,metric
+doctors_per_1000,1484,28,1.88679245283019,workforce.csv,metric
+international_recruit_pct,1484,37,2.49326145552561,workforce.csv,metric
+nurses_per_1000,1484,46,3.09973045822102,workforce.csv,metric
+vacancy_rate_pct,1484,64,4.31266846361186,workforce.csv,metric
+Australia,280,1,0.357142857142857,workforce.csv,country_name
+Austria,280,0,0,workforce.csv,country_name
+Brazil,140,29,20.7142857142857,workforce.csv,country_name
+Canada,280,1,0.357142857142857,workforce.csv,country_name
+China,140,9,6.42857142857143,workforce.csv,country_name
+Denmark,280,0,0,workforce.csv,country_name
+Egypt,140,2,1.42857142857143,workforce.csv,country_name
+Ethiopia,140,0,0,workforce.csv,country_name
+Finland,280,7,2.5,workforce.csv,country_name
+France,280,3,1.07142857142857,workforce.csv,country_name
+Germany,280,0,0,workforce.csv,country_name
+India,140,1,0.714285714285714,workforce.csv,country_name
+Ireland,280,0,0,workforce.csv,country_name
+Italy,280,0,0,workforce.csv,country_name
+Japan,280,1,0.357142857142857,workforce.csv,country_name
+Kenya,140,11,7.85714285714286,workforce.csv,country_name
+Malawi,140,1,0.714285714285714,workforce.csv,country_name
+Mexico,140,0,0,workforce.csv,country_name
+Netherlands,280,0,0,workforce.csv,country_name
+New Zealand,280,1,0.357142857142857,workforce.csv,country_name
+Nigeria,140,2,1.42857142857143,workforce.csv,country_name
+Norway,280,11,3.92857142857143,workforce.csv,country_name
+Rwanda,140,1,0.714285714285714,workforce.csv,country_name
+South Africa,140,58,41.4285714285714,workforce.csv,country_name
+South Korea,280,2,0.714285714285714,workforce.csv,country_name
+Spain,280,0,0,workforce.csv,country_name
+Sweden,280,4,1.42857142857143,workforce.csv,country_name
+Switzerland,280,8,2.85714285714286,workforce.csv,country_name
+Türkiye,140,0,0,workforce.csv,country_name
+Uganda,140,2,1.42857142857143,workforce.csv,country_name
+United Kingdom,420,39,9.28571428571429,workforce.csv,country_name
+United States,420,1,0.238095238095238,workforce.csv,country_name
+High income,5600,79,1.41071428571429,workforce.csv,income_group
+Low income,560,4,0.714285714285714,workforce.csv,income_group
+Lower middle income,560,16,2.85714285714286,workforce.csv,income_group
+Upper middle income,700,96,13.7142857142857,workforce.csv,income_group
+Acute Pandemic,1060,26,2.45283018867925,workforce.csv,pandemic_phase
+Post-Pandemic,2120,63,2.97169811320755,workforce.csv,pandemic_phase
+Pre-Pandemic,2120,49,2.31132075471698,workforce.csv,pandemic_phase
+Recovery,2120,57,2.68867924528302,workforce.csv,pandemic_phase

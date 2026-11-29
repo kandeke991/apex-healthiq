@@ -1,0 +1,545 @@
+{
+  "status": "Passed",
+  "synthetic_data_disclosure": "APEX HealthIQ • Data Source: 10Alytics 2026 Synthetic Scenario (2018–2024) — Simulated figures for analytical evaluation.",
+  "sources": {
+    "country.csv": {
+      "expected_rows": 32,
+      "observed_rows": 32,
+      "schema_matches": true,
+      "sha256": "b8d0a64643400aa30d0538449f68bdeae9a8b40ad5b582d488afff21cf6539d8",
+      "matches_original": true,
+      "columns": [
+        "country_id",
+        "iso3",
+        "country_name",
+        "who_region",
+        "income_group",
+        "is_oecd_member",
+        "is_eu_member",
+        "healthcare_model",
+        "population_millions"
+      ],
+      "malformed_rows": 0,
+      "duplicate_full_rows": 0,
+      "missing_values": {
+        "country_id": 0,
+        "iso3": 0,
+        "country_name": 0,
+        "who_region": 0,
+        "income_group": 0,
+        "is_oecd_member": 0,
+        "is_eu_member": 0,
+        "healthcare_model": 0,
+        "population_millions": 0
+      },
+      "primary_key": {
+        "columns": [
+          "country_id"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      },
+      "natural_key": {
+        "columns": [
+          "iso3"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      }
+    },
+    "date.csv": {
+      "expected_rows": 28,
+      "observed_rows": 28,
+      "schema_matches": true,
+      "sha256": "d96c5d6a5518e914524ebf38224da8b103be3e5b897731707117d7696cc0c03e",
+      "matches_original": true,
+      "columns": [
+        "date_id",
+        "quarter_start_date",
+        "quarter_end_date",
+        "year",
+        "quarter",
+        "year_quarter",
+        "uk_fiscal_year",
+        "pandemic_phase",
+        "is_acute_pandemic"
+      ],
+      "malformed_rows": 0,
+      "duplicate_full_rows": 0,
+      "missing_values": {
+        "date_id": 0,
+        "quarter_start_date": 0,
+        "quarter_end_date": 0,
+        "year": 0,
+        "quarter": 0,
+        "year_quarter": 0,
+        "uk_fiscal_year": 0,
+        "pandemic_phase": 0,
+        "is_acute_pandemic": 0
+      },
+      "primary_key": {
+        "columns": [
+          "date_id"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      },
+      "natural_key": {
+        "columns": [
+          "year",
+          "quarter"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      }
+    },
+    "health_system.csv": {
+      "expected_rows": 212,
+      "observed_rows": 212,
+      "schema_matches": true,
+      "sha256": "32053d23b0f5b6accbcc7392625f5056d1a76295d2bf2b78f271c5196e97fffa",
+      "matches_original": true,
+      "columns": [
+        "system_id",
+        "country_id",
+        "system_code",
+        "system_name",
+        "area_type",
+        "population_thousands",
+        "hospitals_count"
+      ],
+      "malformed_rows": 0,
+      "duplicate_full_rows": 0,
+      "missing_values": {
+        "system_id": 0,
+        "country_id": 0,
+        "system_code": 0,
+        "system_name": 0,
+        "area_type": 0,
+        "population_thousands": 0,
+        "hospitals_count": 0
+      },
+      "primary_key": {
+        "columns": [
+          "system_id"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      },
+      "natural_key": {
+        "columns": [
+          "system_code"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      }
+    },
+    "fact_health_performance.csv": {
+      "expected_rows": 5936,
+      "observed_rows": 5936,
+      "schema_matches": true,
+      "sha256": "817086491231664e70d518a7fc14448d24d48ba2db3cd3e0afc5f66be5c9399c",
+      "matches_original": true,
+      "columns": [
+        "perf_id",
+        "system_id",
+        "country_id",
+        "date_id",
+        "beds_per_1000",
+        "icu_occupancy_pct",
+        "ed_4hr_pct",
+        "elective_wait_weeks",
+        "excess_mortality_per_100k",
+        "mortality_per_1000",
+        "readmission_30d_pct",
+        "avg_length_of_stay_days",
+        "cardiovascular_prevalence_pct",
+        "diabetes_prevalence_pct",
+        "cancer_incidence_per_100k",
+        "respiratory_illness_pct",
+        "health_spend_per_capita_usd"
+      ],
+      "malformed_rows": 0,
+      "duplicate_full_rows": 0,
+      "missing_values": {
+        "perf_id": 0,
+        "system_id": 0,
+        "country_id": 0,
+        "date_id": 0,
+        "beds_per_1000": 0,
+        "icu_occupancy_pct": 0,
+        "ed_4hr_pct": 0,
+        "elective_wait_weeks": 0,
+        "excess_mortality_per_100k": 0,
+        "mortality_per_1000": 0,
+        "readmission_30d_pct": 0,
+        "avg_length_of_stay_days": 0,
+        "cardiovascular_prevalence_pct": 0,
+        "diabetes_prevalence_pct": 0,
+        "cancer_incidence_per_100k": 0,
+        "respiratory_illness_pct": 0,
+        "health_spend_per_capita_usd": 0
+      },
+      "primary_key": {
+        "columns": [
+          "perf_id"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      },
+      "natural_key": {
+        "columns": [
+          "system_id",
+          "date_id"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      }
+    },
+    "workforce.csv": {
+      "expected_rows": 1484,
+      "observed_rows": 1484,
+      "schema_matches": true,
+      "sha256": "6fed8883645e343959c2d0bd24464ab4699400f566eaa264577f3666e32c8308",
+      "matches_original": true,
+      "columns": [
+        "workforce_id",
+        "system_id",
+        "country_id",
+        "date_id",
+        "survey_year",
+        "doctors_per_1000",
+        "nurses_per_1000",
+        "vacancy_rate_pct",
+        "burnout_index",
+        "international_recruit_pct"
+      ],
+      "malformed_rows": 0,
+      "duplicate_full_rows": 0,
+      "missing_values": {
+        "workforce_id": 0,
+        "system_id": 0,
+        "country_id": 0,
+        "date_id": 0,
+        "survey_year": 0,
+        "doctors_per_1000": 0,
+        "nurses_per_1000": 0,
+        "vacancy_rate_pct": 0,
+        "burnout_index": 0,
+        "international_recruit_pct": 0
+      },
+      "primary_key": {
+        "columns": [
+          "workforce_id"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      },
+      "natural_key": {
+        "columns": [
+          "system_id",
+          "survey_year"
+        ],
+        "missing_rows": 0,
+        "duplicate_rows": 0
+      }
+    }
+  },
+  "issues": [],
+  "checks": {
+    "schema": "passed",
+    "primary_keys": "passed",
+    "natural_keys": "passed",
+    "foreign_keys": "passed",
+    "numeric_ranges": "passed",
+    "quarter_labels_and_pandemic_phases": "passed",
+    "q4_workforce_dates": "passed",
+    "join_cardinality": "passed"
+  },
+  "processed": {
+    "quarterly_performance": {
+      "rows": 5936,
+      "columns": 39,
+      "key": [
+        "system_id",
+        "date_id"
+      ],
+      "aggregation": "Original region-quarter observations.",
+      "sha256": "3122f1cf89cf3e5938608c22ad957f963123e847034a232915d0d00fd91ad696"
+    },
+    "annual_performance": {
+      "rows": 1484,
+      "columns": 30,
+      "key": [
+        "system_id",
+        "year"
+      ],
+      "aggregation": "Equal-quarter mean of available observations within each region-year in source units.",
+      "sha256": "5fe9aa584ef327e3e0bb41417999bc679a2ddd0c9a7c7c43848314480362e17b"
+    },
+    "annual_workforce_performance": {
+      "rows": 1484,
+      "columns": 38,
+      "key": [
+        "system_id",
+        "year"
+      ],
+      "aggregation": "Equal-quarter mean of available observations within each region-year in source units. Left join to at most one Q4 survey from the same region and year.",
+      "sha256": "eabe8393d0f64870bbf03cb3cd19c2d8ca999efb2254dabcc3bdba14166f8336"
+    },
+    "country_benchmark": {
+      "rows": 224,
+      "columns": 31,
+      "key": [
+        "country_id",
+        "year"
+      ],
+      "aggregation": "Population-weighted region-year means within each country. The performance and survey summaries are independent.",
+      "sha256": "85f52134f727d0cb2630ca1396a2e9c0f319cc653b82195c64e42bd8c8379e24"
+    },
+    "forecast_features": {
+      "rows": 5088,
+      "columns": 19,
+      "key": [
+        "system_id",
+        "year_quarter"
+      ],
+      "aggregation": "One-quarter-ahead target with four consecutive prior quarters and the previous survey year.",
+      "sha256": "8beab269031e32cbc44af738b1089d0977f235e55496fdd6a3a314a41f002843"
+    }
+  },
+  "pandemic_phases": {
+    "Pre-Pandemic": [
+      "2018 Q1",
+      "2020 Q1"
+    ],
+    "Acute Pandemic": [
+      "2020 Q2",
+      "2021 Q3"
+    ],
+    "Recovery": [
+      "2021 Q4",
+      "2022 Q4"
+    ],
+    "Post-Pandemic": [
+      "2023 Q1",
+      "2024 Q4"
+    ]
+  },
+  "general_baseline": "Pre-Pandemic",
+  "brief_annual_baseline_year": 2019,
+  "icu_surge_threshold_pct": 85,
+  "missing_source_cells": 0,
+  "libraries": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1"
+  },
+  "temporal_coverage": {
+    "first_quarter": "2018 Q1",
+    "last_quarter": "2024 Q4",
+    "phase_quarters": {
+      "Pre-Pandemic": 9,
+      "Acute Pandemic": 6,
+      "Recovery": 5,
+      "Post-Pandemic": 8
+    },
+    "missing_calendar_quarters": [],
+    "missing_performance_region_quarters": 0,
+    "missing_performance_examples": [],
+    "missing_workforce_region_years": 0,
+    "missing_workforce_examples": [],
+    "annual_rows_with_fewer_than_four_quarters": 0,
+    "performance_years_without_survey": 0,
+    "survey_years_without_performance": 0
+  },
+  "numeric_profiles": {
+    "population_millions": {
+      "dataset": "country.csv",
+      "unit": "million people",
+      "min": 5.2,
+      "max": 1438.1,
+      "valid_n": 32
+    },
+    "population_thousands": {
+      "dataset": "health_system.csv",
+      "unit": "thousand people",
+      "min": 260,
+      "max": 575240,
+      "valid_n": 212
+    },
+    "hospitals_count": {
+      "dataset": "health_system.csv",
+      "unit": "hospitals",
+      "min": 3,
+      "max": 26297,
+      "valid_n": 212
+    },
+    "beds_per_1000": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "beds per 1,000 population",
+      "min": 0.24,
+      "max": 14.6,
+      "valid_n": 5936
+    },
+    "icu_occupancy_pct": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "%",
+      "min": 42.8,
+      "max": 94.2,
+      "valid_n": 5936
+    },
+    "ed_4hr_pct": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "%",
+      "min": 31.8,
+      "max": 92.6,
+      "valid_n": 5936
+    },
+    "elective_wait_weeks": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "weeks",
+      "min": 4.2,
+      "max": 45.2,
+      "valid_n": 5936
+    },
+    "excess_mortality_per_100k": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "quarterly deaths per 100,000 population",
+      "min": -15.5,
+      "max": 100.1,
+      "valid_n": 5936
+    },
+    "mortality_per_1000": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "annualized deaths per 1,000 population",
+      "min": 4.53,
+      "max": 14.64,
+      "valid_n": 5936
+    },
+    "readmission_30d_pct": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "%",
+      "min": 7.8,
+      "max": 21.2,
+      "valid_n": 5936
+    },
+    "avg_length_of_stay_days": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "days",
+      "min": 3.4,
+      "max": 21.7,
+      "valid_n": 5936
+    },
+    "cardiovascular_prevalence_pct": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "%",
+      "min": 1.72,
+      "max": 14.45,
+      "valid_n": 5936
+    },
+    "diabetes_prevalence_pct": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "%",
+      "min": 1.15,
+      "max": 21.77,
+      "valid_n": 5936
+    },
+    "cancer_incidence_per_100k": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "annualized diagnoses per 100,000 population",
+      "min": 34.9,
+      "max": 895.7,
+      "valid_n": 5936
+    },
+    "respiratory_illness_pct": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "%",
+      "min": 3.76,
+      "max": 14.69,
+      "valid_n": 5936
+    },
+    "health_spend_per_capita_usd": {
+      "dataset": "fact_health_performance.csv",
+      "unit": "annualized USD per person",
+      "min": 23.0,
+      "max": 13988.0,
+      "valid_n": 5936
+    },
+    "doctors_per_1000": {
+      "dataset": "workforce.csv",
+      "unit": "doctors per 1,000 population",
+      "min": 0.05,
+      "max": 6.17,
+      "valid_n": 1484
+    },
+    "nurses_per_1000": {
+      "dataset": "workforce.csv",
+      "unit": "nurses and midwives per 1,000 population",
+      "min": 0.54,
+      "max": 21.06,
+      "valid_n": 1484
+    },
+    "vacancy_rate_pct": {
+      "dataset": "workforce.csv",
+      "unit": "%",
+      "min": 2.8,
+      "max": 25.6,
+      "valid_n": 1484
+    },
+    "burnout_index": {
+      "dataset": "workforce.csv",
+      "unit": "index points",
+      "min": 48.1,
+      "max": 86.2,
+      "valid_n": 1484
+    },
+    "international_recruit_pct": {
+      "dataset": "workforce.csv",
+      "unit": "%",
+      "min": 0.3,
+      "max": 51.5,
+      "valid_n": 1484
+    }
+  },
+  "outliers": {
+    "method": "Flag values outside Q1 − 1.5 × IQR or Q3 + 1.5 × IQR within income group and quarter for performance, or income group and survey year for workforce. Use at least four valid values and a positive IQR.",
+    "flag_count": 3262,
+    "by_source": {
+      "fact_health_performance.csv": 3067,
+      "workforce.csv": 195
+    },
+    "by_metric": {
+      "health_spend_per_capita_usd": 766,
+      "avg_length_of_stay_days": 597,
+      "beds_per_1000": 527,
+      "diabetes_prevalence_pct": 499,
+      "ed_4hr_pct": 176,
+      "elective_wait_weeks": 136,
+      "readmission_30d_pct": 97,
+      "excess_mortality_per_100k": 82,
+      "icu_occupancy_pct": 74,
+      "mortality_per_1000": 73,
+      "vacancy_rate_pct": 64,
+      "nurses_per_1000": 46,
+      "respiratory_illness_pct": 40,
+      "international_recruit_pct": 37,
+      "doctors_per_1000": 28,
+      "burnout_index": 20
+    },
+    "removed_rows": 0
+  },
+  "forecast_features": {
+    "first_target_quarter": "2019 Q1",
+    "last_target_quarter": "2024 Q4",
+    "rows_by_target_year": {
+      "2019": 848,
+      "2020": 848,
+      "2021": 848,
+      "2022": 848,
+      "2023": 848,
+      "2024": 848
+    },
+    "excluded_region_quarters": 848
+  }
+}

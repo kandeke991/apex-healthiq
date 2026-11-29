@@ -1,0 +1,89 @@
+{
+  "claims": 37,
+  "findings": 37,
+  "executive": 5,
+  "classification_counts": {
+    "Measured": 30,
+    "Model estimate": 7,
+    "Scenario projection": 0
+  },
+  "brief_status": {
+    "Complete": 24,
+    "Partial": 2,
+    "Pending": 4
+  },
+  "reconciliation": {
+    "status": "Passed",
+    "tolerance": {
+      "relative": 1e-11,
+      "absolute": 1e-11
+    },
+    "raw_performance_rows_compared": 5936,
+    "raw_workforce_rows_compared": 1484,
+    "region_years_compared": 1484,
+    "country_years_compared": 224,
+    "country_quarters_compared": 896,
+    "independently_recomputed_claims": [
+      "F-01",
+      "F-02",
+      "F-03",
+      "F-04",
+      "F-05",
+      "F-06",
+      "F-07",
+      "F-08",
+      "F-09",
+      "F-10",
+      "F-11",
+      "F-12",
+      "F-13",
+      "F-14",
+      "F-15",
+      "F-16",
+      "F-17",
+      "F-18",
+      "F-31",
+      "F-32",
+      "F-36",
+      "PB-01",
+      "PB-02",
+      "PB-03",
+      "PB-04",
+      "PB-05",
+      "PB-06",
+      "PB-07",
+      "PB-08",
+      "PB-09"
+    ],
+    "independently_refitted_claims": [
+      "F-28",
+      "F-29",
+      "F-37",
+      "PB-10",
+      "PB-11",
+      "PB-12",
+      "PB-13"
+    ],
+    "model_rows_checked": {
+      "controlled_estimates": 248,
+      "lag_estimates": 10,
+      "null_diagnostics": 19,
+      "null_category_contrasts": 51,
+      "holm_supported_lags": 6
+    },
+    "model_tolerance": {
+      "relative": 1e-07,
+      "absolute": 1e-08
+    },
+    "model_records_cross_checked": [
+      "F-28",
+      "F-29",
+      "F-37",
+      "PB-10",
+      "PB-11",
+      "PB-12",
+      "PB-13",
+      "F-13 confidence intervals"
+    ]
+  }
+}

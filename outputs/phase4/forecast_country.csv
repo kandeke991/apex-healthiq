@@ -1,0 +1,481 @@
+iso3,country_name,income_group,year_quarter,stage,forecast_origin,actual,prediction,baseline,metric,model
+AUS,Australia,High income,2024 Q1,Held-out 2024,2023 Q4,10.62,11.1479297916257,11.055,elective_wait_weeks,Gradient boosting
+AUS,Australia,High income,2024 Q2,Held-out 2024,2024 Q1,9.64,10.9340779400781,10.62,elective_wait_weeks,Gradient boosting
+AUS,Australia,High income,2024 Q3,Held-out 2024,2024 Q2,9.895,9.91924344837861,9.64,elective_wait_weeks,Gradient boosting
+AUS,Australia,High income,2024 Q4,Held-out 2024,2024 Q3,9.6,10.1942627878893,9.895,elective_wait_weeks,Gradient boosting
+AUS,Australia,High income,2025 Q1,Forward estimate,2024 Q4,,10.0833663639415,9.6,elective_wait_weeks,Gradient boosting
+AUT,Austria,High income,2024 Q1,Held-out 2024,2023 Q4,11.38,11.9506912451653,12.015,elective_wait_weeks,Gradient boosting
+AUT,Austria,High income,2024 Q2,Held-out 2024,2024 Q1,12.08,11.4549239614816,11.38,elective_wait_weeks,Gradient boosting
+AUT,Austria,High income,2024 Q3,Held-out 2024,2024 Q2,10.705,12.0967402565533,12.08,elective_wait_weeks,Gradient boosting
+AUT,Austria,High income,2024 Q4,Held-out 2024,2024 Q3,10.865,10.8369421469168,10.705,elective_wait_weeks,Gradient boosting
+AUT,Austria,High income,2025 Q1,Forward estimate,2024 Q4,,11.139311452358,10.865,elective_wait_weeks,Gradient boosting
+BRA,Brazil,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,17.77,16.6836645282406,17.32,elective_wait_weeks,Gradient boosting
+BRA,Brazil,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,16.79,17.422207921722,17.77,elective_wait_weeks,Gradient boosting
+BRA,Brazil,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,15.91,16.1073716475241,16.79,elective_wait_weeks,Gradient boosting
+BRA,Brazil,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,16.94,15.540692347721,15.91,elective_wait_weeks,Gradient boosting
+BRA,Brazil,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,16.5271615179191,16.94,elective_wait_weeks,Gradient boosting
+CAN,Canada,High income,2024 Q1,Held-out 2024,2023 Q4,10.05,10.5061228530869,10.235,elective_wait_weeks,Gradient boosting
+CAN,Canada,High income,2024 Q2,Held-out 2024,2024 Q1,9.595,10.4208457424198,10.05,elective_wait_weeks,Gradient boosting
+CAN,Canada,High income,2024 Q3,Held-out 2024,2024 Q2,9.28,9.97115118102334,9.595,elective_wait_weeks,Gradient boosting
+CAN,Canada,High income,2024 Q4,Held-out 2024,2024 Q3,9.315,9.62481471562468,9.28,elective_wait_weeks,Gradient boosting
+CAN,Canada,High income,2025 Q1,Forward estimate,2024 Q4,,9.62744898525254,9.315,elective_wait_weeks,Gradient boosting
+CHE,Switzerland,High income,2024 Q1,Held-out 2024,2023 Q4,12.395,11.7065497769973,11.42,elective_wait_weeks,Gradient boosting
+CHE,Switzerland,High income,2024 Q2,Held-out 2024,2024 Q1,11.215,12.5115248602191,12.395,elective_wait_weeks,Gradient boosting
+CHE,Switzerland,High income,2024 Q3,Held-out 2024,2024 Q2,10.43,11.4747103085832,11.215,elective_wait_weeks,Gradient boosting
+CHE,Switzerland,High income,2024 Q4,Held-out 2024,2024 Q3,11.225,10.7742289317102,10.43,elective_wait_weeks,Gradient boosting
+CHE,Switzerland,High income,2025 Q1,Forward estimate,2024 Q4,,11.401651832661,11.225,elective_wait_weeks,Gradient boosting
+CHN,China,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,11.44,11.9490983531334,11.95,elective_wait_weeks,Gradient boosting
+CHN,China,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,11.55,11.4708924634797,11.44,elective_wait_weeks,Gradient boosting
+CHN,China,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,11.3,11.6517511095033,11.55,elective_wait_weeks,Gradient boosting
+CHN,China,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,10.2,11.5139649685588,11.3,elective_wait_weeks,Gradient boosting
+CHN,China,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,10.644022582543,10.2,elective_wait_weeks,Gradient boosting
+DEU,Germany,High income,2024 Q1,Held-out 2024,2023 Q4,8.93,9.34406180198978,8.945,elective_wait_weeks,Gradient boosting
+DEU,Germany,High income,2024 Q2,Held-out 2024,2024 Q1,9.1,9.2727788073805,8.93,elective_wait_weeks,Gradient boosting
+DEU,Germany,High income,2024 Q3,Held-out 2024,2024 Q2,8.65,9.45084531144346,9.1,elective_wait_weeks,Gradient boosting
+DEU,Germany,High income,2024 Q4,Held-out 2024,2024 Q3,8.985,9.07949304924334,8.65,elective_wait_weeks,Gradient boosting
+DEU,Germany,High income,2025 Q1,Forward estimate,2024 Q4,,9.44603455679177,8.985,elective_wait_weeks,Gradient boosting
+DNK,Denmark,High income,2024 Q1,Held-out 2024,2023 Q4,9.425,9.27003014857268,9.035,elective_wait_weeks,Gradient boosting
+DNK,Denmark,High income,2024 Q2,Held-out 2024,2024 Q1,9.69,9.71936874045024,9.425,elective_wait_weeks,Gradient boosting
+DNK,Denmark,High income,2024 Q3,Held-out 2024,2024 Q2,9.62,10.0798457625729,9.69,elective_wait_weeks,Gradient boosting
+DNK,Denmark,High income,2024 Q4,Held-out 2024,2024 Q3,9.235,10.0466839304888,9.62,elective_wait_weeks,Gradient boosting
+DNK,Denmark,High income,2025 Q1,Forward estimate,2024 Q4,,9.82653577090039,9.235,elective_wait_weeks,Gradient boosting
+EGY,Egypt,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,9.12,10.0943674255292,9.8,elective_wait_weeks,Gradient boosting
+EGY,Egypt,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,9.33,9.4910758621301,9.12,elective_wait_weeks,Gradient boosting
+EGY,Egypt,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,9.15,9.6909299891372,9.33,elective_wait_weeks,Gradient boosting
+EGY,Egypt,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,9.15,9.50622621542049,9.15,elective_wait_weeks,Gradient boosting
+EGY,Egypt,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,9.69735203428303,9.15,elective_wait_weeks,Gradient boosting
+ESP,Spain,High income,2024 Q1,Held-out 2024,2023 Q4,13.08,12.9192587800613,12.495,elective_wait_weeks,Gradient boosting
+ESP,Spain,High income,2024 Q2,Held-out 2024,2024 Q1,12.455,13.5606648706738,13.08,elective_wait_weeks,Gradient boosting
+ESP,Spain,High income,2024 Q3,Held-out 2024,2024 Q2,11.635,13.046545668687,12.455,elective_wait_weeks,Gradient boosting
+ESP,Spain,High income,2024 Q4,Held-out 2024,2024 Q3,12.09,12.3003483473853,11.635,elective_wait_weeks,Gradient boosting
+ESP,Spain,High income,2025 Q1,Forward estimate,2024 Q4,,12.7728488171842,12.09,elective_wait_weeks,Gradient boosting
+ETH,Ethiopia,Low income,2024 Q1,Held-out 2024,2023 Q4,16.27,15.823142948014,16.08,elective_wait_weeks,Gradient boosting
+ETH,Ethiopia,Low income,2024 Q2,Held-out 2024,2024 Q1,16.17,16.1051386836945,16.27,elective_wait_weeks,Gradient boosting
+ETH,Ethiopia,Low income,2024 Q3,Held-out 2024,2024 Q2,14.83,15.8522959865629,16.17,elective_wait_weeks,Gradient boosting
+ETH,Ethiopia,Low income,2024 Q4,Held-out 2024,2024 Q3,14.76,14.9805840602865,14.83,elective_wait_weeks,Gradient boosting
+ETH,Ethiopia,Low income,2025 Q1,Forward estimate,2024 Q4,,14.9459866072507,14.76,elective_wait_weeks,Gradient boosting
+FIN,Finland,High income,2024 Q1,Held-out 2024,2023 Q4,8.24,8.98946238987062,8.305,elective_wait_weeks,Gradient boosting
+FIN,Finland,High income,2024 Q2,Held-out 2024,2024 Q1,8.315,8.8314386593852,8.24,elective_wait_weeks,Gradient boosting
+FIN,Finland,High income,2024 Q3,Held-out 2024,2024 Q2,8.825,8.97219770141958,8.315,elective_wait_weeks,Gradient boosting
+FIN,Finland,High income,2024 Q4,Held-out 2024,2024 Q3,8.45,9.2849871707908,8.825,elective_wait_weeks,Gradient boosting
+FIN,Finland,High income,2025 Q1,Forward estimate,2024 Q4,,9.15112284596619,8.45,elective_wait_weeks,Gradient boosting
+FRA,France,High income,2024 Q1,Held-out 2024,2023 Q4,18.025,17.7269566174855,18.36,elective_wait_weeks,Gradient boosting
+FRA,France,High income,2024 Q2,Held-out 2024,2024 Q1,17.6,17.668576888332,18.025,elective_wait_weeks,Gradient boosting
+FRA,France,High income,2024 Q3,Held-out 2024,2024 Q2,15.765,16.953557132882,17.6,elective_wait_weeks,Gradient boosting
+FRA,France,High income,2024 Q4,Held-out 2024,2024 Q3,16,15.3956644332967,15.765,elective_wait_weeks,Gradient boosting
+FRA,France,High income,2025 Q1,Forward estimate,2024 Q4,,15.9882428087842,16,elective_wait_weeks,Gradient boosting
+GBR,United Kingdom,High income,2024 Q1,Held-out 2024,2023 Q4,15.4566767398064,15.3086260629839,15.7033255959941,elective_wait_weeks,Gradient boosting
+GBR,United Kingdom,High income,2024 Q2,Held-out 2024,2024 Q1,15.6433597570767,15.518975956547,15.4566767398064,elective_wait_weeks,Gradient boosting
+GBR,United Kingdom,High income,2024 Q3,Held-out 2024,2024 Q2,15.436679367582,15.4430690131445,15.6433597570767,elective_wait_weeks,Gradient boosting
+GBR,United Kingdom,High income,2024 Q4,Held-out 2024,2024 Q3,15.1500138688156,15.2912503170035,15.436679367582,elective_wait_weeks,Gradient boosting
+GBR,United Kingdom,High income,2025 Q1,Forward estimate,2024 Q4,,15.2096520847943,15.1500138688156,elective_wait_weeks,Gradient boosting
+IND,India,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,14.71,15.5970159660001,16.12,elective_wait_weeks,Gradient boosting
+IND,India,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,14.13,14.5623307762731,14.71,elective_wait_weeks,Gradient boosting
+IND,India,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,12.98,14.105589683451,14.13,elective_wait_weeks,Gradient boosting
+IND,India,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,14.03,12.8333204169129,12.98,elective_wait_weeks,Gradient boosting
+IND,India,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,14.2597373941344,14.03,elective_wait_weeks,Gradient boosting
+IRL,Ireland,High income,2024 Q1,Held-out 2024,2023 Q4,11.675,11.5739705316355,11.71,elective_wait_weeks,Gradient boosting
+IRL,Ireland,High income,2024 Q2,Held-out 2024,2024 Q1,10.74,11.5695809521284,11.675,elective_wait_weeks,Gradient boosting
+IRL,Ireland,High income,2024 Q3,Held-out 2024,2024 Q2,11.165,10.8285625089601,10.74,elective_wait_weeks,Gradient boosting
+IRL,Ireland,High income,2024 Q4,Held-out 2024,2024 Q3,10,11.0188821688317,11.165,elective_wait_weeks,Gradient boosting
+IRL,Ireland,High income,2025 Q1,Forward estimate,2024 Q4,,10.2496761178838,10,elective_wait_weeks,Gradient boosting
+ITA,Italy,High income,2024 Q1,Held-out 2024,2023 Q4,14.69,14.9450489384364,15.165,elective_wait_weeks,Gradient boosting
+ITA,Italy,High income,2024 Q2,Held-out 2024,2024 Q1,13.945,14.6455317838954,14.69,elective_wait_weeks,Gradient boosting
+ITA,Italy,High income,2024 Q3,Held-out 2024,2024 Q2,13.605,13.7859814220118,13.945,elective_wait_weeks,Gradient boosting
+ITA,Italy,High income,2024 Q4,Held-out 2024,2024 Q3,13.815,13.5931775416157,13.605,elective_wait_weeks,Gradient boosting
+ITA,Italy,High income,2025 Q1,Forward estimate,2024 Q4,,13.9941808757215,13.815,elective_wait_weeks,Gradient boosting
+JPN,Japan,High income,2024 Q1,Held-out 2024,2023 Q4,10.01,10.1800997500576,10.075,elective_wait_weeks,Gradient boosting
+JPN,Japan,High income,2024 Q2,Held-out 2024,2024 Q1,10.165,10.168356128574,10.01,elective_wait_weeks,Gradient boosting
+JPN,Japan,High income,2024 Q3,Held-out 2024,2024 Q2,9.475,10.2581513034562,10.165,elective_wait_weeks,Gradient boosting
+JPN,Japan,High income,2024 Q4,Held-out 2024,2024 Q3,9.98,9.71743195865654,9.475,elective_wait_weeks,Gradient boosting
+JPN,Japan,High income,2025 Q1,Forward estimate,2024 Q4,,10.2581709969565,9.98,elective_wait_weeks,Gradient boosting
+KEN,Kenya,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,14.57,13.9665695576914,14.18,elective_wait_weeks,Gradient boosting
+KEN,Kenya,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,14.85,14.5385880547106,14.57,elective_wait_weeks,Gradient boosting
+KEN,Kenya,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,14.16,14.9053562327723,14.85,elective_wait_weeks,Gradient boosting
+KEN,Kenya,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,13.16,14.2621303369715,14.16,elective_wait_weeks,Gradient boosting
+KEN,Kenya,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,13.6625621897017,13.16,elective_wait_weeks,Gradient boosting
+KOR,South Korea,High income,2024 Q1,Held-out 2024,2023 Q4,13.655,14.4964375517993,14.63,elective_wait_weeks,Gradient boosting
+KOR,South Korea,High income,2024 Q2,Held-out 2024,2024 Q1,14.24,13.6159432135122,13.655,elective_wait_weeks,Gradient boosting
+KOR,South Korea,High income,2024 Q3,Held-out 2024,2024 Q2,13.635,14.2548739764916,14.24,elective_wait_weeks,Gradient boosting
+KOR,South Korea,High income,2024 Q4,Held-out 2024,2024 Q3,14.015,13.5952832329736,13.635,elective_wait_weeks,Gradient boosting
+KOR,South Korea,High income,2025 Q1,Forward estimate,2024 Q4,,13.9626671271954,14.015,elective_wait_weeks,Gradient boosting
+MEX,Mexico,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,13.88,13.4829889470002,13.59,elective_wait_weeks,Gradient boosting
+MEX,Mexico,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,13.4,13.8281238351898,13.88,elective_wait_weeks,Gradient boosting
+MEX,Mexico,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,12.44,13.3654021055764,13.4,elective_wait_weeks,Gradient boosting
+MEX,Mexico,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,13.56,12.2471895669101,12.44,elective_wait_weeks,Gradient boosting
+MEX,Mexico,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,13.5293241444607,13.56,elective_wait_weeks,Gradient boosting
+MWI,Malawi,Low income,2024 Q1,Held-out 2024,2023 Q4,15,16.7680572703915,17.26,elective_wait_weeks,Gradient boosting
+MWI,Malawi,Low income,2024 Q2,Held-out 2024,2024 Q1,15.3,14.927183477787,15,elective_wait_weeks,Gradient boosting
+MWI,Malawi,Low income,2024 Q3,Held-out 2024,2024 Q2,15.06,15.0817096121,15.3,elective_wait_weeks,Gradient boosting
+MWI,Malawi,Low income,2024 Q4,Held-out 2024,2024 Q3,13.87,14.8660135509387,15.06,elective_wait_weeks,Gradient boosting
+MWI,Malawi,Low income,2025 Q1,Forward estimate,2024 Q4,,14.2392479717848,13.87,elective_wait_weeks,Gradient boosting
+NGA,Nigeria,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,13.97,14.6541422962677,14.34,elective_wait_weeks,Gradient boosting
+NGA,Nigeria,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,13.44,14.1248347331446,13.97,elective_wait_weeks,Gradient boosting
+NGA,Nigeria,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,15.69,13.7831121662553,13.44,elective_wait_weeks,Gradient boosting
+NGA,Nigeria,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,14.19,15.8791571946257,15.69,elective_wait_weeks,Gradient boosting
+NGA,Nigeria,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,14.2975586587212,14.19,elective_wait_weeks,Gradient boosting
+NLD,Netherlands,High income,2024 Q1,Held-out 2024,2023 Q4,15.315,14.9059455993054,15.275,elective_wait_weeks,Gradient boosting
+NLD,Netherlands,High income,2024 Q2,Held-out 2024,2024 Q1,13.945,14.939954013763,15.315,elective_wait_weeks,Gradient boosting
+NLD,Netherlands,High income,2024 Q3,Held-out 2024,2024 Q2,13.69,13.9000988400246,13.945,elective_wait_weeks,Gradient boosting
+NLD,Netherlands,High income,2024 Q4,Held-out 2024,2024 Q3,13.265,13.7284013506333,13.69,elective_wait_weeks,Gradient boosting
+NLD,Netherlands,High income,2025 Q1,Forward estimate,2024 Q4,,13.2931216357065,13.265,elective_wait_weeks,Gradient boosting
+NOR,Norway,High income,2024 Q1,Held-out 2024,2023 Q4,8.48,8.38095172648334,8.1,elective_wait_weeks,Gradient boosting
+NOR,Norway,High income,2024 Q2,Held-out 2024,2024 Q1,7.54,8.69411104671559,8.48,elective_wait_weeks,Gradient boosting
+NOR,Norway,High income,2024 Q3,Held-out 2024,2024 Q2,8.13,7.9770866576038,7.54,elective_wait_weeks,Gradient boosting
+NOR,Norway,High income,2024 Q4,Held-out 2024,2024 Q3,7.61,8.47213347768443,8.13,elective_wait_weeks,Gradient boosting
+NOR,Norway,High income,2025 Q1,Forward estimate,2024 Q4,,8.20207689823491,7.61,elective_wait_weeks,Gradient boosting
+NZL,New Zealand,High income,2024 Q1,Held-out 2024,2023 Q4,6.77,7.6216787766888,6.915,elective_wait_weeks,Gradient boosting
+NZL,New Zealand,High income,2024 Q2,Held-out 2024,2024 Q1,7.005,7.1996312701247,6.77,elective_wait_weeks,Gradient boosting
+NZL,New Zealand,High income,2024 Q3,Held-out 2024,2024 Q2,6.655,7.48000309043819,7.005,elective_wait_weeks,Gradient boosting
+NZL,New Zealand,High income,2024 Q4,Held-out 2024,2024 Q3,6.61,7.16850184085563,6.655,elective_wait_weeks,Gradient boosting
+NZL,New Zealand,High income,2025 Q1,Forward estimate,2024 Q4,,7.34220198882629,6.61,elective_wait_weeks,Gradient boosting
+RWA,Rwanda,Low income,2024 Q1,Held-out 2024,2023 Q4,11.61,12.2696319959593,11.86,elective_wait_weeks,Gradient boosting
+RWA,Rwanda,Low income,2024 Q2,Held-out 2024,2024 Q1,11.66,11.9600936193421,11.61,elective_wait_weeks,Gradient boosting
+RWA,Rwanda,Low income,2024 Q3,Held-out 2024,2024 Q2,10.28,12.0326592393378,11.66,elective_wait_weeks,Gradient boosting
+RWA,Rwanda,Low income,2024 Q4,Held-out 2024,2024 Q3,10.96,10.9215803511015,10.28,elective_wait_weeks,Gradient boosting
+RWA,Rwanda,Low income,2025 Q1,Forward estimate,2024 Q4,,11.3428067545204,10.96,elective_wait_weeks,Gradient boosting
+SWE,Sweden,High income,2024 Q1,Held-out 2024,2023 Q4,8.915,9.06860774182134,8.975,elective_wait_weeks,Gradient boosting
+SWE,Sweden,High income,2024 Q2,Held-out 2024,2024 Q1,9.23,9.02262123142188,8.915,elective_wait_weeks,Gradient boosting
+SWE,Sweden,High income,2024 Q3,Held-out 2024,2024 Q2,8.795,9.34222802016394,9.23,elective_wait_weeks,Gradient boosting
+SWE,Sweden,High income,2024 Q4,Held-out 2024,2024 Q3,8.325,8.94468755724636,8.795,elective_wait_weeks,Gradient boosting
+SWE,Sweden,High income,2025 Q1,Forward estimate,2024 Q4,,8.59568920650055,8.325,elective_wait_weeks,Gradient boosting
+TUR,Türkiye,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,13.88,15.7171172410275,15.89,elective_wait_weeks,Gradient boosting
+TUR,Türkiye,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,14.22,14.1972234848789,13.88,elective_wait_weeks,Gradient boosting
+TUR,Türkiye,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,13.43,14.3666705960186,14.22,elective_wait_weeks,Gradient boosting
+TUR,Türkiye,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,12.86,13.6178558141485,13.43,elective_wait_weeks,Gradient boosting
+TUR,Türkiye,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,13.1225473957895,12.86,elective_wait_weeks,Gradient boosting
+UGA,Uganda,Low income,2024 Q1,Held-out 2024,2023 Q4,15.17,14.2671965017809,14.62,elective_wait_weeks,Gradient boosting
+UGA,Uganda,Low income,2024 Q2,Held-out 2024,2024 Q1,15.27,14.9350169430991,15.17,elective_wait_weeks,Gradient boosting
+UGA,Uganda,Low income,2024 Q3,Held-out 2024,2024 Q2,14.73,14.9738360155183,15.27,elective_wait_weeks,Gradient boosting
+UGA,Uganda,Low income,2024 Q4,Held-out 2024,2024 Q3,14.68,14.4458836894616,14.73,elective_wait_weeks,Gradient boosting
+UGA,Uganda,Low income,2025 Q1,Forward estimate,2024 Q4,,14.6522959975345,14.68,elective_wait_weeks,Gradient boosting
+USA,United States,High income,2024 Q1,Held-out 2024,2023 Q4,7.84333270981974,8.81659689675499,8.58666898257428,elective_wait_weeks,Gradient boosting
+USA,United States,High income,2024 Q2,Held-out 2024,2024 Q1,8.01333576800544,8.15712340831707,7.84333270981974,elective_wait_weeks,Gradient boosting
+USA,United States,High income,2024 Q3,Held-out 2024,2024 Q2,7.70333550078533,8.30251161661999,8.01333576800544,elective_wait_weeks,Gradient boosting
+USA,United States,High income,2024 Q4,Held-out 2024,2024 Q3,7.4066677355471,8.14044671155243,7.70333550078533,elective_wait_weeks,Gradient boosting
+USA,United States,High income,2025 Q1,Forward estimate,2024 Q4,,7.88798235900676,7.4066677355471,elective_wait_weeks,Gradient boosting
+ZAF,South Africa,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,18.41,20.1517762212798,21.29,elective_wait_weeks,Gradient boosting
+ZAF,South Africa,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,20,17.8638168285464,18.41,elective_wait_weeks,Gradient boosting
+ZAF,South Africa,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,18.88,19.2525143552877,20,elective_wait_weeks,Gradient boosting
+ZAF,South Africa,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,17.07,17.866313004428,18.88,elective_wait_weeks,Gradient boosting
+ZAF,South Africa,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,16.8304139262279,17.07,elective_wait_weeks,Gradient boosting
+AUS,Australia,High income,2024 Q1,Held-out 2024,2023 Q4,63.605,63.395,63.395,ed_4hr_pct,Last observation
+AUS,Australia,High income,2024 Q2,Held-out 2024,2024 Q1,63.155,63.605,63.605,ed_4hr_pct,Last observation
+AUS,Australia,High income,2024 Q3,Held-out 2024,2024 Q2,63.3,63.155,63.155,ed_4hr_pct,Last observation
+AUS,Australia,High income,2024 Q4,Held-out 2024,2024 Q3,65.7,63.3,63.3,ed_4hr_pct,Last observation
+AUS,Australia,High income,2025 Q1,Forward estimate,2024 Q4,,65.7,65.7,ed_4hr_pct,Last observation
+AUT,Austria,High income,2024 Q1,Held-out 2024,2023 Q4,64.88,63.25,63.25,ed_4hr_pct,Last observation
+AUT,Austria,High income,2024 Q2,Held-out 2024,2024 Q1,64.965,64.88,64.88,ed_4hr_pct,Last observation
+AUT,Austria,High income,2024 Q3,Held-out 2024,2024 Q2,66.55,64.965,64.965,ed_4hr_pct,Last observation
+AUT,Austria,High income,2024 Q4,Held-out 2024,2024 Q3,67.73,66.55,66.55,ed_4hr_pct,Last observation
+AUT,Austria,High income,2025 Q1,Forward estimate,2024 Q4,,67.73,67.73,ed_4hr_pct,Last observation
+BRA,Brazil,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,66.94,66.52,66.52,ed_4hr_pct,Last observation
+BRA,Brazil,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,65.65,66.94,66.94,ed_4hr_pct,Last observation
+BRA,Brazil,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,69.75,65.65,65.65,ed_4hr_pct,Last observation
+BRA,Brazil,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,65.62,69.75,69.75,ed_4hr_pct,Last observation
+BRA,Brazil,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,65.62,65.62,ed_4hr_pct,Last observation
+CAN,Canada,High income,2024 Q1,Held-out 2024,2023 Q4,80.255,78.675,78.675,ed_4hr_pct,Last observation
+CAN,Canada,High income,2024 Q2,Held-out 2024,2024 Q1,80.175,80.255,80.255,ed_4hr_pct,Last observation
+CAN,Canada,High income,2024 Q3,Held-out 2024,2024 Q2,79.385,80.175,80.175,ed_4hr_pct,Last observation
+CAN,Canada,High income,2024 Q4,Held-out 2024,2024 Q3,79.51,79.385,79.385,ed_4hr_pct,Last observation
+CAN,Canada,High income,2025 Q1,Forward estimate,2024 Q4,,79.51,79.51,ed_4hr_pct,Last observation
+CHE,Switzerland,High income,2024 Q1,Held-out 2024,2023 Q4,77.165,76.4,76.4,ed_4hr_pct,Last observation
+CHE,Switzerland,High income,2024 Q2,Held-out 2024,2024 Q1,77.665,77.165,77.165,ed_4hr_pct,Last observation
+CHE,Switzerland,High income,2024 Q3,Held-out 2024,2024 Q2,77.38,77.665,77.665,ed_4hr_pct,Last observation
+CHE,Switzerland,High income,2024 Q4,Held-out 2024,2024 Q3,78.015,77.38,77.38,ed_4hr_pct,Last observation
+CHE,Switzerland,High income,2025 Q1,Forward estimate,2024 Q4,,78.015,78.015,ed_4hr_pct,Last observation
+CHN,China,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,62.49,62.5,62.5,ed_4hr_pct,Last observation
+CHN,China,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,62.28,62.49,62.49,ed_4hr_pct,Last observation
+CHN,China,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,64.61,62.28,62.28,ed_4hr_pct,Last observation
+CHN,China,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,65.52,64.61,64.61,ed_4hr_pct,Last observation
+CHN,China,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,65.52,65.52,ed_4hr_pct,Last observation
+DEU,Germany,High income,2024 Q1,Held-out 2024,2023 Q4,75.495,74.675,74.675,ed_4hr_pct,Last observation
+DEU,Germany,High income,2024 Q2,Held-out 2024,2024 Q1,76.12,75.495,75.495,ed_4hr_pct,Last observation
+DEU,Germany,High income,2024 Q3,Held-out 2024,2024 Q2,76.155,76.12,76.12,ed_4hr_pct,Last observation
+DEU,Germany,High income,2024 Q4,Held-out 2024,2024 Q3,75.9,76.155,76.155,ed_4hr_pct,Last observation
+DEU,Germany,High income,2025 Q1,Forward estimate,2024 Q4,,75.9,75.9,ed_4hr_pct,Last observation
+DNK,Denmark,High income,2024 Q1,Held-out 2024,2023 Q4,74.74,73.575,73.575,ed_4hr_pct,Last observation
+DNK,Denmark,High income,2024 Q2,Held-out 2024,2024 Q1,75.37,74.74,74.74,ed_4hr_pct,Last observation
+DNK,Denmark,High income,2024 Q3,Held-out 2024,2024 Q2,75.98,75.37,75.37,ed_4hr_pct,Last observation
+DNK,Denmark,High income,2024 Q4,Held-out 2024,2024 Q3,76.62,75.98,75.98,ed_4hr_pct,Last observation
+DNK,Denmark,High income,2025 Q1,Forward estimate,2024 Q4,,76.62,76.62,ed_4hr_pct,Last observation
+EGY,Egypt,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,58.96,58.32,58.32,ed_4hr_pct,Last observation
+EGY,Egypt,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,60.87,58.96,58.96,ed_4hr_pct,Last observation
+EGY,Egypt,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,56.01,60.87,60.87,ed_4hr_pct,Last observation
+EGY,Egypt,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,60.12,56.01,56.01,ed_4hr_pct,Last observation
+EGY,Egypt,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,60.12,60.12,ed_4hr_pct,Last observation
+ESP,Spain,High income,2024 Q1,Held-out 2024,2023 Q4,76.96,76.265,76.265,ed_4hr_pct,Last observation
+ESP,Spain,High income,2024 Q2,Held-out 2024,2024 Q1,77.54,76.96,76.96,ed_4hr_pct,Last observation
+ESP,Spain,High income,2024 Q3,Held-out 2024,2024 Q2,77.885,77.54,77.54,ed_4hr_pct,Last observation
+ESP,Spain,High income,2024 Q4,Held-out 2024,2024 Q3,76.775,77.885,77.885,ed_4hr_pct,Last observation
+ESP,Spain,High income,2025 Q1,Forward estimate,2024 Q4,,76.775,76.775,ed_4hr_pct,Last observation
+ETH,Ethiopia,Low income,2024 Q1,Held-out 2024,2023 Q4,56.61,59.12,59.12,ed_4hr_pct,Last observation
+ETH,Ethiopia,Low income,2024 Q2,Held-out 2024,2024 Q1,59.84,56.61,56.61,ed_4hr_pct,Last observation
+ETH,Ethiopia,Low income,2024 Q3,Held-out 2024,2024 Q2,59.85,59.84,59.84,ed_4hr_pct,Last observation
+ETH,Ethiopia,Low income,2024 Q4,Held-out 2024,2024 Q3,59.82,59.85,59.85,ed_4hr_pct,Last observation
+ETH,Ethiopia,Low income,2025 Q1,Forward estimate,2024 Q4,,59.82,59.82,ed_4hr_pct,Last observation
+FIN,Finland,High income,2024 Q1,Held-out 2024,2023 Q4,81.855,82.46,82.46,ed_4hr_pct,Last observation
+FIN,Finland,High income,2024 Q2,Held-out 2024,2024 Q1,83.19,81.855,81.855,ed_4hr_pct,Last observation
+FIN,Finland,High income,2024 Q3,Held-out 2024,2024 Q2,82.93,83.19,83.19,ed_4hr_pct,Last observation
+FIN,Finland,High income,2024 Q4,Held-out 2024,2024 Q3,83.235,82.93,82.93,ed_4hr_pct,Last observation
+FIN,Finland,High income,2025 Q1,Forward estimate,2024 Q4,,83.235,83.235,ed_4hr_pct,Last observation
+FRA,France,High income,2024 Q1,Held-out 2024,2023 Q4,76.045,74.705,74.705,ed_4hr_pct,Last observation
+FRA,France,High income,2024 Q2,Held-out 2024,2024 Q1,75.735,76.045,76.045,ed_4hr_pct,Last observation
+FRA,France,High income,2024 Q3,Held-out 2024,2024 Q2,75.455,75.735,75.735,ed_4hr_pct,Last observation
+FRA,France,High income,2024 Q4,Held-out 2024,2024 Q3,76.665,75.455,75.455,ed_4hr_pct,Last observation
+FRA,France,High income,2025 Q1,Forward estimate,2024 Q4,,76.665,76.665,ed_4hr_pct,Last observation
+GBR,United Kingdom,High income,2024 Q1,Held-out 2024,2023 Q4,75.8099592694784,74.623293770712,74.623293770712,ed_4hr_pct,Last observation
+GBR,United Kingdom,High income,2024 Q2,Held-out 2024,2024 Q1,76.3099928466109,75.8099592694784,75.8099592694784,ed_4hr_pct,Last observation
+GBR,United Kingdom,High income,2024 Q3,Held-out 2024,2024 Q2,77.4966554256267,76.3099928466109,76.3099928466109,ed_4hr_pct,Last observation
+GBR,United Kingdom,High income,2024 Q4,Held-out 2024,2024 Q3,76.850002189813,77.4966554256267,77.4966554256267,ed_4hr_pct,Last observation
+GBR,United Kingdom,High income,2025 Q1,Forward estimate,2024 Q4,,76.850002189813,76.850002189813,ed_4hr_pct,Last observation
+IND,India,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,60.55,61.5,61.5,ed_4hr_pct,Last observation
+IND,India,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,63.72,60.55,60.55,ed_4hr_pct,Last observation
+IND,India,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,64.2,63.72,63.72,ed_4hr_pct,Last observation
+IND,India,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,61.42,64.2,64.2,ed_4hr_pct,Last observation
+IND,India,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,61.42,61.42,ed_4hr_pct,Last observation
+IRL,Ireland,High income,2024 Q1,Held-out 2024,2023 Q4,74.69,71.11,71.11,ed_4hr_pct,Last observation
+IRL,Ireland,High income,2024 Q2,Held-out 2024,2024 Q1,73.12,74.69,74.69,ed_4hr_pct,Last observation
+IRL,Ireland,High income,2024 Q3,Held-out 2024,2024 Q2,73.255,73.12,73.12,ed_4hr_pct,Last observation
+IRL,Ireland,High income,2024 Q4,Held-out 2024,2024 Q3,73.145,73.255,73.255,ed_4hr_pct,Last observation
+IRL,Ireland,High income,2025 Q1,Forward estimate,2024 Q4,,73.145,73.145,ed_4hr_pct,Last observation
+ITA,Italy,High income,2024 Q1,Held-out 2024,2023 Q4,74.905,73.73,73.73,ed_4hr_pct,Last observation
+ITA,Italy,High income,2024 Q2,Held-out 2024,2024 Q1,73.54,74.905,74.905,ed_4hr_pct,Last observation
+ITA,Italy,High income,2024 Q3,Held-out 2024,2024 Q2,75.22,73.54,73.54,ed_4hr_pct,Last observation
+ITA,Italy,High income,2024 Q4,Held-out 2024,2024 Q3,75.94,75.22,75.22,ed_4hr_pct,Last observation
+ITA,Italy,High income,2025 Q1,Forward estimate,2024 Q4,,75.94,75.94,ed_4hr_pct,Last observation
+JPN,Japan,High income,2024 Q1,Held-out 2024,2023 Q4,71.23,69.3,69.3,ed_4hr_pct,Last observation
+JPN,Japan,High income,2024 Q2,Held-out 2024,2024 Q1,69.745,71.23,71.23,ed_4hr_pct,Last observation
+JPN,Japan,High income,2024 Q3,Held-out 2024,2024 Q2,71.08,69.745,69.745,ed_4hr_pct,Last observation
+JPN,Japan,High income,2024 Q4,Held-out 2024,2024 Q3,68.86,71.08,71.08,ed_4hr_pct,Last observation
+JPN,Japan,High income,2025 Q1,Forward estimate,2024 Q4,,68.86,68.86,ed_4hr_pct,Last observation
+KEN,Kenya,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,65.72,65.06,65.06,ed_4hr_pct,Last observation
+KEN,Kenya,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,65.7,65.72,65.72,ed_4hr_pct,Last observation
+KEN,Kenya,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,66.25,65.7,65.7,ed_4hr_pct,Last observation
+KEN,Kenya,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,66.69,66.25,66.25,ed_4hr_pct,Last observation
+KEN,Kenya,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,66.69,66.69,ed_4hr_pct,Last observation
+KOR,South Korea,High income,2024 Q1,Held-out 2024,2023 Q4,69.195,68.88,68.88,ed_4hr_pct,Last observation
+KOR,South Korea,High income,2024 Q2,Held-out 2024,2024 Q1,70.925,69.195,69.195,ed_4hr_pct,Last observation
+KOR,South Korea,High income,2024 Q3,Held-out 2024,2024 Q2,71.56,70.925,70.925,ed_4hr_pct,Last observation
+KOR,South Korea,High income,2024 Q4,Held-out 2024,2024 Q3,71.945,71.56,71.56,ed_4hr_pct,Last observation
+KOR,South Korea,High income,2025 Q1,Forward estimate,2024 Q4,,71.945,71.945,ed_4hr_pct,Last observation
+MEX,Mexico,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,63.32,66.59,66.59,ed_4hr_pct,Last observation
+MEX,Mexico,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,65.29,63.32,63.32,ed_4hr_pct,Last observation
+MEX,Mexico,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,65.71,65.29,65.29,ed_4hr_pct,Last observation
+MEX,Mexico,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,71.28,65.71,65.71,ed_4hr_pct,Last observation
+MEX,Mexico,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,71.28,71.28,ed_4hr_pct,Last observation
+MWI,Malawi,Low income,2024 Q1,Held-out 2024,2023 Q4,50.67,51.37,51.37,ed_4hr_pct,Last observation
+MWI,Malawi,Low income,2024 Q2,Held-out 2024,2024 Q1,53.34,50.67,50.67,ed_4hr_pct,Last observation
+MWI,Malawi,Low income,2024 Q3,Held-out 2024,2024 Q2,53.46,53.34,53.34,ed_4hr_pct,Last observation
+MWI,Malawi,Low income,2024 Q4,Held-out 2024,2024 Q3,54.1,53.46,53.46,ed_4hr_pct,Last observation
+MWI,Malawi,Low income,2025 Q1,Forward estimate,2024 Q4,,54.1,54.1,ed_4hr_pct,Last observation
+NGA,Nigeria,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,69.89,71.88,71.88,ed_4hr_pct,Last observation
+NGA,Nigeria,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,69.33,69.89,69.89,ed_4hr_pct,Last observation
+NGA,Nigeria,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,70.02,69.33,69.33,ed_4hr_pct,Last observation
+NGA,Nigeria,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,69.62,70.02,70.02,ed_4hr_pct,Last observation
+NGA,Nigeria,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,69.62,69.62,ed_4hr_pct,Last observation
+NLD,Netherlands,High income,2024 Q1,Held-out 2024,2023 Q4,75.69,75.735,75.735,ed_4hr_pct,Last observation
+NLD,Netherlands,High income,2024 Q2,Held-out 2024,2024 Q1,74.255,75.69,75.69,ed_4hr_pct,Last observation
+NLD,Netherlands,High income,2024 Q3,Held-out 2024,2024 Q2,75.45,74.255,74.255,ed_4hr_pct,Last observation
+NLD,Netherlands,High income,2024 Q4,Held-out 2024,2024 Q3,76.215,75.45,75.45,ed_4hr_pct,Last observation
+NLD,Netherlands,High income,2025 Q1,Forward estimate,2024 Q4,,76.215,76.215,ed_4hr_pct,Last observation
+NOR,Norway,High income,2024 Q1,Held-out 2024,2023 Q4,76.21,76.085,76.085,ed_4hr_pct,Last observation
+NOR,Norway,High income,2024 Q2,Held-out 2024,2024 Q1,76.885,76.21,76.21,ed_4hr_pct,Last observation
+NOR,Norway,High income,2024 Q3,Held-out 2024,2024 Q2,78.47,76.885,76.885,ed_4hr_pct,Last observation
+NOR,Norway,High income,2024 Q4,Held-out 2024,2024 Q3,78.515,78.47,78.47,ed_4hr_pct,Last observation
+NOR,Norway,High income,2025 Q1,Forward estimate,2024 Q4,,78.515,78.515,ed_4hr_pct,Last observation
+NZL,New Zealand,High income,2024 Q1,Held-out 2024,2023 Q4,76.055,75.33,75.33,ed_4hr_pct,Last observation
+NZL,New Zealand,High income,2024 Q2,Held-out 2024,2024 Q1,77.45,76.055,76.055,ed_4hr_pct,Last observation
+NZL,New Zealand,High income,2024 Q3,Held-out 2024,2024 Q2,75.77,77.45,77.45,ed_4hr_pct,Last observation
+NZL,New Zealand,High income,2024 Q4,Held-out 2024,2024 Q3,74.915,75.77,75.77,ed_4hr_pct,Last observation
+NZL,New Zealand,High income,2025 Q1,Forward estimate,2024 Q4,,74.915,74.915,ed_4hr_pct,Last observation
+RWA,Rwanda,Low income,2024 Q1,Held-out 2024,2023 Q4,47.57,47.78,47.78,ed_4hr_pct,Last observation
+RWA,Rwanda,Low income,2024 Q2,Held-out 2024,2024 Q1,52.04,47.57,47.57,ed_4hr_pct,Last observation
+RWA,Rwanda,Low income,2024 Q3,Held-out 2024,2024 Q2,50.87,52.04,52.04,ed_4hr_pct,Last observation
+RWA,Rwanda,Low income,2024 Q4,Held-out 2024,2024 Q3,54.76,50.87,50.87,ed_4hr_pct,Last observation
+RWA,Rwanda,Low income,2025 Q1,Forward estimate,2024 Q4,,54.76,54.76,ed_4hr_pct,Last observation
+SWE,Sweden,High income,2024 Q1,Held-out 2024,2023 Q4,65.4,65.56,65.56,ed_4hr_pct,Last observation
+SWE,Sweden,High income,2024 Q2,Held-out 2024,2024 Q1,65.745,65.4,65.4,ed_4hr_pct,Last observation
+SWE,Sweden,High income,2024 Q3,Held-out 2024,2024 Q2,65.75,65.745,65.745,ed_4hr_pct,Last observation
+SWE,Sweden,High income,2024 Q4,Held-out 2024,2024 Q3,67.34,65.75,65.75,ed_4hr_pct,Last observation
+SWE,Sweden,High income,2025 Q1,Forward estimate,2024 Q4,,67.34,67.34,ed_4hr_pct,Last observation
+TUR,Türkiye,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,76.61,75.14,75.14,ed_4hr_pct,Last observation
+TUR,Türkiye,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,77.25,76.61,76.61,ed_4hr_pct,Last observation
+TUR,Türkiye,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,77.05,77.25,77.25,ed_4hr_pct,Last observation
+TUR,Türkiye,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,77.65,77.05,77.05,ed_4hr_pct,Last observation
+TUR,Türkiye,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,77.65,77.65,ed_4hr_pct,Last observation
+UGA,Uganda,Low income,2024 Q1,Held-out 2024,2023 Q4,51.53,52.16,52.16,ed_4hr_pct,Last observation
+UGA,Uganda,Low income,2024 Q2,Held-out 2024,2024 Q1,54.25,51.53,51.53,ed_4hr_pct,Last observation
+UGA,Uganda,Low income,2024 Q3,Held-out 2024,2024 Q2,54.46,54.25,54.25,ed_4hr_pct,Last observation
+UGA,Uganda,Low income,2024 Q4,Held-out 2024,2024 Q3,55.71,54.46,54.46,ed_4hr_pct,Last observation
+UGA,Uganda,Low income,2025 Q1,Forward estimate,2024 Q4,,55.71,55.71,ed_4hr_pct,Last observation
+USA,United States,High income,2024 Q1,Held-out 2024,2023 Q4,72.9966772663977,72.4066695170145,72.4066695170145,ed_4hr_pct,Last observation
+USA,United States,High income,2024 Q2,Held-out 2024,2024 Q1,73.8633522465788,72.9966772663977,72.9966772663977,ed_4hr_pct,Last observation
+USA,United States,High income,2024 Q3,Held-out 2024,2024 Q2,74.2333398653805,73.8633522465788,73.8633522465788,ed_4hr_pct,Last observation
+USA,United States,High income,2024 Q4,Held-out 2024,2024 Q3,75.1033467834122,74.2333398653805,74.2333398653805,ed_4hr_pct,Last observation
+USA,United States,High income,2025 Q1,Forward estimate,2024 Q4,,75.1033467834122,75.1033467834122,ed_4hr_pct,Last observation
+ZAF,South Africa,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,74.39,73.65,73.65,ed_4hr_pct,Last observation
+ZAF,South Africa,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,75.89,74.39,74.39,ed_4hr_pct,Last observation
+ZAF,South Africa,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,74.29,75.89,75.89,ed_4hr_pct,Last observation
+ZAF,South Africa,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,74.96,74.29,74.29,ed_4hr_pct,Last observation
+ZAF,South Africa,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,74.96,74.96,ed_4hr_pct,Last observation
+AUS,Australia,High income,2024 Q1,Held-out 2024,2023 Q4,74.805,74.5070928305479,74.985,icu_occupancy_pct,Ridge
+AUS,Australia,High income,2024 Q2,Held-out 2024,2024 Q1,76.585,74.5265767806271,74.805,icu_occupancy_pct,Ridge
+AUS,Australia,High income,2024 Q3,Held-out 2024,2024 Q2,74.545,75.5874227854487,76.585,icu_occupancy_pct,Ridge
+AUS,Australia,High income,2024 Q4,Held-out 2024,2024 Q3,77.86,74.4432142419751,74.545,icu_occupancy_pct,Ridge
+AUS,Australia,High income,2025 Q1,Forward estimate,2024 Q4,,76.869159384573,77.86,icu_occupancy_pct,Ridge
+AUT,Austria,High income,2024 Q1,Held-out 2024,2023 Q4,70.91,74.8135919970188,72.88,icu_occupancy_pct,Ridge
+AUT,Austria,High income,2024 Q2,Held-out 2024,2024 Q1,72.03,73.3933172805197,70.91,icu_occupancy_pct,Ridge
+AUT,Austria,High income,2024 Q3,Held-out 2024,2024 Q2,70.695,74.4666194856028,72.03,icu_occupancy_pct,Ridge
+AUT,Austria,High income,2024 Q4,Held-out 2024,2024 Q3,75.125,73.3295645547329,70.695,icu_occupancy_pct,Ridge
+AUT,Austria,High income,2025 Q1,Forward estimate,2024 Q4,,76.7456600622882,75.125,icu_occupancy_pct,Ridge
+BRA,Brazil,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,77.97,73.9159043426812,74.15,icu_occupancy_pct,Ridge
+BRA,Brazil,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,77.59,76.9118113900251,77.97,icu_occupancy_pct,Ridge
+BRA,Brazil,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,77.87,76.223152715,77.59,icu_occupancy_pct,Ridge
+BRA,Brazil,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,77.57,76.6881195266994,77.87,icu_occupancy_pct,Ridge
+BRA,Brazil,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,76.2556996369358,77.57,icu_occupancy_pct,Ridge
+CAN,Canada,High income,2024 Q1,Held-out 2024,2023 Q4,72.605,71.2404150114707,69.37,icu_occupancy_pct,Ridge
+CAN,Canada,High income,2024 Q2,Held-out 2024,2024 Q1,69.285,73.695838054347,72.605,icu_occupancy_pct,Ridge
+CAN,Canada,High income,2024 Q3,Held-out 2024,2024 Q2,70.525,71.3390999075213,69.285,icu_occupancy_pct,Ridge
+CAN,Canada,High income,2024 Q4,Held-out 2024,2024 Q3,72.9,72.2318335476198,70.525,icu_occupancy_pct,Ridge
+CAN,Canada,High income,2025 Q1,Forward estimate,2024 Q4,,73.9038167491695,72.9,icu_occupancy_pct,Ridge
+CHE,Switzerland,High income,2024 Q1,Held-out 2024,2023 Q4,70.385,72.9645740878449,71.875,icu_occupancy_pct,Ridge
+CHE,Switzerland,High income,2024 Q2,Held-out 2024,2024 Q1,70.54,72.2912750032811,70.385,icu_occupancy_pct,Ridge
+CHE,Switzerland,High income,2024 Q3,Held-out 2024,2024 Q2,73.79,72.2154250358184,70.54,icu_occupancy_pct,Ridge
+CHE,Switzerland,High income,2024 Q4,Held-out 2024,2024 Q3,71.165,74.3296142899466,73.79,icu_occupancy_pct,Ridge
+CHE,Switzerland,High income,2025 Q1,Forward estimate,2024 Q4,,72.7182316902808,71.165,icu_occupancy_pct,Ridge
+CHN,China,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,66.66,71.1484031100082,69.52,icu_occupancy_pct,Ridge
+CHN,China,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,69.83,69.0376474421613,66.66,icu_occupancy_pct,Ridge
+CHN,China,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,68.58,71.3987214783046,69.83,icu_occupancy_pct,Ridge
+CHN,China,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,65.44,70.682941139742,68.58,icu_occupancy_pct,Ridge
+CHN,China,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,68.0696585222592,65.44,icu_occupancy_pct,Ridge
+DEU,Germany,High income,2024 Q1,Held-out 2024,2023 Q4,75.41,76.5668855813423,75.75,icu_occupancy_pct,Ridge
+DEU,Germany,High income,2024 Q2,Held-out 2024,2024 Q1,75.49,76.4246586294374,75.41,icu_occupancy_pct,Ridge
+DEU,Germany,High income,2024 Q3,Held-out 2024,2024 Q2,76.48,76.619252341939,75.49,icu_occupancy_pct,Ridge
+DEU,Germany,High income,2024 Q4,Held-out 2024,2024 Q3,75.145,77.2147894629793,76.48,icu_occupancy_pct,Ridge
+DEU,Germany,High income,2025 Q1,Forward estimate,2024 Q4,,76.2808241525736,75.145,icu_occupancy_pct,Ridge
+DNK,Denmark,High income,2024 Q1,Held-out 2024,2023 Q4,74.49,76.5801134541932,75.59,icu_occupancy_pct,Ridge
+DNK,Denmark,High income,2024 Q2,Held-out 2024,2024 Q1,77.675,76.0393131083413,74.49,icu_occupancy_pct,Ridge
+DNK,Denmark,High income,2024 Q3,Held-out 2024,2024 Q2,77.99,78.36450847453,77.675,icu_occupancy_pct,Ridge
+DNK,Denmark,High income,2024 Q4,Held-out 2024,2024 Q3,76.855,78.6020870884477,77.99,icu_occupancy_pct,Ridge
+DNK,Denmark,High income,2025 Q1,Forward estimate,2024 Q4,,77.6118426192996,76.855,icu_occupancy_pct,Ridge
+EGY,Egypt,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,52.45,57.2179617659718,51.38,icu_occupancy_pct,Ridge
+EGY,Egypt,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,54,57.8977153324113,52.45,icu_occupancy_pct,Ridge
+EGY,Egypt,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,49.78,59.3213382769056,54,icu_occupancy_pct,Ridge
+EGY,Egypt,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,51.2,56.0230548588672,49.78,icu_occupancy_pct,Ridge
+EGY,Egypt,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,57.2708567364369,51.2,icu_occupancy_pct,Ridge
+ESP,Spain,High income,2024 Q1,Held-out 2024,2023 Q4,80.9,81.1328448589901,81.51,icu_occupancy_pct,Ridge
+ESP,Spain,High income,2024 Q2,Held-out 2024,2024 Q1,82.28,81.1522967587017,80.9,icu_occupancy_pct,Ridge
+ESP,Spain,High income,2024 Q3,Held-out 2024,2024 Q2,80.44,82.0585582943311,82.28,icu_occupancy_pct,Ridge
+ESP,Spain,High income,2024 Q4,Held-out 2024,2024 Q3,80.845,80.6254566035214,80.44,icu_occupancy_pct,Ridge
+ESP,Spain,High income,2025 Q1,Forward estimate,2024 Q4,,80.8840920245101,80.845,icu_occupancy_pct,Ridge
+ETH,Ethiopia,Low income,2024 Q1,Held-out 2024,2023 Q4,70.8,68.3961952080802,68.29,icu_occupancy_pct,Ridge
+ETH,Ethiopia,Low income,2024 Q2,Held-out 2024,2024 Q1,68.25,70.2096060815957,70.8,icu_occupancy_pct,Ridge
+ETH,Ethiopia,Low income,2024 Q3,Held-out 2024,2024 Q2,69.7,68.7604015076559,68.25,icu_occupancy_pct,Ridge
+ETH,Ethiopia,Low income,2024 Q4,Held-out 2024,2024 Q3,65.12,69.5178635940899,69.7,icu_occupancy_pct,Ridge
+ETH,Ethiopia,Low income,2025 Q1,Forward estimate,2024 Q4,,66.1572838336168,65.12,icu_occupancy_pct,Ridge
+FIN,Finland,High income,2024 Q1,Held-out 2024,2023 Q4,76.265,76.2546749317497,75.34,icu_occupancy_pct,Ridge
+FIN,Finland,High income,2024 Q2,Held-out 2024,2024 Q1,75.9,76.890334011219,76.265,icu_occupancy_pct,Ridge
+FIN,Finland,High income,2024 Q3,Held-out 2024,2024 Q2,74.795,76.7904876835994,75.9,icu_occupancy_pct,Ridge
+FIN,Finland,High income,2024 Q4,Held-out 2024,2024 Q3,77.93,76.1706493063309,74.795,icu_occupancy_pct,Ridge
+FIN,Finland,High income,2025 Q1,Forward estimate,2024 Q4,,78.1090030966443,77.93,icu_occupancy_pct,Ridge
+FRA,France,High income,2024 Q1,Held-out 2024,2023 Q4,74.87,75.3238914484341,75.81,icu_occupancy_pct,Ridge
+FRA,France,High income,2024 Q2,Held-out 2024,2024 Q1,76.225,74.934525985143,74.87,icu_occupancy_pct,Ridge
+FRA,France,High income,2024 Q3,Held-out 2024,2024 Q2,75.29,76.1086826799742,76.225,icu_occupancy_pct,Ridge
+FRA,France,High income,2024 Q4,Held-out 2024,2024 Q3,76.145,75.1505198069655,75.29,icu_occupancy_pct,Ridge
+FRA,France,High income,2025 Q1,Forward estimate,2024 Q4,,76.0185332928982,76.145,icu_occupancy_pct,Ridge
+GBR,United Kingdom,High income,2024 Q1,Held-out 2024,2023 Q4,80.4500372268208,79.1073158389516,79.6033898305085,icu_occupancy_pct,Ridge
+GBR,United Kingdom,High income,2024 Q2,Held-out 2024,2024 Q1,80.1166907546096,79.7349334548337,80.4500372268208,icu_occupancy_pct,Ridge
+GBR,United Kingdom,High income,2024 Q3,Held-out 2024,2024 Q2,80.0633746478051,79.5709335918713,80.1166907546096,icu_occupancy_pct,Ridge
+GBR,United Kingdom,High income,2024 Q4,Held-out 2024,2024 Q3,80.8633804873064,79.5994205040177,80.0633746478051,icu_occupancy_pct,Ridge
+GBR,United Kingdom,High income,2025 Q1,Forward estimate,2024 Q4,,80.0095567537556,80.8633804873064,icu_occupancy_pct,Ridge
+IND,India,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,63.94,69.0279209112492,67.32,icu_occupancy_pct,Ridge
+IND,India,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,67.97,66.2124090089731,63.94,icu_occupancy_pct,Ridge
+IND,India,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,67.93,69.2024973432109,67.97,icu_occupancy_pct,Ridge
+IND,India,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,66.31,69.072228860287,67.93,icu_occupancy_pct,Ridge
+IND,India,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,68.052472403539,66.31,icu_occupancy_pct,Ridge
+IRL,Ireland,High income,2024 Q1,Held-out 2024,2023 Q4,64.705,69.200507144103,67.01,icu_occupancy_pct,Ridge
+IRL,Ireland,High income,2024 Q2,Held-out 2024,2024 Q1,67.625,67.9895314465758,64.705,icu_occupancy_pct,Ridge
+IRL,Ireland,High income,2024 Q3,Held-out 2024,2024 Q2,64.415,69.7753537948771,67.625,icu_occupancy_pct,Ridge
+IRL,Ireland,High income,2024 Q4,Held-out 2024,2024 Q3,66.975,67.7572332461448,64.415,icu_occupancy_pct,Ridge
+IRL,Ireland,High income,2025 Q1,Forward estimate,2024 Q4,,69.1417998232202,66.975,icu_occupancy_pct,Ridge
+ITA,Italy,High income,2024 Q1,Held-out 2024,2023 Q4,75.425,77.9512076942277,76.845,icu_occupancy_pct,Ridge
+ITA,Italy,High income,2024 Q2,Held-out 2024,2024 Q1,74.74,76.89114778665,75.425,icu_occupancy_pct,Ridge
+ITA,Italy,High income,2024 Q3,Held-out 2024,2024 Q2,76.75,76.2304882158045,74.74,icu_occupancy_pct,Ridge
+ITA,Italy,High income,2024 Q4,Held-out 2024,2024 Q3,76.275,77.8251881320947,76.75,icu_occupancy_pct,Ridge
+ITA,Italy,High income,2025 Q1,Forward estimate,2024 Q4,,77.5863351974979,76.275,icu_occupancy_pct,Ridge
+JPN,Japan,High income,2024 Q1,Held-out 2024,2023 Q4,65.285,68.3780722147132,66.915,icu_occupancy_pct,Ridge
+JPN,Japan,High income,2024 Q2,Held-out 2024,2024 Q1,62.485,67.5653030883243,65.285,icu_occupancy_pct,Ridge
+JPN,Japan,High income,2024 Q3,Held-out 2024,2024 Q2,65.535,65.6180529169034,62.485,icu_occupancy_pct,Ridge
+JPN,Japan,High income,2024 Q4,Held-out 2024,2024 Q3,64.32,67.8508155579895,65.535,icu_occupancy_pct,Ridge
+JPN,Japan,High income,2025 Q1,Forward estimate,2024 Q4,,66.8975910616451,64.32,icu_occupancy_pct,Ridge
+KEN,Kenya,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,72.58,71.636382612913,72.29,icu_occupancy_pct,Ridge
+KEN,Kenya,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,68.18,72.2795231197395,72.58,icu_occupancy_pct,Ridge
+KEN,Kenya,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,72.03,69.3999812561431,68.18,icu_occupancy_pct,Ridge
+KEN,Kenya,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,73.68,71.9759499386784,72.03,icu_occupancy_pct,Ridge
+KEN,Kenya,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,72.6168151906245,73.68,icu_occupancy_pct,Ridge
+KOR,South Korea,High income,2024 Q1,Held-out 2024,2023 Q4,74.77,75.0547199378543,75.635,icu_occupancy_pct,Ridge
+KOR,South Korea,High income,2024 Q2,Held-out 2024,2024 Q1,76.335,74.4279541985257,74.77,icu_occupancy_pct,Ridge
+KOR,South Korea,High income,2024 Q3,Held-out 2024,2024 Q2,75.775,75.9716562101135,76.335,icu_occupancy_pct,Ridge
+KOR,South Korea,High income,2024 Q4,Held-out 2024,2024 Q3,75.705,75.4773618319858,75.775,icu_occupancy_pct,Ridge
+KOR,South Korea,High income,2025 Q1,Forward estimate,2024 Q4,,75.47911188027,75.705,icu_occupancy_pct,Ridge
+MEX,Mexico,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,66.44,72.6153859891429,71.29,icu_occupancy_pct,Ridge
+MEX,Mexico,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,67.74,69.0801314869322,66.44,icu_occupancy_pct,Ridge
+MEX,Mexico,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,64.31,70.0613364125502,67.74,icu_occupancy_pct,Ridge
+MEX,Mexico,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,70.3,67.523416867343,64.31,icu_occupancy_pct,Ridge
+MEX,Mexico,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,72.4424349045492,70.3,icu_occupancy_pct,Ridge
+MWI,Malawi,Low income,2024 Q1,Held-out 2024,2023 Q4,59.31,61.8232741879201,59.38,icu_occupancy_pct,Ridge
+MWI,Malawi,Low income,2024 Q2,Held-out 2024,2024 Q1,55.21,61.3565595843226,59.31,icu_occupancy_pct,Ridge
+MWI,Malawi,Low income,2024 Q3,Held-out 2024,2024 Q2,57.45,58.8690217566387,55.21,icu_occupancy_pct,Ridge
+MWI,Malawi,Low income,2024 Q4,Held-out 2024,2024 Q3,60.25,60.5512082239268,57.45,icu_occupancy_pct,Ridge
+MWI,Malawi,Low income,2025 Q1,Forward estimate,2024 Q4,,62.3082741737894,60.25,icu_occupancy_pct,Ridge
+NGA,Nigeria,Lower middle income,2024 Q1,Held-out 2024,2023 Q4,66.33,70.0987531285457,68.68,icu_occupancy_pct,Ridge
+NGA,Nigeria,Lower middle income,2024 Q2,Held-out 2024,2024 Q1,65.74,68.1968624391302,66.33,icu_occupancy_pct,Ridge
+NGA,Nigeria,Lower middle income,2024 Q3,Held-out 2024,2024 Q2,65.78,67.7148465879754,65.74,icu_occupancy_pct,Ridge
+NGA,Nigeria,Lower middle income,2024 Q4,Held-out 2024,2024 Q3,67.53,68.4537338155229,65.78,icu_occupancy_pct,Ridge
+NGA,Nigeria,Lower middle income,2025 Q1,Forward estimate,2024 Q4,,69.058068861233,67.53,icu_occupancy_pct,Ridge
+NLD,Netherlands,High income,2024 Q1,Held-out 2024,2023 Q4,66.965,71.0067653355597,68.79,icu_occupancy_pct,Ridge
+NLD,Netherlands,High income,2024 Q2,Held-out 2024,2024 Q1,67.155,69.8697294993283,66.965,icu_occupancy_pct,Ridge
+NLD,Netherlands,High income,2024 Q3,Held-out 2024,2024 Q2,67.65,69.7268774152986,67.155,icu_occupancy_pct,Ridge
+NLD,Netherlands,High income,2024 Q4,Held-out 2024,2024 Q3,69.28,70.3428715737884,67.65,icu_occupancy_pct,Ridge
+NLD,Netherlands,High income,2025 Q1,Forward estimate,2024 Q4,,71.6023665945325,69.28,icu_occupancy_pct,Ridge
+NOR,Norway,High income,2024 Q1,Held-out 2024,2023 Q4,68.54,70.564720086526,67.395,icu_occupancy_pct,Ridge
+NOR,Norway,High income,2024 Q2,Held-out 2024,2024 Q1,67.725,71.4933065928683,68.54,icu_occupancy_pct,Ridge
+NOR,Norway,High income,2024 Q3,Held-out 2024,2024 Q2,71.305,70.7165169038131,67.725,icu_occupancy_pct,Ridge
+NOR,Norway,High income,2024 Q4,Held-out 2024,2024 Q3,69.625,73.5311313312601,71.305,icu_occupancy_pct,Ridge
+NOR,Norway,High income,2025 Q1,Forward estimate,2024 Q4,,71.9699970536373,69.625,icu_occupancy_pct,Ridge
+NZL,New Zealand,High income,2024 Q1,Held-out 2024,2023 Q4,72.755,75.0985184590876,73.75,icu_occupancy_pct,Ridge
+NZL,New Zealand,High income,2024 Q2,Held-out 2024,2024 Q1,72.805,74.4733608116743,72.755,icu_occupancy_pct,Ridge
+NZL,New Zealand,High income,2024 Q3,Held-out 2024,2024 Q2,72.87,74.7091497786026,72.805,icu_occupancy_pct,Ridge
+NZL,New Zealand,High income,2024 Q4,Held-out 2024,2024 Q3,74.18,74.5668741245453,72.87,icu_occupancy_pct,Ridge
+NZL,New Zealand,High income,2025 Q1,Forward estimate,2024 Q4,,75.3412093394384,74.18,icu_occupancy_pct,Ridge
+RWA,Rwanda,Low income,2024 Q1,Held-out 2024,2023 Q4,55.89,59.2092787704581,56.15,icu_occupancy_pct,Ridge
+RWA,Rwanda,Low income,2024 Q2,Held-out 2024,2024 Q1,57.16,58.9973724164755,55.89,icu_occupancy_pct,Ridge
+RWA,Rwanda,Low income,2024 Q3,Held-out 2024,2024 Q2,59.34,60.3569978928715,57.16,icu_occupancy_pct,Ridge
+RWA,Rwanda,Low income,2024 Q4,Held-out 2024,2024 Q3,53.97,61.4395508066264,59.34,icu_occupancy_pct,Ridge
+RWA,Rwanda,Low income,2025 Q1,Forward estimate,2024 Q4,,58.2222831864251,53.97,icu_occupancy_pct,Ridge
+SWE,Sweden,High income,2024 Q1,Held-out 2024,2023 Q4,76.5,76.6693461053139,76.44,icu_occupancy_pct,Ridge
+SWE,Sweden,High income,2024 Q2,Held-out 2024,2024 Q1,75.42,76.7515556823606,76.5,icu_occupancy_pct,Ridge
+SWE,Sweden,High income,2024 Q3,Held-out 2024,2024 Q2,73.75,76.1242584414914,75.42,icu_occupancy_pct,Ridge
+SWE,Sweden,High income,2024 Q4,Held-out 2024,2024 Q3,74.825,74.8665784130117,73.75,icu_occupancy_pct,Ridge
+SWE,Sweden,High income,2025 Q1,Forward estimate,2024 Q4,,75.5676996205412,74.825,icu_occupancy_pct,Ridge
+TUR,Türkiye,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,74.84,76.4609689010328,76.28,icu_occupancy_pct,Ridge
+TUR,Türkiye,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,74.93,75.2061704114628,74.84,icu_occupancy_pct,Ridge
+TUR,Türkiye,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,73.97,75.7039856737968,74.93,icu_occupancy_pct,Ridge
+TUR,Türkiye,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,74.57,74.9439051637239,73.97,icu_occupancy_pct,Ridge
+TUR,Türkiye,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,75.3612894143405,74.57,icu_occupancy_pct,Ridge
+UGA,Uganda,Low income,2024 Q1,Held-out 2024,2023 Q4,61.06,66.2995368349135,66.03,icu_occupancy_pct,Ridge
+UGA,Uganda,Low income,2024 Q2,Held-out 2024,2024 Q1,62.67,63.0038919003829,61.06,icu_occupancy_pct,Ridge
+UGA,Uganda,Low income,2024 Q3,Held-out 2024,2024 Q2,62.37,64.5642948634363,62.67,icu_occupancy_pct,Ridge
+UGA,Uganda,Low income,2024 Q4,Held-out 2024,2024 Q3,63.17,64.2503441232569,62.37,icu_occupancy_pct,Ridge
+UGA,Uganda,Low income,2025 Q1,Forward estimate,2024 Q4,,64.8052897359883,63.17,icu_occupancy_pct,Ridge
+USA,United States,High income,2024 Q1,Held-out 2024,2023 Q4,68.740000475058,71.0127054921018,69.5066606096775,icu_occupancy_pct,Ridge
+USA,United States,High income,2024 Q2,Held-out 2024,2024 Q1,68.6899914192654,70.4075532445941,68.740000475058,icu_occupancy_pct,Ridge
+USA,United States,High income,2024 Q3,Held-out 2024,2024 Q2,71.2533237727916,70.5779103668783,68.6899914192654,icu_occupancy_pct,Ridge
+USA,United States,High income,2024 Q4,Held-out 2024,2024 Q3,69.5199788599202,72.3882070854944,71.2533237727916,icu_occupancy_pct,Ridge
+USA,United States,High income,2025 Q1,Forward estimate,2024 Q4,,71.1396150144039,69.5199788599202,icu_occupancy_pct,Ridge
+ZAF,South Africa,Upper middle income,2024 Q1,Held-out 2024,2023 Q4,70.55,74.5911888421595,74.84,icu_occupancy_pct,Ridge
+ZAF,South Africa,Upper middle income,2024 Q2,Held-out 2024,2024 Q1,77.12,70.8035307375757,70.55,icu_occupancy_pct,Ridge
+ZAF,South Africa,Upper middle income,2024 Q3,Held-out 2024,2024 Q2,75.46,76.1459444779796,77.12,icu_occupancy_pct,Ridge
+ZAF,South Africa,Upper middle income,2024 Q4,Held-out 2024,2024 Q3,72.42,74.6564113487601,75.46,icu_occupancy_pct,Ridge
+ZAF,South Africa,Upper middle income,2025 Q1,Forward estimate,2024 Q4,,72.3244398389681,72.42,icu_occupancy_pct,Ridge

@@ -1,0 +1,50 @@
+{
+  "raw_sha256": {
+    "country.csv": "b8d0a64643400aa30d0538449f68bdeae9a8b40ad5b582d488afff21cf6539d8",
+    "date.csv": "d96c5d6a5518e914524ebf38224da8b103be3e5b897731707117d7696cc0c03e",
+    "health_system.csv": "32053d23b0f5b6accbcc7392625f5056d1a76295d2bf2b78f271c5196e97fffa",
+    "fact_health_performance.csv": "817086491231664e70d518a7fc14448d24d48ba2db3cd3e0afc5f66be5c9399c",
+    "workforce.csv": "6fed8883645e343959c2d0bd24464ab4699400f566eaa264577f3666e32c8308"
+  },
+  "input_row_counts": {
+    "country.csv": 32,
+    "date.csv": 28,
+    "health_system.csv": 212,
+    "fact_health_performance.csv": 5936,
+    "workforce.csv": 1484
+  },
+  "missing_metrics": {
+    "beds_per_1000": 0,
+    "icu_occupancy_pct": 0,
+    "ed_4hr_pct": 0,
+    "elective_wait_weeks": 0,
+    "excess_mortality_per_100k": 0,
+    "mortality_per_1000": 0,
+    "readmission_30d_pct": 0,
+    "avg_length_of_stay_days": 0,
+    "cardiovascular_prevalence_pct": 0,
+    "diabetes_prevalence_pct": 0,
+    "cancer_incidence_per_100k": 0,
+    "respiratory_illness_pct": 0,
+    "health_spend_per_capita_usd": 0,
+    "doctors_per_1000": 0,
+    "nurses_per_1000": 0,
+    "vacancy_rate_pct": 0,
+    "burnout_index": 0,
+    "international_recruit_pct": 0
+  },
+  "finding_count": 31,
+  "analytical_table_count": 23,
+  "checklist_statuses": {
+    "Complete": 27,
+    "Partial": 3,
+    "Pending": 0
+  },
+  "libraries": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2"
+  }
+}

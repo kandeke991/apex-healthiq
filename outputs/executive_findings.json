@@ -1,0 +1,196 @@
+[
+  {
+    "claim_id": "F-02",
+    "category": "Pandemic shock and acute care",
+    "country_codes": [],
+    "official_requirement_id": "BR-02",
+    "finding_description": "Average ICU occupancy rose from 71.0% before the pandemic to 81.2% during the acute phase.",
+    "calculated_value": {
+      "pre_pct": 71.02820651070876,
+      "acute_pct": 81.21034759029084,
+      "change_pp": 10.182141079582081
+    },
+    "unit": "% and percentage points",
+    "evidence_tier": "Measured",
+    "period": "2018 Q1–2021 Q3",
+    "aggregation_method": "Population-weighted regions within each country, then equal-country across countries",
+    "weighting_label": "Equal-country average of population-weighted regional estimates",
+    "filters": "Pre-Pandemic and Acute Pandemic",
+    "n": 32,
+    "confidence_interval": null,
+    "limitations": "Regional populations substitute for missing ICU bed denominators.",
+    "supporting_outputs": [
+      "phase1b/tables/acute_phase_comparison.csv",
+      "phase1b/tables/acute_icu_by_country.csv"
+    ],
+    "validation_status": "Verified by independent source recalculation",
+    "interpretation": "The acute phase put substantially greater pressure on intensive care across the scenario.",
+    "headline": "Acute ICU occupancy",
+    "value": 81.21034759029084,
+    "display_unit": "%",
+    "display_decimals": 1
+  },
+  {
+    "claim_id": "F-05",
+    "category": "Elective backlog and recovery",
+    "country_codes": [],
+    "official_requirement_id": "BR-05",
+    "finding_description": "Elective waits averaged 9.5 weeks in 2019 and 17.8 in 2021. In 2024, 32 of 32 countries were still above their own 2019 level.",
+    "calculated_value": {
+      "2019_weeks": 9.453320279673049,
+      "2021_weeks": 17.774140470674176,
+      "2024_weeks": 12.158815636308113,
+      "change_2019_2021_weeks": 8.320820191001127,
+      "above_2019_in_2024": 32
+    },
+    "unit": "weeks and countries",
+    "evidence_tier": "Measured",
+    "period": "2019, 2021 and 2024",
+    "aggregation_method": "Population-weighted regions within each country, then equal-country across countries",
+    "weighting_label": "Equal-country average of population-weighted regional estimates",
+    "filters": "All 32 countries",
+    "n": 32,
+    "confidence_interval": null,
+    "limitations": "Each country value aggregates regional median elective waits.",
+    "supporting_outputs": [
+      "phase1b/tables/elective_wait_by_country.csv"
+    ],
+    "validation_status": "Verified by independent source recalculation",
+    "interpretation": "Elective access had yet to return to the 2019 benchmark by the end of the scenario.",
+    "headline": "Countries above their 2019 elective wait",
+    "value": 32,
+    "display_unit": "countries",
+    "display_decimals": 0
+  },
+  {
+    "claim_id": "PB-09",
+    "category": "Delayed operational deterioration",
+    "country_codes": [],
+    "official_requirement_id": null,
+    "finding_description": "Elective waits peaked in 2021 Q3 at 17.9 weeks, 2 quarters after the ICU peak. The ED trough followed the ICU peak by 6 quarters.",
+    "calculated_value": {
+      "peak_wait_weeks": 17.85802106506617,
+      "timing": [
+        {
+          "signal": "ICU occupancy peak",
+          "period": "2021 Q1",
+          "quarters_from_icu_peak": 0,
+          "frequency": "Quarterly"
+        },
+        {
+          "signal": "ED four-hour trough",
+          "period": "2022 Q3",
+          "quarters_from_icu_peak": 6,
+          "frequency": "Quarterly"
+        },
+        {
+          "signal": "Burnout survey peak",
+          "period": "2022 Q4",
+          "quarters_from_icu_peak": 7,
+          "frequency": "Annual Q4"
+        },
+        {
+          "signal": "Vacancy survey peak",
+          "period": "2022 Q4",
+          "quarters_from_icu_peak": 7,
+          "frequency": "Annual Q4"
+        },
+        {
+          "signal": "Elective wait peak",
+          "period": "2021 Q3",
+          "quarters_from_icu_peak": 2,
+          "frequency": "Quarterly"
+        }
+      ]
+    },
+    "unit": "weeks and quarter offsets",
+    "evidence_tier": "Measured",
+    "period": "2018 Q1–2024 Q4",
+    "aggregation_method": "Population-weighted regions within each country, then equal-country across countries",
+    "weighting_label": "Equal-country average of population-weighted regional estimates",
+    "filters": "Quarterly performance and annual Q4 survey means",
+    "n": 28,
+    "confidence_interval": null,
+    "limitations": "Q4 survey extrema mark observation times. The chronology does not identify causation.",
+    "supporting_outputs": [
+      "phase1b/tables/signal_peak_timing.csv",
+      "phase1b/tables/country_quarter.csv"
+    ],
+    "validation_status": "Verified by independent source recalculation",
+    "interpretation": "Emergency access continued to deteriorate after ICU occupancy had reached its highest point.",
+    "headline": "ED trough after ICU peak",
+    "value": 6,
+    "display_unit": "quarters",
+    "display_decimals": 0
+  },
+  {
+    "claim_id": "F-13",
+    "category": "Workforce pressure",
+    "country_codes": [],
+    "official_requirement_id": "BR-13",
+    "finding_description": "Across 1,484 region-surveys, vacancy and burnout were positively associated (Pearson 0.58, Spearman 0.60).",
+    "calculated_value": {
+      "Pearson": 0.5798040531402184,
+      "Spearman": 0.5950942772052635
+    },
+    "unit": "correlation",
+    "evidence_tier": "Measured",
+    "period": "2018–2024",
+    "aggregation_method": "Equal-region observations at the stated time grain",
+    "weighting_label": "Equal-region observations",
+    "filters": "All complete region-year vacancy/burnout pairs",
+    "n": 1484,
+    "confidence_interval": {
+      "Pearson": [
+        0.5327146819340153,
+        0.6251928874679241
+      ],
+      "Spearman": [
+        0.5469093885151016,
+        0.6368290030470711
+      ]
+    },
+    "limitations": "Pooled association includes between-region and time differences. It does not identify a causal effect.",
+    "supporting_outputs": [
+      "phase1b/tables/vacancy_burnout_correlations.csv",
+      "phase1b/tables/vacancy_burnout_points.csv"
+    ],
+    "validation_status": "Verified by independent source recalculation",
+    "interpretation": "Vacancies and reported burnout tended to move together across region-year surveys.",
+    "headline": "Vacancy and burnout association",
+    "value": 0.5798040531402184,
+    "display_unit": "Pearson r",
+    "display_decimals": 2
+  },
+  {
+    "claim_id": "PB-08",
+    "category": "Peer-group comparisons",
+    "country_codes": [],
+    "official_requirement_id": "BR-27",
+    "finding_description": "In 2024, 83 of 212 regions had longer stays than their income-group peer benchmark, including 44 that also had higher readmissions.",
+    "calculated_value": {
+      "year": 2024,
+      "above_length_of_stay": 83,
+      "above_both": 44,
+      "regions": 212
+    },
+    "unit": "regions",
+    "evidence_tier": "Measured",
+    "period": "2018–2024; 2024 headline",
+    "aggregation_method": "Equal-region counts after country-weighted benchmarks",
+    "weighting_label": "Equal-region counts against equal-country peer benchmarks",
+    "filters": "Same-year income peer groups excluding own country",
+    "n": 212,
+    "confidence_interval": null,
+    "limitations": "Case mix and discharge volumes are unavailable. Bed-days scaled to 100 stays describe pressure, not waste or released capacity. The table also carries beds per 1,000 and descriptive surge frequency.",
+    "supporting_outputs": [
+      "phase1b/tables/resource_pressure_by_region.csv"
+    ],
+    "validation_status": "Verified by independent source recalculation",
+    "interpretation": "Joint gaps in stays and readmissions identify regions for further operational review.",
+    "headline": "Regions above both peer pressure benchmarks",
+    "value": 44,
+    "display_unit": "regions",
+    "display_decimals": 0
+  }
+]

@@ -1,0 +1,52 @@
+﻿question,outcome,cut,term,reference,coefficient,std_error,ci_low,ci_high,outcome_unit,n,clusters,period,cluster
+Area type,icu_occupancy_pct,All region-years,C(area_type)[T.Mixed],Metropolitan,0.517385444744037,0.444187413909229,-0.358228165639464,1.39299905512754,percentage points,1484,212,2018–2024,system_id
+Area type,icu_occupancy_pct,All region-years,C(area_type)[T.Rural],Metropolitan,0.545350404312819,0.441265358067869,-0.324503043164495,1.41520385179013,percentage points,1484,212,2018–2024,system_id
+Area type,icu_occupancy_pct,All region-years,C(area_type)[T.Urban],Metropolitan,0.394204851752066,0.421833970631892,-0.437344072060706,1.22575377556484,percentage points,1484,212,2018–2024,system_id
+Area type,ed_4hr_pct,All region-years,C(area_type)[T.Mixed],Metropolitan,-0.345822102425789,0.462783961831427,-1.25809454184615,0.566450336994576,percentage points,1484,212,2018–2024,system_id
+Area type,ed_4hr_pct,All region-years,C(area_type)[T.Rural],Metropolitan,-0.590835579514682,0.481520608413677,-1.54004302034802,0.358371861318661,percentage points,1484,212,2018–2024,system_id
+Area type,ed_4hr_pct,All region-years,C(area_type)[T.Urban],Metropolitan,0.405727762803291,0.48286411350914,-0.546128090187553,1.35758361579414,percentage points,1484,212,2018–2024,system_id
+Area type,elective_wait_weeks,All region-years,C(area_type)[T.Mixed],Metropolitan,-0.0444070080862441,0.245486986602583,-0.52832829876284,0.439514282590352,weeks,1484,212,2018–2024,system_id
+Area type,elective_wait_weeks,All region-years,C(area_type)[T.Rural],Metropolitan,-0.319878706199438,0.257302688083891,-0.827091942368611,0.187334529969734,weeks,1484,212,2018–2024,system_id
+Area type,elective_wait_weeks,All region-years,C(area_type)[T.Urban],Metropolitan,-0.222776280323445,0.251238824993538,-0.718036001180946,0.272483440534055,weeks,1484,212,2018–2024,system_id
+Area type,readmission_30d_pct,All region-years,C(area_type)[T.Mixed],Metropolitan,0.217722371967671,0.290246358327425,-0.354431754325684,0.789876498261026,percentage points,1484,212,2018–2024,system_id
+Area type,readmission_30d_pct,All region-years,C(area_type)[T.Rural],Metropolitan,0.754649595687357,0.249402125747197,0.263010506139787,1.24628868523493,percentage points,1484,212,2018–2024,system_id
+Area type,readmission_30d_pct,All region-years,C(area_type)[T.Urban],Metropolitan,0.392924528301892,0.245288505462279,-0.0906055023290296,0.876454558932814,percentage points,1484,212,2018–2024,system_id
+Area type,avg_length_of_stay_days,All region-years,C(area_type)[T.Mixed],Metropolitan,0.0982479784366605,0.0841566799787108,-0.0676476144742777,0.264143571347599,days,1484,212,2018–2024,system_id
+Area type,avg_length_of_stay_days,All region-years,C(area_type)[T.Rural],Metropolitan,0.0426549865229271,0.0900795451022958,-0.134916176546639,0.220226149592493,days,1484,212,2018–2024,system_id
+Area type,avg_length_of_stay_days,All region-years,C(area_type)[T.Urban],Metropolitan,0.0150269541779018,0.0908617813717516,-0.164086208287917,0.194140116643721,days,1484,212,2018–2024,system_id
+Calendar quarter,icu_occupancy_pct,All quarters,C(quarter)[T.2],1,-0.724198050620757,0.113596505788552,-0.948127507975418,-0.500268593266096,percentage points,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,icu_occupancy_pct,All quarters,C(quarter)[T.3],1,-1.42103093471753,0.106593109706169,-1.63115480295234,-1.21090706648272,percentage points,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,icu_occupancy_pct,All quarters,C(quarter)[T.4],1,-0.892647058823865,0.107933134207803,-1.10541247802373,-0.679881639624,percentage points,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,ed_4hr_pct,All quarters,C(quarter)[T.2],1,0.370282601620286,0.0870633341961537,0.198657206572289,0.541907996668282,percentage points,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,ed_4hr_pct,All quarters,C(quarter)[T.3],1,-0.387466724524989,0.0848281677708157,-0.554686001609683,-0.220247447440295,percentage points,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,ed_4hr_pct,All quarters,C(quarter)[T.4],1,-0.246032186459843,0.0885770367845166,-0.420641498987127,-0.0714228739325586,percentage points,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,elective_wait_weeks,All quarters,C(quarter)[T.2],1,-0.524124197842028,0.0462026474042029,-0.615202120439667,-0.43304627524439,weeks,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,elective_wait_weeks,All quarters,C(quarter)[T.3],1,-0.494609373044158,0.0477380284342957,-0.588713947196918,-0.400504798891398,weeks,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,elective_wait_weeks,All quarters,C(quarter)[T.4],1,-0.397308546059983,0.0451083109937134,-0.486229235414721,-0.308387856705244,weeks,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,respiratory_illness_pct,All quarters,C(quarter)[T.2],1,-0.112184164629148,0.0164640985832837,-0.144639358880025,-0.0797289703782704,percentage points,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,respiratory_illness_pct,All quarters,C(quarter)[T.3],1,-0.21536475762103,0.016622255335427,-0.248131721634882,-0.182597793607178,percentage points,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,respiratory_illness_pct,All quarters,C(quarter)[T.4],1,-0.112233629300816,0.0169257472016978,-0.145598857921962,-0.0788684006796696,percentage points,5936,212,2018 Q1–2024 Q4,system_id
+Calendar quarter,icu_occupancy_pct,Complete pre-pandemic years,C(quarter)[T.2],1,0.0580188679239342,0.212339962053214,-0.36056066625464,0.476598402102508,percentage points,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,icu_occupancy_pct,Complete pre-pandemic years,C(quarter)[T.3],1,0.165094339621942,0.201046632752878,-0.231222986010719,0.561411665254604,percentage points,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,icu_occupancy_pct,Complete pre-pandemic years,C(quarter)[T.4],1,0.0398584905655923,0.188381115189685,-0.331491672077733,0.411208653208917,percentage points,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,ed_4hr_pct,Complete pre-pandemic years,C(quarter)[T.2],1,0.0693396226407685,0.122621708359019,-0.172380951615697,0.311060196897234,percentage points,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,ed_4hr_pct,Complete pre-pandemic years,C(quarter)[T.3],1,0.122877358489755,0.123462652603939,-0.120500944471685,0.366255661451195,percentage points,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,ed_4hr_pct,Complete pre-pandemic years,C(quarter)[T.4],1,0.159905660376737,0.124525585752759,-0.0855679714996852,0.405379292253158,percentage points,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,elective_wait_weeks,Complete pre-pandemic years,C(quarter)[T.2],1,-0.0561320754717745,0.0504219296569759,-0.155527345321698,0.0432631943781493,weeks,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,elective_wait_weeks,Complete pre-pandemic years,C(quarter)[T.3],1,-0.0320754716982009,0.0474445447075206,-0.125601509995276,0.0614505665988747,weeks,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,elective_wait_weeks,Complete pre-pandemic years,C(quarter)[T.4],1,0.0490566037735345,0.0464865594952439,-0.0425809863952314,0.1406941939423,weeks,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,respiratory_illness_pct,Complete pre-pandemic years,C(quarter)[T.2],1,-0.00757075471704916,0.0291321403325221,-0.0649980878111184,0.0498565783770201,percentage points,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,respiratory_illness_pct,Complete pre-pandemic years,C(quarter)[T.3],1,0.0448584905659502,0.0290873144891824,-0.0124804786589591,0.102197459790859,percentage points,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,respiratory_illness_pct,Complete pre-pandemic years,C(quarter)[T.4],1,0.00172169811315648,0.0279649698889251,-0.0534048261465145,0.0568482223728274,percentage points,1696,212,2018 Q1–2019 Q4,system_id
+Calendar quarter,icu_occupancy_pct,Post-pandemic years,C(quarter)[T.2],1,-0.219339622642011,0.206672920406154,-0.6267478839718,0.188068638687779,percentage points,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,icu_occupancy_pct,Post-pandemic years,C(quarter)[T.3],1,-0.403066037736554,0.222078684345289,-0.840843229299514,0.0347111538264072,percentage points,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,icu_occupancy_pct,Post-pandemic years,C(quarter)[T.4],1,-0.314386792453362,0.220948657492252,-0.749936395251683,0.121162810344958,percentage points,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,ed_4hr_pct,Post-pandemic years,C(quarter)[T.2],1,1.40377358490505,0.182487227684125,1.04404186969255,1.76350530011756,percentage points,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,ed_4hr_pct,Post-pandemic years,C(quarter)[T.3],1,1.87193396226342,0.173760383911491,1.52940521801257,2.21446270651428,percentage points,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,ed_4hr_pct,Post-pandemic years,C(quarter)[T.4],1,2.40212264150888,0.180373503854949,2.04655764803469,2.75768763498308,percentage points,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,elective_wait_weeks,Post-pandemic years,C(quarter)[T.2],1,-0.253301886792585,0.0776432935297535,-0.406357832190323,-0.100245941394847,weeks,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,elective_wait_weeks,Post-pandemic years,C(quarter)[T.3],1,-0.58561320754729,0.0809819852769523,-0.745250617982486,-0.425975797112094,weeks,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,elective_wait_weeks,Post-pandemic years,C(quarter)[T.4],1,-0.868632075471774,0.0778922334214051,-1.02217874877056,-0.715085402172993,weeks,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,respiratory_illness_pct,Post-pandemic years,C(quarter)[T.2],1,0.00662735849048168,0.0287212201622631,-0.0499899397340866,0.06324465671505,percentage points,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,respiratory_illness_pct,Post-pandemic years,C(quarter)[T.3],1,0.0539150943395406,0.0272328964396563,0.000231684981164861,0.107598503697916,percentage points,1696,212,2023 Q1–2024 Q4,system_id
+Calendar quarter,respiratory_illness_pct,Post-pandemic years,C(quarter)[T.4],1,0.0136084905659821,0.0275874179415149,-0.0407737766224006,0.0679907577543648,percentage points,1696,212,2023 Q1–2024 Q4,system_id

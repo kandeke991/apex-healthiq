@@ -1,0 +1,98 @@
+import streamlit as st
+
+from src import config
+from src.board_briefing import BOARD_RECOMMENDATION, executive_report, recommendations
+
+from .charts import choose_countries, elective_recovery, performance_trend, phase_comparison, workforce_trend
+from .components import card_grid, claim_link, compact_number, end_page, heading, published_stat
+from .data import evidence, executive
+from .workspaces.common import reference, reset_button
+from .workspaces.intervention import cohort_scenario, scenario_profiles
+from .workspaces.sustainability import default_records
+
+
+def _intelligence(store):
+    strain = store.get_claim("P4-CSI")["calculated_value"]
+    recovery = store.get_claim("P4-HRI")["calculated_value"]
+    resource = store.get_claim("P4-REI")["calculated_value"]
+    st.subheader("Intelligence models · 2024")
+    card_grid([
+        (f"{strain['score']:.1f}/100", "Highest country CSI", strain["leader"]),
+        (f"{recovery['hri_pct']:.1f}%", "Highest share of disruption reversed", recovery["leader"]),
+        (f"{resource['peer_groups_below_mean_baseline_mae']} of {resource['peer_groups']}",
+         "REI peer models with lower MAE", "Compared with training peer means"),
+    ], columns=3)
+    reference(store, ("P4-CSI", "P4-HRI", "P4-REI"), label="Intelligence evidence and methodology")
+
+
+def _board_briefing(store, claims):
+    capacity = None
+    with st.container(key="card_slot_board"), st.container(border=True, key="panel_board_briefing"):
+        st.subheader("Board recommendation")
+        st.write(BOARD_RECOMMENDATION)
+        with st.expander("Investigation priorities and supporting evidence"):
+            for action in recommendations(store):
+                st.markdown(f"**{action['title']}**")
+                st.write(action["action"])
+                st.caption(action["limit"])
+                st.markdown(" · ".join(claim_link(claim["claim_id"]) for claim in action["claims"]))
+        if store.has_models:
+            capacity = cohort_scenario(*scenario_profiles(store))
+        st.download_button("Download executive briefing", executive_report(store, capacity, default_records(capacity)),
+                           "APEX-HealthIQ-executive-briefing.md", "text/markdown", on_click="ignore",
+                           icon=":material/download:")
+    st.subheader("Five verified discoveries")
+    card_grid([(published_stat(claim), claim["headline"], claim["period"],
+                f"{claim['value']} {claim['display_unit']}") for claim in claims], columns=5)
+    if capacity:
+        outcome = capacity["calculated_outcomes"]
+        st.subheader("Capacity and sustainability scenario")
+        share = capacity["assumptions"]["gap_closure"]
+        released = outcome["bed_days_released"]
+        card_grid([(compact_number(released), "Projected annual bed-days released",
+                    f"{share:.0%} peer gap closure · {outcome['regions']} regions · fixed volume", released)], columns=2)
+        st.caption("Review staffing, readmissions, inventory and metered resource use before applying these projections at a facility.")
+        st.markdown("[Explore the Capacity Recovery Engine](./capacity-recovery-engine) · "
+                    "[Explore sustainability and procurement](./sustainability-and-procurement)")
+
+
+def render():
+    store = evidence()
+    claims = executive(store)
+    heading("Executive Dashboard",
+            f"Compare healthcare capacity, access and staffing from {config.STUDY_START[:4]} to {config.STUDY_END[:4]}.",
+            "Overview")
+    _board_briefing(store, claims)
+    if store.has_models:
+        _intelligence(store)
+
+    st.subheader("Historical performance")
+    selection = choose_countries(store, "executive_filter_countries")
+    reset_button("executive")
+    st.caption("Country selection applies to the four charts. Executive discoveries and pilot scenarios retain their published scope.")
+    main, phases = st.columns([1.62, 1], gap="medium")
+    with main, st.container(border=True, key="panel_exec_quarterly"):
+        st.subheader("Quarterly performance")
+        performance_trend(store, selection, "executive_filter_performance")
+    with phases, st.container(border=True, key="panel_exec_phases"):
+        st.subheader("Pandemic phase comparison")
+        phase_comparison(store, selection, "executive_filter_phases")
+
+    recovery, workforce = st.columns(2, gap="medium")
+    with recovery, st.container(border=True, key="panel_exec_recovery"):
+        st.subheader("Elective waiting-time recovery")
+        st.caption("The published comparison uses 2019, 2021 and 2024.")
+        elective_recovery(store, selection, "executive_elective")
+    with workforce, st.container(border=True, key="panel_exec_workforce"):
+        st.subheader("Workforce pressure")
+        workforce_trend(store, selection, "executive_filter_workforce")
+
+    st.subheader("Executive findings")
+    for claim in claims:
+        with st.expander(claim["headline"]):
+            st.markdown(claim["finding_description"])
+            st.write(claim["interpretation"])
+            st.caption(f"{claim['claim_id']} · {claim['period']} · {claim['weighting_label']}")
+            st.write(claim["limitations"])
+            st.markdown(claim_link(claim["claim_id"]))
+    end_page()

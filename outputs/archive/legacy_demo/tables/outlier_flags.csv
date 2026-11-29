@@ -1,0 +1,555 @@
+﻿income_group,year,system_id,system_name,iso3,metric,value,lower_fence,upper_fence
+High income,2020,21,France Region 01,FRA,elective_wait_weeks,22,5.015625,18.290625
+High income,2021,21,France Region 01,FRA,elective_wait_weeks,35.9,4.971875,25.646875
+High income,2022,21,France Region 01,FRA,elective_wait_weeks,30.125,2.16875,24.41875
+High income,2023,21,France Region 01,FRA,elective_wait_weeks,24.325,1.496875,22.071875
+High income,2024,21,France Region 01,FRA,elective_wait_weeks,21.125,1.528125,20.103125
+High income,2021,22,France Region 02,FRA,elective_wait_weeks,27.475,4.971875,25.646875
+High income,2021,23,France Region 03,FRA,elective_wait_weeks,30.5,4.971875,25.646875
+High income,2022,23,France Region 03,FRA,elective_wait_weeks,24.475,2.16875,24.41875
+High income,2021,24,France Region 04,FRA,elective_wait_weeks,29.35,4.971875,25.646875
+High income,2020,25,France Region 05,FRA,elective_wait_weeks,21.125,5.015625,18.290625
+High income,2021,25,France Region 05,FRA,elective_wait_weeks,41.925,4.971875,25.646875
+High income,2022,25,France Region 05,FRA,elective_wait_weeks,29.325,2.16875,24.41875
+High income,2023,25,France Region 05,FRA,elective_wait_weeks,23.1,1.496875,22.071875
+High income,2021,26,France Region 06,FRA,elective_wait_weeks,26.2,4.971875,25.646875
+High income,2022,26,France Region 06,FRA,elective_wait_weeks,24.5,2.16875,24.41875
+High income,2021,27,France Region 07,FRA,elective_wait_weeks,31.625,4.971875,25.646875
+High income,2021,28,France Region 08,FRA,elective_wait_weeks,28.25,4.971875,25.646875
+High income,2019,108,Italy Region 08,ITA,elective_wait_weeks,13,4.18125,12.38125
+High income,2022,108,Italy Region 08,ITA,elective_wait_weeks,26.1,2.16875,24.41875
+High income,2018,153,South Korea Region 01,KOR,elective_wait_weeks,13.35,4.353125,12.478125
+High income,2019,153,South Korea Region 01,KOR,elective_wait_weeks,13.825,4.18125,12.38125
+High income,2018,154,South Korea Region 02,KOR,elective_wait_weeks,13.575,4.353125,12.478125
+High income,2018,155,South Korea Region 03,KOR,elective_wait_weeks,14.1,4.353125,12.478125
+High income,2019,155,South Korea Region 03,KOR,elective_wait_weeks,13.425,4.18125,12.38125
+High income,2018,157,South Korea Region 05,KOR,elective_wait_weeks,12.575,4.353125,12.478125
+High income,2019,157,South Korea Region 05,KOR,elective_wait_weeks,12.475,4.18125,12.38125
+High income,2018,158,South Korea Region 06,KOR,elective_wait_weeks,12.625,4.353125,12.478125
+High income,2019,158,South Korea Region 06,KOR,elective_wait_weeks,12.7,4.18125,12.38125
+High income,2018,160,South Korea Region 08,KOR,elective_wait_weeks,13.65,4.353125,12.478125
+High income,2019,160,South Korea Region 08,KOR,elective_wait_weeks,14,4.18125,12.38125
+Upper middle income,2018,178,South Africa Region 02,ZAF,elective_wait_weeks,16.475,7.296875,14.771875
+Upper middle income,2018,179,South Africa Region 03,ZAF,elective_wait_weeks,15.05,7.296875,14.771875
+Upper middle income,2019,179,South Africa Region 03,ZAF,elective_wait_weeks,17.1,5.60625,16.65625
+Upper middle income,2024,179,South Africa Region 03,ZAF,elective_wait_weeks,22.525,6.525,22.275
+Lower middle income,2018,185,Nigeria Region 01,NGA,elective_wait_weeks,12.75,7.396875,12.221875
+Lower middle income,2018,193,Egypt Region 01,EGY,elective_wait_weeks,7.025,7.396875,12.221875
+Lower middle income,2018,195,Egypt Region 03,EGY,elective_wait_weeks,7.225,7.396875,12.221875
+High income,2018,53,Switzerland Region 01,CHE,health_spend_per_capita_usd,9513.25,1547.78125,8750.53125
+High income,2019,53,Switzerland Region 01,CHE,health_spend_per_capita_usd,9906.5,1552.25,9212.75
+High income,2020,53,Switzerland Region 01,CHE,health_spend_per_capita_usd,10188.75,1779.15625,9279.40625
+High income,2021,53,Switzerland Region 01,CHE,health_spend_per_capita_usd,10727,1768.125,9686.125
+High income,2022,53,Switzerland Region 01,CHE,health_spend_per_capita_usd,11183.75,1660.03125,10243.28125
+High income,2023,53,Switzerland Region 01,CHE,health_spend_per_capita_usd,11443,1812.5,10521
+High income,2024,53,Switzerland Region 01,CHE,health_spend_per_capita_usd,11815.25,1886.5625,10849.5625
+High income,2018,54,Switzerland Region 02,CHE,health_spend_per_capita_usd,9843,1547.78125,8750.53125
+High income,2019,54,Switzerland Region 02,CHE,health_spend_per_capita_usd,10255.25,1552.25,9212.75
+High income,2020,54,Switzerland Region 02,CHE,health_spend_per_capita_usd,10628.25,1779.15625,9279.40625
+High income,2021,54,Switzerland Region 02,CHE,health_spend_per_capita_usd,10794,1768.125,9686.125
+High income,2022,54,Switzerland Region 02,CHE,health_spend_per_capita_usd,11280.75,1660.03125,10243.28125
+High income,2023,54,Switzerland Region 02,CHE,health_spend_per_capita_usd,11715,1812.5,10521
+High income,2024,54,Switzerland Region 02,CHE,health_spend_per_capita_usd,11988.5,1886.5625,10849.5625
+High income,2018,55,Switzerland Region 03,CHE,health_spend_per_capita_usd,9091.5,1547.78125,8750.53125
+High income,2019,55,Switzerland Region 03,CHE,health_spend_per_capita_usd,9668.5,1552.25,9212.75
+High income,2020,55,Switzerland Region 03,CHE,health_spend_per_capita_usd,9897.25,1779.15625,9279.40625
+High income,2021,55,Switzerland Region 03,CHE,health_spend_per_capita_usd,10312.25,1768.125,9686.125
+High income,2022,55,Switzerland Region 03,CHE,health_spend_per_capita_usd,10605.75,1660.03125,10243.28125
+High income,2023,55,Switzerland Region 03,CHE,health_spend_per_capita_usd,11004,1812.5,10521
+High income,2024,55,Switzerland Region 03,CHE,health_spend_per_capita_usd,11367.75,1886.5625,10849.5625
+High income,2018,56,Switzerland Region 04,CHE,health_spend_per_capita_usd,9487.75,1547.78125,8750.53125
+High income,2019,56,Switzerland Region 04,CHE,health_spend_per_capita_usd,10022.75,1552.25,9212.75
+High income,2020,56,Switzerland Region 04,CHE,health_spend_per_capita_usd,10226,1779.15625,9279.40625
+High income,2021,56,Switzerland Region 04,CHE,health_spend_per_capita_usd,10458.25,1768.125,9686.125
+High income,2022,56,Switzerland Region 04,CHE,health_spend_per_capita_usd,11132.5,1660.03125,10243.28125
+High income,2023,56,Switzerland Region 04,CHE,health_spend_per_capita_usd,11252.5,1812.5,10521
+High income,2024,56,Switzerland Region 04,CHE,health_spend_per_capita_usd,11881,1886.5625,10849.5625
+High income,2018,57,Switzerland Region 05,CHE,health_spend_per_capita_usd,10194.5,1547.78125,8750.53125
+High income,2019,57,Switzerland Region 05,CHE,health_spend_per_capita_usd,10436.5,1552.25,9212.75
+High income,2020,57,Switzerland Region 05,CHE,health_spend_per_capita_usd,10945.5,1779.15625,9279.40625
+High income,2021,57,Switzerland Region 05,CHE,health_spend_per_capita_usd,11362.5,1768.125,9686.125
+High income,2022,57,Switzerland Region 05,CHE,health_spend_per_capita_usd,11777.75,1660.03125,10243.28125
+High income,2023,57,Switzerland Region 05,CHE,health_spend_per_capita_usd,12256.25,1812.5,10521
+High income,2024,57,Switzerland Region 05,CHE,health_spend_per_capita_usd,12728.5,1886.5625,10849.5625
+High income,2018,58,Switzerland Region 06,CHE,health_spend_per_capita_usd,9512.5,1547.78125,8750.53125
+High income,2019,58,Switzerland Region 06,CHE,health_spend_per_capita_usd,9839.25,1552.25,9212.75
+High income,2020,58,Switzerland Region 06,CHE,health_spend_per_capita_usd,10131.5,1779.15625,9279.40625
+High income,2021,58,Switzerland Region 06,CHE,health_spend_per_capita_usd,10690.5,1768.125,9686.125
+High income,2022,58,Switzerland Region 06,CHE,health_spend_per_capita_usd,10698.75,1660.03125,10243.28125
+High income,2023,58,Switzerland Region 06,CHE,health_spend_per_capita_usd,11446.25,1812.5,10521
+High income,2024,58,Switzerland Region 06,CHE,health_spend_per_capita_usd,11821.5,1886.5625,10849.5625
+High income,2018,59,Switzerland Region 07,CHE,health_spend_per_capita_usd,9340.5,1547.78125,8750.53125
+High income,2019,59,Switzerland Region 07,CHE,health_spend_per_capita_usd,9552.5,1552.25,9212.75
+High income,2020,59,Switzerland Region 07,CHE,health_spend_per_capita_usd,9810.75,1779.15625,9279.40625
+High income,2021,59,Switzerland Region 07,CHE,health_spend_per_capita_usd,10368.75,1768.125,9686.125
+High income,2022,59,Switzerland Region 07,CHE,health_spend_per_capita_usd,10842,1660.03125,10243.28125
+High income,2023,59,Switzerland Region 07,CHE,health_spend_per_capita_usd,11052.5,1812.5,10521
+High income,2024,59,Switzerland Region 07,CHE,health_spend_per_capita_usd,11352,1886.5625,10849.5625
+High income,2018,60,Switzerland Region 08,CHE,health_spend_per_capita_usd,9713.25,1547.78125,8750.53125
+High income,2019,60,Switzerland Region 08,CHE,health_spend_per_capita_usd,10079.5,1552.25,9212.75
+High income,2020,60,Switzerland Region 08,CHE,health_spend_per_capita_usd,10210,1779.15625,9279.40625
+High income,2021,60,Switzerland Region 08,CHE,health_spend_per_capita_usd,10631,1768.125,9686.125
+High income,2022,60,Switzerland Region 08,CHE,health_spend_per_capita_usd,11175.25,1660.03125,10243.28125
+High income,2023,60,Switzerland Region 08,CHE,health_spend_per_capita_usd,11561.25,1812.5,10521
+High income,2024,60,Switzerland Region 08,CHE,health_spend_per_capita_usd,11890.75,1886.5625,10849.5625
+High income,2020,71,Norway Region 03,NOR,health_spend_per_capita_usd,9506,1779.15625,9279.40625
+High income,2021,71,Norway Region 03,NOR,health_spend_per_capita_usd,9710.5,1768.125,9686.125
+High income,2018,75,Norway Region 07,NOR,health_spend_per_capita_usd,8942.75,1547.78125,8750.53125
+High income,2019,75,Norway Region 07,NOR,health_spend_per_capita_usd,9247,1552.25,9212.75
+High income,2020,75,Norway Region 07,NOR,health_spend_per_capita_usd,9648.5,1779.15625,9279.40625
+High income,2021,75,Norway Region 07,NOR,health_spend_per_capita_usd,9869,1768.125,9686.125
+High income,2022,75,Norway Region 07,NOR,health_spend_per_capita_usd,10308.75,1660.03125,10243.28125
+High income,2023,75,Norway Region 07,NOR,health_spend_per_capita_usd,10625.25,1812.5,10521
+High income,2024,75,Norway Region 07,NOR,health_spend_per_capita_usd,11169.75,1886.5625,10849.5625
+High income,2018,109,United States Region 01,USA,health_spend_per_capita_usd,10062.75,1547.78125,8750.53125
+High income,2019,109,United States Region 01,USA,health_spend_per_capita_usd,10450.5,1552.25,9212.75
+High income,2020,109,United States Region 01,USA,health_spend_per_capita_usd,10764,1779.15625,9279.40625
+High income,2021,109,United States Region 01,USA,health_spend_per_capita_usd,11001,1768.125,9686.125
+High income,2022,109,United States Region 01,USA,health_spend_per_capita_usd,11546.75,1660.03125,10243.28125
+High income,2023,109,United States Region 01,USA,health_spend_per_capita_usd,11979.75,1812.5,10521
+High income,2024,109,United States Region 01,USA,health_spend_per_capita_usd,12245.25,1886.5625,10849.5625
+High income,2018,110,United States Region 02,USA,health_spend_per_capita_usd,10948.5,1547.78125,8750.53125
+High income,2019,110,United States Region 02,USA,health_spend_per_capita_usd,11153.5,1552.25,9212.75
+High income,2020,110,United States Region 02,USA,health_spend_per_capita_usd,11674.5,1779.15625,9279.40625
+High income,2021,110,United States Region 02,USA,health_spend_per_capita_usd,12052.25,1768.125,9686.125
+High income,2022,110,United States Region 02,USA,health_spend_per_capita_usd,12364,1660.03125,10243.28125
+High income,2023,110,United States Region 02,USA,health_spend_per_capita_usd,12806.75,1812.5,10521
+High income,2024,110,United States Region 02,USA,health_spend_per_capita_usd,13507.25,1886.5625,10849.5625
+High income,2018,111,United States Region 03,USA,health_spend_per_capita_usd,10065.75,1547.78125,8750.53125
+High income,2019,111,United States Region 03,USA,health_spend_per_capita_usd,10168,1552.25,9212.75
+High income,2020,111,United States Region 03,USA,health_spend_per_capita_usd,10492.75,1779.15625,9279.40625
+High income,2021,111,United States Region 03,USA,health_spend_per_capita_usd,11074,1768.125,9686.125
+High income,2022,111,United States Region 03,USA,health_spend_per_capita_usd,11536,1660.03125,10243.28125
+High income,2023,111,United States Region 03,USA,health_spend_per_capita_usd,11729.25,1812.5,10521
+High income,2024,111,United States Region 03,USA,health_spend_per_capita_usd,12324.75,1886.5625,10849.5625
+High income,2018,112,United States Region 04,USA,health_spend_per_capita_usd,10216.5,1547.78125,8750.53125
+High income,2019,112,United States Region 04,USA,health_spend_per_capita_usd,10558,1552.25,9212.75
+High income,2020,112,United States Region 04,USA,health_spend_per_capita_usd,10961,1779.15625,9279.40625
+High income,2021,112,United States Region 04,USA,health_spend_per_capita_usd,11165.5,1768.125,9686.125
+High income,2022,112,United States Region 04,USA,health_spend_per_capita_usd,11548.25,1660.03125,10243.28125
+High income,2023,112,United States Region 04,USA,health_spend_per_capita_usd,11997.75,1812.5,10521
+High income,2024,112,United States Region 04,USA,health_spend_per_capita_usd,12501.5,1886.5625,10849.5625
+High income,2018,113,United States Region 05,USA,health_spend_per_capita_usd,10389.5,1547.78125,8750.53125
+High income,2019,113,United States Region 05,USA,health_spend_per_capita_usd,10501.25,1552.25,9212.75
+High income,2020,113,United States Region 05,USA,health_spend_per_capita_usd,10973.5,1779.15625,9279.40625
+High income,2021,113,United States Region 05,USA,health_spend_per_capita_usd,11483.75,1768.125,9686.125
+High income,2022,113,United States Region 05,USA,health_spend_per_capita_usd,11757.25,1660.03125,10243.28125
+High income,2023,113,United States Region 05,USA,health_spend_per_capita_usd,12326.5,1812.5,10521
+High income,2024,113,United States Region 05,USA,health_spend_per_capita_usd,12644.25,1886.5625,10849.5625
+High income,2018,114,United States Region 06,USA,health_spend_per_capita_usd,10981.5,1547.78125,8750.53125
+High income,2019,114,United States Region 06,USA,health_spend_per_capita_usd,11337,1552.25,9212.75
+High income,2020,114,United States Region 06,USA,health_spend_per_capita_usd,11731.5,1779.15625,9279.40625
+High income,2021,114,United States Region 06,USA,health_spend_per_capita_usd,12093.25,1768.125,9686.125
+High income,2022,114,United States Region 06,USA,health_spend_per_capita_usd,12540.75,1660.03125,10243.28125
+High income,2023,114,United States Region 06,USA,health_spend_per_capita_usd,13019.5,1812.5,10521
+High income,2024,114,United States Region 06,USA,health_spend_per_capita_usd,13574.75,1886.5625,10849.5625
+High income,2018,115,United States Region 07,USA,health_spend_per_capita_usd,10704,1547.78125,8750.53125
+High income,2019,115,United States Region 07,USA,health_spend_per_capita_usd,11124.5,1552.25,9212.75
+High income,2020,115,United States Region 07,USA,health_spend_per_capita_usd,11612.25,1779.15625,9279.40625
+High income,2021,115,United States Region 07,USA,health_spend_per_capita_usd,11840.75,1768.125,9686.125
+High income,2022,115,United States Region 07,USA,health_spend_per_capita_usd,12151,1660.03125,10243.28125
+High income,2023,115,United States Region 07,USA,health_spend_per_capita_usd,12585.5,1812.5,10521
+High income,2024,115,United States Region 07,USA,health_spend_per_capita_usd,13229.5,1886.5625,10849.5625
+High income,2018,116,United States Region 08,USA,health_spend_per_capita_usd,10323.25,1547.78125,8750.53125
+High income,2019,116,United States Region 08,USA,health_spend_per_capita_usd,10722,1552.25,9212.75
+High income,2020,116,United States Region 08,USA,health_spend_per_capita_usd,11017.5,1779.15625,9279.40625
+High income,2021,116,United States Region 08,USA,health_spend_per_capita_usd,11736.5,1768.125,9686.125
+High income,2022,116,United States Region 08,USA,health_spend_per_capita_usd,12154.25,1660.03125,10243.28125
+High income,2023,116,United States Region 08,USA,health_spend_per_capita_usd,12525.25,1812.5,10521
+High income,2024,116,United States Region 08,USA,health_spend_per_capita_usd,12764.5,1886.5625,10849.5625
+High income,2018,117,United States Region 09,USA,health_spend_per_capita_usd,10322.5,1547.78125,8750.53125
+High income,2019,117,United States Region 09,USA,health_spend_per_capita_usd,10519.75,1552.25,9212.75
+High income,2020,117,United States Region 09,USA,health_spend_per_capita_usd,10876.25,1779.15625,9279.40625
+High income,2021,117,United States Region 09,USA,health_spend_per_capita_usd,11358.25,1768.125,9686.125
+High income,2022,117,United States Region 09,USA,health_spend_per_capita_usd,12024.75,1660.03125,10243.28125
+High income,2023,117,United States Region 09,USA,health_spend_per_capita_usd,12002.25,1812.5,10521
+High income,2024,117,United States Region 09,USA,health_spend_per_capita_usd,12543.5,1886.5625,10849.5625
+High income,2018,118,United States Region 10,USA,health_spend_per_capita_usd,10715.75,1547.78125,8750.53125
+High income,2019,118,United States Region 10,USA,health_spend_per_capita_usd,11234.25,1552.25,9212.75
+High income,2020,118,United States Region 10,USA,health_spend_per_capita_usd,11648.25,1779.15625,9279.40625
+High income,2021,118,United States Region 10,USA,health_spend_per_capita_usd,12109,1768.125,9686.125
+High income,2022,118,United States Region 10,USA,health_spend_per_capita_usd,12388.5,1660.03125,10243.28125
+High income,2023,118,United States Region 10,USA,health_spend_per_capita_usd,12855,1812.5,10521
+High income,2024,118,United States Region 10,USA,health_spend_per_capita_usd,13220.75,1886.5625,10849.5625
+High income,2018,119,United States Region 11,USA,health_spend_per_capita_usd,10687.5,1547.78125,8750.53125
+High income,2019,119,United States Region 11,USA,health_spend_per_capita_usd,10836.25,1552.25,9212.75
+High income,2020,119,United States Region 11,USA,health_spend_per_capita_usd,11202.25,1779.15625,9279.40625
+High income,2021,119,United States Region 11,USA,health_spend_per_capita_usd,11679.5,1768.125,9686.125
+High income,2022,119,United States Region 11,USA,health_spend_per_capita_usd,12111.25,1660.03125,10243.28125
+High income,2023,119,United States Region 11,USA,health_spend_per_capita_usd,12450,1812.5,10521
+High income,2024,119,United States Region 11,USA,health_spend_per_capita_usd,12965,1886.5625,10849.5625
+High income,2018,120,United States Region 12,USA,health_spend_per_capita_usd,10367.25,1547.78125,8750.53125
+High income,2019,120,United States Region 12,USA,health_spend_per_capita_usd,10823,1552.25,9212.75
+High income,2020,120,United States Region 12,USA,health_spend_per_capita_usd,11293.5,1779.15625,9279.40625
+High income,2021,120,United States Region 12,USA,health_spend_per_capita_usd,11521,1768.125,9686.125
+High income,2022,120,United States Region 12,USA,health_spend_per_capita_usd,11785.25,1660.03125,10243.28125
+High income,2023,120,United States Region 12,USA,health_spend_per_capita_usd,12488.5,1812.5,10521
+High income,2024,120,United States Region 12,USA,health_spend_per_capita_usd,12909.5,1886.5625,10849.5625
+Upper middle income,2018,161,Brazil Region 01,BRA,health_spend_per_capita_usd,849.75,416.53125,644.78125
+Upper middle income,2019,161,Brazil Region 01,BRA,health_spend_per_capita_usd,891.25,408.1875,685.6875
+Upper middle income,2020,161,Brazil Region 01,BRA,health_spend_per_capita_usd,886.75,434.5625,700.0625
+Upper middle income,2021,161,Brazil Region 01,BRA,health_spend_per_capita_usd,926.5,455.3125,723.3125
+Upper middle income,2022,161,Brazil Region 01,BRA,health_spend_per_capita_usd,965.75,472.8125,752.3125
+Upper middle income,2023,161,Brazil Region 01,BRA,health_spend_per_capita_usd,1005,442.125,807.625
+Upper middle income,2024,161,Brazil Region 01,BRA,health_spend_per_capita_usd,1049.25,490.40625,820.15625
+Upper middle income,2018,162,Brazil Region 02,BRA,health_spend_per_capita_usd,902.5,416.53125,644.78125
+Upper middle income,2019,162,Brazil Region 02,BRA,health_spend_per_capita_usd,923,408.1875,685.6875
+Upper middle income,2020,162,Brazil Region 02,BRA,health_spend_per_capita_usd,944.25,434.5625,700.0625
+Upper middle income,2021,162,Brazil Region 02,BRA,health_spend_per_capita_usd,978.5,455.3125,723.3125
+Upper middle income,2022,162,Brazil Region 02,BRA,health_spend_per_capita_usd,1029.25,472.8125,752.3125
+Upper middle income,2023,162,Brazil Region 02,BRA,health_spend_per_capita_usd,1051.75,442.125,807.625
+Upper middle income,2024,162,Brazil Region 02,BRA,health_spend_per_capita_usd,1082.75,490.40625,820.15625
+Upper middle income,2018,163,Brazil Region 03,BRA,health_spend_per_capita_usd,862,416.53125,644.78125
+Upper middle income,2019,163,Brazil Region 03,BRA,health_spend_per_capita_usd,881.25,408.1875,685.6875
+Upper middle income,2020,163,Brazil Region 03,BRA,health_spend_per_capita_usd,917.5,434.5625,700.0625
+Upper middle income,2021,163,Brazil Region 03,BRA,health_spend_per_capita_usd,941.5,455.3125,723.3125
+Upper middle income,2022,163,Brazil Region 03,BRA,health_spend_per_capita_usd,985.25,472.8125,752.3125
+Upper middle income,2023,163,Brazil Region 03,BRA,health_spend_per_capita_usd,1017.75,442.125,807.625
+Upper middle income,2024,163,Brazil Region 03,BRA,health_spend_per_capita_usd,1059.5,490.40625,820.15625
+Upper middle income,2018,164,Brazil Region 04,BRA,health_spend_per_capita_usd,857.75,416.53125,644.78125
+Upper middle income,2019,164,Brazil Region 04,BRA,health_spend_per_capita_usd,886,408.1875,685.6875
+Upper middle income,2020,164,Brazil Region 04,BRA,health_spend_per_capita_usd,888.75,434.5625,700.0625
+Upper middle income,2021,164,Brazil Region 04,BRA,health_spend_per_capita_usd,933,455.3125,723.3125
+Upper middle income,2022,164,Brazil Region 04,BRA,health_spend_per_capita_usd,960.75,472.8125,752.3125
+Upper middle income,2023,164,Brazil Region 04,BRA,health_spend_per_capita_usd,996.75,442.125,807.625
+Upper middle income,2024,164,Brazil Region 04,BRA,health_spend_per_capita_usd,1033.25,490.40625,820.15625
+Upper middle income,2018,169,Türkiye Region 01,TUR,health_spend_per_capita_usd,376,416.53125,644.78125
+Upper middle income,2019,169,Türkiye Region 01,TUR,health_spend_per_capita_usd,391,408.1875,685.6875
+Upper middle income,2020,169,Türkiye Region 01,TUR,health_spend_per_capita_usd,397.75,434.5625,700.0625
+Upper middle income,2021,169,Türkiye Region 01,TUR,health_spend_per_capita_usd,420.25,455.3125,723.3125
+Upper middle income,2022,169,Türkiye Region 01,TUR,health_spend_per_capita_usd,434.75,472.8125,752.3125
+Upper middle income,2024,169,Türkiye Region 01,TUR,health_spend_per_capita_usd,464.75,490.40625,820.15625
+Upper middle income,2018,170,Türkiye Region 02,TUR,health_spend_per_capita_usd,377.5,416.53125,644.78125
+Upper middle income,2019,170,Türkiye Region 02,TUR,health_spend_per_capita_usd,392.5,408.1875,685.6875
+Upper middle income,2020,170,Türkiye Region 02,TUR,health_spend_per_capita_usd,412.5,434.5625,700.0625
+Upper middle income,2021,170,Türkiye Region 02,TUR,health_spend_per_capita_usd,414,455.3125,723.3125
+Upper middle income,2022,170,Türkiye Region 02,TUR,health_spend_per_capita_usd,432.75,472.8125,752.3125
+Upper middle income,2024,170,Türkiye Region 02,TUR,health_spend_per_capita_usd,456.5,490.40625,820.15625
+Upper middle income,2018,171,Türkiye Region 03,TUR,health_spend_per_capita_usd,413.25,416.53125,644.78125
+Upper middle income,2018,172,Türkiye Region 04,TUR,health_spend_per_capita_usd,386.5,416.53125,644.78125
+Upper middle income,2019,172,Türkiye Region 04,TUR,health_spend_per_capita_usd,401.25,408.1875,685.6875
+Upper middle income,2020,172,Türkiye Region 04,TUR,health_spend_per_capita_usd,415,434.5625,700.0625
+Upper middle income,2021,172,Türkiye Region 04,TUR,health_spend_per_capita_usd,435.25,455.3125,723.3125
+Upper middle income,2022,172,Türkiye Region 04,TUR,health_spend_per_capita_usd,449.75,472.8125,752.3125
+Upper middle income,2024,172,Türkiye Region 04,TUR,health_spend_per_capita_usd,487,490.40625,820.15625
+High income,2020,145,Japan Region 01,JPN,icu_occupancy_pct,65.5,69.0875,93.9875
+High income,2021,145,Japan Region 01,JPN,icu_occupancy_pct,68.175,69.4,94.4
+High income,2018,149,Japan Region 05,JPN,icu_occupancy_pct,59.5,60.09375,87.04375
+High income,2020,149,Japan Region 05,JPN,icu_occupancy_pct,65.625,69.0875,93.9875
+High income,2021,149,Japan Region 05,JPN,icu_occupancy_pct,64.45,69.4,94.4
+High income,2020,151,Japan Region 07,JPN,icu_occupancy_pct,68.725,69.0875,93.9875
+High income,2020,152,Japan Region 08,JPN,icu_occupancy_pct,68.425,69.0875,93.9875
+High income,2021,152,Japan Region 08,JPN,icu_occupancy_pct,68.325,69.4,94.4
+Upper middle income,2019,163,Brazil Region 03,BRA,icu_occupancy_pct,85.125,61.540625,81.865625
+Upper middle income,2023,163,Brazil Region 03,BRA,icu_occupancy_pct,82.325,64.984375,81.859375
+Upper middle income,2020,176,China Region 04,CHN,icu_occupancy_pct,66.925,67.30625,94.00625
+Lower middle income,2019,193,Egypt Region 01,EGY,icu_occupancy_pct,45.9,48.403125,81.378125
+Lower middle income,2020,193,Egypt Region 01,EGY,icu_occupancy_pct,62.225,65.2125,92.6625
+Lower middle income,2022,193,Egypt Region 01,EGY,icu_occupancy_pct,51.65,54.234375,85.259375
+Lower middle income,2022,194,Egypt Region 02,EGY,icu_occupancy_pct,51.525,54.234375,85.259375
+High income,2018,145,Japan Region 01,JPN,beds_per_1000,12.6475,-1.4228125,9.4896875
+High income,2019,145,Japan Region 01,JPN,beds_per_1000,12.3325,-1.245,9.24
+High income,2020,145,Japan Region 01,JPN,beds_per_1000,12.275,-1.3965625,9.4109375
+High income,2021,145,Japan Region 01,JPN,beds_per_1000,12.23,-1.32625,9.16875
+High income,2022,145,Japan Region 01,JPN,beds_per_1000,12.03,-1.2934375,9.1140625
+High income,2023,145,Japan Region 01,JPN,beds_per_1000,11.8825,-1.403125,9.181875
+High income,2024,145,Japan Region 01,JPN,beds_per_1000,11.88,-1.27125,8.88375
+High income,2018,146,Japan Region 02,JPN,beds_per_1000,13.5275,-1.4228125,9.4896875
+High income,2019,146,Japan Region 02,JPN,beds_per_1000,13.61,-1.245,9.24
+High income,2020,146,Japan Region 02,JPN,beds_per_1000,13.43,-1.3965625,9.4109375
+High income,2021,146,Japan Region 02,JPN,beds_per_1000,13.2475,-1.32625,9.16875
+High income,2022,146,Japan Region 02,JPN,beds_per_1000,13.0275,-1.2934375,9.1140625
+High income,2023,146,Japan Region 02,JPN,beds_per_1000,13.0425,-1.403125,9.181875
+High income,2024,146,Japan Region 02,JPN,beds_per_1000,12.9925,-1.27125,8.88375
+High income,2018,147,Japan Region 03,JPN,beds_per_1000,13.3925,-1.4228125,9.4896875
+High income,2019,147,Japan Region 03,JPN,beds_per_1000,12.785,-1.245,9.24
+High income,2020,147,Japan Region 03,JPN,beds_per_1000,12.675,-1.3965625,9.4109375
+High income,2021,147,Japan Region 03,JPN,beds_per_1000,12.6325,-1.32625,9.16875
+High income,2022,147,Japan Region 03,JPN,beds_per_1000,12.7475,-1.2934375,9.1140625
+High income,2023,147,Japan Region 03,JPN,beds_per_1000,12.3625,-1.403125,9.181875
+High income,2024,147,Japan Region 03,JPN,beds_per_1000,12.4225,-1.27125,8.88375
+High income,2018,148,Japan Region 04,JPN,beds_per_1000,14.3625,-1.4228125,9.4896875
+High income,2019,148,Japan Region 04,JPN,beds_per_1000,14.305,-1.245,9.24
+High income,2020,148,Japan Region 04,JPN,beds_per_1000,14.125,-1.3965625,9.4109375
+High income,2021,148,Japan Region 04,JPN,beds_per_1000,14.0325,-1.32625,9.16875
+High income,2022,148,Japan Region 04,JPN,beds_per_1000,13.66,-1.2934375,9.1140625
+High income,2023,148,Japan Region 04,JPN,beds_per_1000,13.55,-1.403125,9.181875
+High income,2024,148,Japan Region 04,JPN,beds_per_1000,13.515,-1.27125,8.88375
+High income,2018,149,Japan Region 05,JPN,beds_per_1000,13.2425,-1.4228125,9.4896875
+High income,2019,149,Japan Region 05,JPN,beds_per_1000,12.855,-1.245,9.24
+High income,2020,149,Japan Region 05,JPN,beds_per_1000,12.9525,-1.3965625,9.4109375
+High income,2021,149,Japan Region 05,JPN,beds_per_1000,12.67,-1.32625,9.16875
+High income,2022,149,Japan Region 05,JPN,beds_per_1000,12.615,-1.2934375,9.1140625
+High income,2023,149,Japan Region 05,JPN,beds_per_1000,12.5425,-1.403125,9.181875
+High income,2024,149,Japan Region 05,JPN,beds_per_1000,12.615,-1.27125,8.88375
+High income,2018,150,Japan Region 06,JPN,beds_per_1000,12.9675,-1.4228125,9.4896875
+High income,2019,150,Japan Region 06,JPN,beds_per_1000,12.93,-1.245,9.24
+High income,2020,150,Japan Region 06,JPN,beds_per_1000,12.855,-1.3965625,9.4109375
+High income,2021,150,Japan Region 06,JPN,beds_per_1000,12.685,-1.32625,9.16875
+High income,2022,150,Japan Region 06,JPN,beds_per_1000,12.755,-1.2934375,9.1140625
+High income,2023,150,Japan Region 06,JPN,beds_per_1000,12.6425,-1.403125,9.181875
+High income,2024,150,Japan Region 06,JPN,beds_per_1000,12.2925,-1.27125,8.88375
+High income,2018,151,Japan Region 07,JPN,beds_per_1000,13,-1.4228125,9.4896875
+High income,2019,151,Japan Region 07,JPN,beds_per_1000,12.6975,-1.245,9.24
+High income,2020,151,Japan Region 07,JPN,beds_per_1000,12.5575,-1.3965625,9.4109375
+High income,2021,151,Japan Region 07,JPN,beds_per_1000,12.5925,-1.32625,9.16875
+High income,2022,151,Japan Region 07,JPN,beds_per_1000,12.4125,-1.2934375,9.1140625
+High income,2023,151,Japan Region 07,JPN,beds_per_1000,12.1525,-1.403125,9.181875
+High income,2024,151,Japan Region 07,JPN,beds_per_1000,12.2475,-1.27125,8.88375
+High income,2018,152,Japan Region 08,JPN,beds_per_1000,13.68,-1.4228125,9.4896875
+High income,2019,152,Japan Region 08,JPN,beds_per_1000,13.5975,-1.245,9.24
+High income,2020,152,Japan Region 08,JPN,beds_per_1000,13.2875,-1.3965625,9.4109375
+High income,2021,152,Japan Region 08,JPN,beds_per_1000,13.0075,-1.32625,9.16875
+High income,2022,152,Japan Region 08,JPN,beds_per_1000,13.07,-1.2934375,9.1140625
+High income,2023,152,Japan Region 08,JPN,beds_per_1000,13.045,-1.403125,9.181875
+High income,2024,152,Japan Region 08,JPN,beds_per_1000,12.8475,-1.27125,8.88375
+High income,2018,153,South Korea Region 01,KOR,beds_per_1000,13.5075,-1.4228125,9.4896875
+High income,2019,153,South Korea Region 01,KOR,beds_per_1000,13.2525,-1.245,9.24
+High income,2020,153,South Korea Region 01,KOR,beds_per_1000,13.12,-1.3965625,9.4109375
+High income,2021,153,South Korea Region 01,KOR,beds_per_1000,13.1975,-1.32625,9.16875
+High income,2022,153,South Korea Region 01,KOR,beds_per_1000,13.0125,-1.2934375,9.1140625
+High income,2023,153,South Korea Region 01,KOR,beds_per_1000,12.9525,-1.403125,9.181875
+High income,2024,153,South Korea Region 01,KOR,beds_per_1000,12.6725,-1.27125,8.88375
+High income,2018,154,South Korea Region 02,KOR,beds_per_1000,10.89,-1.4228125,9.4896875
+High income,2019,154,South Korea Region 02,KOR,beds_per_1000,10.48,-1.245,9.24
+High income,2020,154,South Korea Region 02,KOR,beds_per_1000,10.595,-1.3965625,9.4109375
+High income,2021,154,South Korea Region 02,KOR,beds_per_1000,10.3725,-1.32625,9.16875
+High income,2022,154,South Korea Region 02,KOR,beds_per_1000,10.2975,-1.2934375,9.1140625
+High income,2023,154,South Korea Region 02,KOR,beds_per_1000,10.19,-1.403125,9.181875
+High income,2024,154,South Korea Region 02,KOR,beds_per_1000,10.2875,-1.27125,8.88375
+High income,2018,155,South Korea Region 03,KOR,beds_per_1000,12.1575,-1.4228125,9.4896875
+High income,2019,155,South Korea Region 03,KOR,beds_per_1000,12.1675,-1.245,9.24
+High income,2020,155,South Korea Region 03,KOR,beds_per_1000,12.3025,-1.3965625,9.4109375
+High income,2021,155,South Korea Region 03,KOR,beds_per_1000,11.6175,-1.32625,9.16875
+High income,2022,155,South Korea Region 03,KOR,beds_per_1000,11.5875,-1.2934375,9.1140625
+High income,2023,155,South Korea Region 03,KOR,beds_per_1000,11.4225,-1.403125,9.181875
+High income,2024,155,South Korea Region 03,KOR,beds_per_1000,11.2575,-1.27125,8.88375
+High income,2018,156,South Korea Region 04,KOR,beds_per_1000,13.885,-1.4228125,9.4896875
+High income,2019,156,South Korea Region 04,KOR,beds_per_1000,13.855,-1.245,9.24
+High income,2020,156,South Korea Region 04,KOR,beds_per_1000,13.395,-1.3965625,9.4109375
+High income,2021,156,South Korea Region 04,KOR,beds_per_1000,13.55,-1.32625,9.16875
+High income,2022,156,South Korea Region 04,KOR,beds_per_1000,13.4875,-1.2934375,9.1140625
+High income,2023,156,South Korea Region 04,KOR,beds_per_1000,13.14,-1.403125,9.181875
+High income,2024,156,South Korea Region 04,KOR,beds_per_1000,13.225,-1.27125,8.88375
+High income,2018,157,South Korea Region 05,KOR,beds_per_1000,11.81,-1.4228125,9.4896875
+High income,2019,157,South Korea Region 05,KOR,beds_per_1000,11.5825,-1.245,9.24
+High income,2020,157,South Korea Region 05,KOR,beds_per_1000,11.7025,-1.3965625,9.4109375
+High income,2021,157,South Korea Region 05,KOR,beds_per_1000,11.21,-1.32625,9.16875
+High income,2022,157,South Korea Region 05,KOR,beds_per_1000,11.48,-1.2934375,9.1140625
+High income,2023,157,South Korea Region 05,KOR,beds_per_1000,11.25,-1.403125,9.181875
+High income,2024,157,South Korea Region 05,KOR,beds_per_1000,11.0725,-1.27125,8.88375
+High income,2018,158,South Korea Region 06,KOR,beds_per_1000,12.4075,-1.4228125,9.4896875
+High income,2019,158,South Korea Region 06,KOR,beds_per_1000,12.3225,-1.245,9.24
+High income,2020,158,South Korea Region 06,KOR,beds_per_1000,12.225,-1.3965625,9.4109375
+High income,2021,158,South Korea Region 06,KOR,beds_per_1000,12.2075,-1.32625,9.16875
+High income,2022,158,South Korea Region 06,KOR,beds_per_1000,11.89,-1.2934375,9.1140625
+High income,2023,158,South Korea Region 06,KOR,beds_per_1000,11.8025,-1.403125,9.181875
+High income,2024,158,South Korea Region 06,KOR,beds_per_1000,11.8175,-1.27125,8.88375
+High income,2018,159,South Korea Region 07,KOR,beds_per_1000,13.0475,-1.4228125,9.4896875
+High income,2019,159,South Korea Region 07,KOR,beds_per_1000,12.9775,-1.245,9.24
+High income,2020,159,South Korea Region 07,KOR,beds_per_1000,12.9425,-1.3965625,9.4109375
+High income,2021,159,South Korea Region 07,KOR,beds_per_1000,12.845,-1.32625,9.16875
+High income,2022,159,South Korea Region 07,KOR,beds_per_1000,12.505,-1.2934375,9.1140625
+High income,2023,159,South Korea Region 07,KOR,beds_per_1000,12.4,-1.403125,9.181875
+High income,2024,159,South Korea Region 07,KOR,beds_per_1000,12.2675,-1.27125,8.88375
+High income,2018,160,South Korea Region 08,KOR,beds_per_1000,11.0275,-1.4228125,9.4896875
+High income,2019,160,South Korea Region 08,KOR,beds_per_1000,10.805,-1.245,9.24
+High income,2020,160,South Korea Region 08,KOR,beds_per_1000,10.72,-1.3965625,9.4109375
+High income,2021,160,South Korea Region 08,KOR,beds_per_1000,10.57,-1.32625,9.16875
+High income,2022,160,South Korea Region 08,KOR,beds_per_1000,10.45,-1.2934375,9.1140625
+High income,2023,160,South Korea Region 08,KOR,beds_per_1000,10.5,-1.403125,9.181875
+High income,2024,160,South Korea Region 08,KOR,beds_per_1000,10.27,-1.27125,8.88375
+Upper middle income,2018,173,China Region 01,CHN,beds_per_1000,4.645,0.613125,4.233125
+Upper middle income,2019,173,China Region 01,CHN,beds_per_1000,4.5175,0.5953125,4.1978125
+Upper middle income,2020,173,China Region 01,CHN,beds_per_1000,4.5075,0.5815625,4.1990625
+Upper middle income,2021,173,China Region 01,CHN,beds_per_1000,4.43,0.556875,4.116875
+Upper middle income,2022,173,China Region 01,CHN,beds_per_1000,4.4575,0.5809375,4.0934375
+Upper middle income,2023,173,China Region 01,CHN,beds_per_1000,4.4,0.5415625,4.0940625
+Upper middle income,2024,173,China Region 01,CHN,beds_per_1000,4.3775,0.5596875,4.0421875
+Upper middle income,2018,176,China Region 04,CHN,beds_per_1000,4.31,0.613125,4.233125
+Upper middle income,2019,176,China Region 04,CHN,beds_per_1000,4.2175,0.5953125,4.1978125
+Upper middle income,2021,176,China Region 04,CHN,beds_per_1000,4.2125,0.556875,4.116875
+Upper middle income,2022,176,China Region 04,CHN,beds_per_1000,4.215,0.5809375,4.0934375
+Upper middle income,2023,176,China Region 04,CHN,beds_per_1000,4.1225,0.5415625,4.0940625
+Upper middle income,2024,176,China Region 04,CHN,beds_per_1000,4.0775,0.5596875,4.0421875
+Low income,2018,207,Malawi Region 03,MWI,beds_per_1000,1.4175,-0.0928125,1.3046875
+Low income,2019,207,Malawi Region 03,MWI,beds_per_1000,1.4,-0.094375,1.285625
+Low income,2020,207,Malawi Region 03,MWI,beds_per_1000,1.36,-0.10125,1.28375
+Low income,2021,207,Malawi Region 03,MWI,beds_per_1000,1.3725,-0.0784375,1.2440625
+Low income,2022,207,Malawi Region 03,MWI,beds_per_1000,1.3625,-0.1028125,1.2596875
+Low income,2023,207,Malawi Region 03,MWI,beds_per_1000,1.335,-0.0934375,1.2440625
+Low income,2024,207,Malawi Region 03,MWI,beds_per_1000,1.3125,-0.083125,1.216875
+High income,2018,145,Japan Region 01,JPN,avg_length_of_stay_days,16.35,1.003125,13.128125
+High income,2019,145,Japan Region 01,JPN,avg_length_of_stay_days,16.9,1.190625,13.015625
+High income,2020,145,Japan Region 01,JPN,avg_length_of_stay_days,16.6,1.096875,13.021875
+High income,2021,145,Japan Region 01,JPN,avg_length_of_stay_days,17.1,1.221875,12.796875
+High income,2022,145,Japan Region 01,JPN,avg_length_of_stay_days,16.7,1.190625,12.865625
+High income,2023,145,Japan Region 01,JPN,avg_length_of_stay_days,17.3,1.059375,13.084375
+High income,2024,145,Japan Region 01,JPN,avg_length_of_stay_days,16.575,1.140625,12.965625
+High income,2018,146,Japan Region 02,JPN,avg_length_of_stay_days,16.875,1.003125,13.128125
+High income,2019,146,Japan Region 02,JPN,avg_length_of_stay_days,16.85,1.190625,13.015625
+High income,2020,146,Japan Region 02,JPN,avg_length_of_stay_days,17.175,1.096875,13.021875
+High income,2021,146,Japan Region 02,JPN,avg_length_of_stay_days,17.15,1.221875,12.796875
+High income,2022,146,Japan Region 02,JPN,avg_length_of_stay_days,17.25,1.190625,12.865625
+High income,2023,146,Japan Region 02,JPN,avg_length_of_stay_days,17.025,1.059375,13.084375
+High income,2024,146,Japan Region 02,JPN,avg_length_of_stay_days,17.325,1.140625,12.965625
+High income,2018,147,Japan Region 03,JPN,avg_length_of_stay_days,15.675,1.003125,13.128125
+High income,2019,147,Japan Region 03,JPN,avg_length_of_stay_days,16.175,1.190625,13.015625
+High income,2020,147,Japan Region 03,JPN,avg_length_of_stay_days,15.9,1.096875,13.021875
+High income,2021,147,Japan Region 03,JPN,avg_length_of_stay_days,16.15,1.221875,12.796875
+High income,2022,147,Japan Region 03,JPN,avg_length_of_stay_days,15.925,1.190625,12.865625
+High income,2023,147,Japan Region 03,JPN,avg_length_of_stay_days,15.55,1.059375,13.084375
+High income,2024,147,Japan Region 03,JPN,avg_length_of_stay_days,15.425,1.140625,12.965625
+High income,2018,148,Japan Region 04,JPN,avg_length_of_stay_days,15.85,1.003125,13.128125
+High income,2019,148,Japan Region 04,JPN,avg_length_of_stay_days,15.05,1.190625,13.015625
+High income,2020,148,Japan Region 04,JPN,avg_length_of_stay_days,15.95,1.096875,13.021875
+High income,2021,148,Japan Region 04,JPN,avg_length_of_stay_days,15.525,1.221875,12.796875
+High income,2022,148,Japan Region 04,JPN,avg_length_of_stay_days,15.35,1.190625,12.865625
+High income,2023,148,Japan Region 04,JPN,avg_length_of_stay_days,16.075,1.059375,13.084375
+High income,2024,148,Japan Region 04,JPN,avg_length_of_stay_days,15.5,1.140625,12.965625
+High income,2018,149,Japan Region 05,JPN,avg_length_of_stay_days,17.725,1.003125,13.128125
+High income,2019,149,Japan Region 05,JPN,avg_length_of_stay_days,17.1,1.190625,13.015625
+High income,2020,149,Japan Region 05,JPN,avg_length_of_stay_days,18.175,1.096875,13.021875
+High income,2021,149,Japan Region 05,JPN,avg_length_of_stay_days,17.5,1.221875,12.796875
+High income,2022,149,Japan Region 05,JPN,avg_length_of_stay_days,16.65,1.190625,12.865625
+High income,2023,149,Japan Region 05,JPN,avg_length_of_stay_days,16.95,1.059375,13.084375
+High income,2024,149,Japan Region 05,JPN,avg_length_of_stay_days,17.45,1.140625,12.965625
+High income,2018,150,Japan Region 06,JPN,avg_length_of_stay_days,15.65,1.003125,13.128125
+High income,2019,150,Japan Region 06,JPN,avg_length_of_stay_days,14.625,1.190625,13.015625
+High income,2020,150,Japan Region 06,JPN,avg_length_of_stay_days,14.675,1.096875,13.021875
+High income,2021,150,Japan Region 06,JPN,avg_length_of_stay_days,14.825,1.221875,12.796875
+High income,2022,150,Japan Region 06,JPN,avg_length_of_stay_days,15.025,1.190625,12.865625
+High income,2023,150,Japan Region 06,JPN,avg_length_of_stay_days,15.225,1.059375,13.084375
+High income,2024,150,Japan Region 06,JPN,avg_length_of_stay_days,14.7,1.140625,12.965625
+High income,2018,151,Japan Region 07,JPN,avg_length_of_stay_days,16.175,1.003125,13.128125
+High income,2019,151,Japan Region 07,JPN,avg_length_of_stay_days,16,1.190625,13.015625
+High income,2020,151,Japan Region 07,JPN,avg_length_of_stay_days,16.7,1.096875,13.021875
+High income,2021,151,Japan Region 07,JPN,avg_length_of_stay_days,15.65,1.221875,12.796875
+High income,2022,151,Japan Region 07,JPN,avg_length_of_stay_days,16.3,1.190625,12.865625
+High income,2023,151,Japan Region 07,JPN,avg_length_of_stay_days,15.85,1.059375,13.084375
+High income,2024,151,Japan Region 07,JPN,avg_length_of_stay_days,15.275,1.140625,12.965625
+High income,2018,152,Japan Region 08,JPN,avg_length_of_stay_days,15.75,1.003125,13.128125
+High income,2019,152,Japan Region 08,JPN,avg_length_of_stay_days,15.65,1.190625,13.015625
+High income,2020,152,Japan Region 08,JPN,avg_length_of_stay_days,15.9,1.096875,13.021875
+High income,2021,152,Japan Region 08,JPN,avg_length_of_stay_days,15.775,1.221875,12.796875
+High income,2022,152,Japan Region 08,JPN,avg_length_of_stay_days,15.55,1.190625,12.865625
+High income,2023,152,Japan Region 08,JPN,avg_length_of_stay_days,15.175,1.059375,13.084375
+High income,2024,152,Japan Region 08,JPN,avg_length_of_stay_days,15.925,1.140625,12.965625
+High income,2018,153,South Korea Region 01,KOR,avg_length_of_stay_days,16.225,1.003125,13.128125
+High income,2019,153,South Korea Region 01,KOR,avg_length_of_stay_days,17.4,1.190625,13.015625
+High income,2020,153,South Korea Region 01,KOR,avg_length_of_stay_days,17.025,1.096875,13.021875
+High income,2021,153,South Korea Region 01,KOR,avg_length_of_stay_days,16.825,1.221875,12.796875
+High income,2022,153,South Korea Region 01,KOR,avg_length_of_stay_days,17.025,1.190625,12.865625
+High income,2023,153,South Korea Region 01,KOR,avg_length_of_stay_days,17.125,1.059375,13.084375
+High income,2024,153,South Korea Region 01,KOR,avg_length_of_stay_days,16.55,1.140625,12.965625
+High income,2018,154,South Korea Region 02,KOR,avg_length_of_stay_days,19.15,1.003125,13.128125
+High income,2019,154,South Korea Region 02,KOR,avg_length_of_stay_days,18.875,1.190625,13.015625
+High income,2020,154,South Korea Region 02,KOR,avg_length_of_stay_days,18.825,1.096875,13.021875
+High income,2021,154,South Korea Region 02,KOR,avg_length_of_stay_days,19.9,1.221875,12.796875
+High income,2022,154,South Korea Region 02,KOR,avg_length_of_stay_days,19.475,1.190625,12.865625
+High income,2023,154,South Korea Region 02,KOR,avg_length_of_stay_days,19.975,1.059375,13.084375
+High income,2024,154,South Korea Region 02,KOR,avg_length_of_stay_days,18.175,1.140625,12.965625
+High income,2018,155,South Korea Region 03,KOR,avg_length_of_stay_days,18.55,1.003125,13.128125
+High income,2019,155,South Korea Region 03,KOR,avg_length_of_stay_days,19.2,1.190625,13.015625
+High income,2020,155,South Korea Region 03,KOR,avg_length_of_stay_days,19.35,1.096875,13.021875
+High income,2021,155,South Korea Region 03,KOR,avg_length_of_stay_days,19.55,1.221875,12.796875
+High income,2022,155,South Korea Region 03,KOR,avg_length_of_stay_days,18.55,1.190625,12.865625
+High income,2023,155,South Korea Region 03,KOR,avg_length_of_stay_days,18.925,1.059375,13.084375
+High income,2024,155,South Korea Region 03,KOR,avg_length_of_stay_days,19.225,1.140625,12.965625
+High income,2018,156,South Korea Region 04,KOR,avg_length_of_stay_days,18.375,1.003125,13.128125
+High income,2019,156,South Korea Region 04,KOR,avg_length_of_stay_days,18.625,1.190625,13.015625
+High income,2020,156,South Korea Region 04,KOR,avg_length_of_stay_days,18.525,1.096875,13.021875
+High income,2021,156,South Korea Region 04,KOR,avg_length_of_stay_days,17.45,1.221875,12.796875
+High income,2022,156,South Korea Region 04,KOR,avg_length_of_stay_days,17.95,1.190625,12.865625
+High income,2023,156,South Korea Region 04,KOR,avg_length_of_stay_days,18.8,1.059375,13.084375
+High income,2024,156,South Korea Region 04,KOR,avg_length_of_stay_days,18.375,1.140625,12.965625
+High income,2018,157,South Korea Region 05,KOR,avg_length_of_stay_days,17.475,1.003125,13.128125
+High income,2019,157,South Korea Region 05,KOR,avg_length_of_stay_days,16.675,1.190625,13.015625
+High income,2020,157,South Korea Region 05,KOR,avg_length_of_stay_days,18.3,1.096875,13.021875
+High income,2021,157,South Korea Region 05,KOR,avg_length_of_stay_days,19.475,1.221875,12.796875
+High income,2022,157,South Korea Region 05,KOR,avg_length_of_stay_days,17.6,1.190625,12.865625
+High income,2023,157,South Korea Region 05,KOR,avg_length_of_stay_days,18.225,1.059375,13.084375
+High income,2024,157,South Korea Region 05,KOR,avg_length_of_stay_days,17.1,1.140625,12.965625
+High income,2018,158,South Korea Region 06,KOR,avg_length_of_stay_days,17.875,1.003125,13.128125
+High income,2019,158,South Korea Region 06,KOR,avg_length_of_stay_days,17.75,1.190625,13.015625
+High income,2020,158,South Korea Region 06,KOR,avg_length_of_stay_days,17.825,1.096875,13.021875
+High income,2021,158,South Korea Region 06,KOR,avg_length_of_stay_days,17.9,1.221875,12.796875
+High income,2022,158,South Korea Region 06,KOR,avg_length_of_stay_days,17.725,1.190625,12.865625
+High income,2023,158,South Korea Region 06,KOR,avg_length_of_stay_days,18.075,1.059375,13.084375
+High income,2024,158,South Korea Region 06,KOR,avg_length_of_stay_days,18.1,1.140625,12.965625
+High income,2018,159,South Korea Region 07,KOR,avg_length_of_stay_days,16.95,1.003125,13.128125
+High income,2019,159,South Korea Region 07,KOR,avg_length_of_stay_days,17.325,1.190625,13.015625
+High income,2020,159,South Korea Region 07,KOR,avg_length_of_stay_days,17.425,1.096875,13.021875
+High income,2021,159,South Korea Region 07,KOR,avg_length_of_stay_days,17.45,1.221875,12.796875
+High income,2022,159,South Korea Region 07,KOR,avg_length_of_stay_days,17.625,1.190625,12.865625
+High income,2023,159,South Korea Region 07,KOR,avg_length_of_stay_days,16.95,1.059375,13.084375
+High income,2024,159,South Korea Region 07,KOR,avg_length_of_stay_days,16.875,1.140625,12.965625
+High income,2018,160,South Korea Region 08,KOR,avg_length_of_stay_days,16.775,1.003125,13.128125
+High income,2019,160,South Korea Region 08,KOR,avg_length_of_stay_days,15.9,1.190625,13.015625
+High income,2020,160,South Korea Region 08,KOR,avg_length_of_stay_days,17.225,1.096875,13.021875
+High income,2021,160,South Korea Region 08,KOR,avg_length_of_stay_days,16.1,1.221875,12.796875
+High income,2022,160,South Korea Region 08,KOR,avg_length_of_stay_days,16,1.190625,12.865625
+High income,2023,160,South Korea Region 08,KOR,avg_length_of_stay_days,16.525,1.059375,13.084375
+High income,2024,160,South Korea Region 08,KOR,avg_length_of_stay_days,16.225,1.140625,12.965625
+Upper middle income,2018,173,China Region 01,CHN,avg_length_of_stay_days,9.525,2.6375,7.2875
+Upper middle income,2019,173,China Region 01,CHN,avg_length_of_stay_days,9.75,2.71875,7.26875
+Upper middle income,2020,173,China Region 01,CHN,avg_length_of_stay_days,9.575,2.978125,6.853125
+Upper middle income,2021,173,China Region 01,CHN,avg_length_of_stay_days,9.875,3.046875,6.921875
+Upper middle income,2022,173,China Region 01,CHN,avg_length_of_stay_days,9.75,2.86875,7.01875
+Upper middle income,2023,173,China Region 01,CHN,avg_length_of_stay_days,10,2.784375,7.159375
+Upper middle income,2024,173,China Region 01,CHN,avg_length_of_stay_days,9.85,2.9,7.05
+Upper middle income,2018,174,China Region 02,CHN,avg_length_of_stay_days,9.825,2.6375,7.2875
+Upper middle income,2019,174,China Region 02,CHN,avg_length_of_stay_days,9.675,2.71875,7.26875
+Upper middle income,2020,174,China Region 02,CHN,avg_length_of_stay_days,9.775,2.978125,6.853125
+Upper middle income,2021,174,China Region 02,CHN,avg_length_of_stay_days,10.2,3.046875,6.921875
+Upper middle income,2022,174,China Region 02,CHN,avg_length_of_stay_days,9.7,2.86875,7.01875
+Upper middle income,2023,174,China Region 02,CHN,avg_length_of_stay_days,9.55,2.784375,7.159375
+Upper middle income,2024,174,China Region 02,CHN,avg_length_of_stay_days,10.225,2.9,7.05
+Upper middle income,2018,175,China Region 03,CHN,avg_length_of_stay_days,9.225,2.6375,7.2875
+Upper middle income,2019,175,China Region 03,CHN,avg_length_of_stay_days,9.025,2.71875,7.26875
+Upper middle income,2020,175,China Region 03,CHN,avg_length_of_stay_days,9.375,2.978125,6.853125
+Upper middle income,2021,175,China Region 03,CHN,avg_length_of_stay_days,9.125,3.046875,6.921875
+Upper middle income,2022,175,China Region 03,CHN,avg_length_of_stay_days,9.425,2.86875,7.01875
+Upper middle income,2023,175,China Region 03,CHN,avg_length_of_stay_days,8.825,2.784375,7.159375
+Upper middle income,2024,175,China Region 03,CHN,avg_length_of_stay_days,9.375,2.9,7.05
+Upper middle income,2018,176,China Region 04,CHN,avg_length_of_stay_days,9.35,2.6375,7.2875
+Upper middle income,2019,176,China Region 04,CHN,avg_length_of_stay_days,9.525,2.71875,7.26875
+Upper middle income,2020,176,China Region 04,CHN,avg_length_of_stay_days,9.2,2.978125,6.853125
+Upper middle income,2021,176,China Region 04,CHN,avg_length_of_stay_days,9,3.046875,6.921875
+Upper middle income,2022,176,China Region 04,CHN,avg_length_of_stay_days,9.1,2.86875,7.01875
+Upper middle income,2023,176,China Region 04,CHN,avg_length_of_stay_days,9.2,2.784375,7.159375
+Upper middle income,2024,176,China Region 04,CHN,avg_length_of_stay_days,9.15,2.9,7.05
+Lower middle income,2018,189,Kenya Region 01,KEN,avg_length_of_stay_days,6.775,3.484375,6.709375
+Lower middle income,2019,189,Kenya Region 01,KEN,avg_length_of_stay_days,7.1,3.196875,7.021875
+Lower middle income,2021,189,Kenya Region 01,KEN,avg_length_of_stay_days,6.9,3.61875,6.56875
+Lower middle income,2022,189,Kenya Region 01,KEN,avg_length_of_stay_days,7.375,3.4125,6.8125
+Lower middle income,2024,189,Kenya Region 01,KEN,avg_length_of_stay_days,6.95,3.50625,6.85625
+Lower middle income,2018,190,Kenya Region 02,KEN,avg_length_of_stay_days,6.75,3.484375,6.709375
+Lower middle income,2021,190,Kenya Region 02,KEN,avg_length_of_stay_days,6.925,3.61875,6.56875
+Low income,2019,198,Ethiopia Region 02,ETH,avg_length_of_stay_days,6.075,4.38125,6.03125
+Low income,2023,198,Ethiopia Region 02,ETH,avg_length_of_stay_days,6.075,4.39375,6.04375
+Low income,2021,202,Uganda Region 02,UGA,avg_length_of_stay_days,4.55,4.6375,5.8375
+Low income,2021,207,Malawi Region 03,MWI,avg_length_of_stay_days,4.625,4.6375,5.8375
+High income,2021,55,Switzerland Region 03,CHE,readmission_30d_pct,18.225,8.484375,17.909375
+High income,2023,55,Switzerland Region 03,CHE,readmission_30d_pct,18.175,9.015625,17.290625
+High income,2018,107,Italy Region 07,ITA,readmission_30d_pct,18.3,8.659375,17.634375
+High income,2020,107,Italy Region 07,ITA,readmission_30d_pct,19.3,8.878125,17.503125
+High income,2023,107,Italy Region 07,ITA,readmission_30d_pct,18.625,9.015625,17.290625
+High income,2024,107,Italy Region 07,ITA,readmission_30d_pct,18.325,8.86875,17.51875
+High income,2018,108,Italy Region 08,ITA,readmission_30d_pct,18.675,8.659375,17.634375
+High income,2020,108,Italy Region 08,ITA,readmission_30d_pct,18.525,8.878125,17.503125
+High income,2021,108,Italy Region 08,ITA,readmission_30d_pct,18.575,8.484375,17.909375
+High income,2022,108,Italy Region 08,ITA,readmission_30d_pct,18.525,8.15,18.4
+High income,2023,108,Italy Region 08,ITA,readmission_30d_pct,18.1,9.015625,17.290625
+High income,2018,153,South Korea Region 01,KOR,readmission_30d_pct,17.8,8.659375,17.634375
+Lower middle income,2020,187,Nigeria Region 03,NGA,readmission_30d_pct,17.575,10.08125,17.38125
+Lower middle income,2022,187,Nigeria Region 03,NGA,readmission_30d_pct,17.775,9.7125,16.6625
+Low income,2018,198,Ethiopia Region 02,ETH,readmission_30d_pct,17.95,10.775,15.525
+Low income,2019,198,Ethiopia Region 02,ETH,readmission_30d_pct,17.875,10.0125,16.0625
+Low income,2020,198,Ethiopia Region 02,ETH,readmission_30d_pct,16.825,9.778125,16.303125
+Low income,2021,198,Ethiopia Region 02,ETH,readmission_30d_pct,17.725,8.521875,16.696875
+Low income,2022,198,Ethiopia Region 02,ETH,readmission_30d_pct,17.95,8.925,17.125
+Low income,2024,198,Ethiopia Region 02,ETH,readmission_30d_pct,18.075,8.921875,17.246875
+Low income,2019,204,Uganda Region 04,UGA,readmission_30d_pct,16.1,10.0125,16.0625
+Low income,2018,206,Malawi Region 02,MWI,readmission_30d_pct,15.8,10.775,15.525
+Low income,2019,207,Malawi Region 03,MWI,readmission_30d_pct,9.675,10.0125,16.0625

@@ -1,0 +1,44 @@
+{
+  "base_manifest_sha256": "87c393783fba4e24873bf7b3669da3b33bb507771dc5c1d0c74c2b32b1dace0b",
+  "base_claim_ledger_sha256": "09381519cd42abdcaeb714506a4c08a250ecd95c05789426fa72e62afc0c9fd0",
+  "files": {
+    "claim_ledger.csv": "e499e4bdeb6efae3371584ff1a273fdbe48879618f713ba036b751b09af24ccb",
+    "claim_ledger.json": "1b8f778a8b0744d3f6d8ae91564a75c90773ccf3bb1c838667b3439cee65057a",
+    "csi_reference.csv": "39ae05d2661259e0dd312cb37fab3b2245fd7276a5c48171cfaf6d96758b3487",
+    "csi_scores.csv": "2027360f58b37cbc13eb48cf2c49a0e14290e91cc0973f80b037a4ffd6f62bc0",
+    "csi_stability.csv": "b1836e39c71ea9cef9fd55ecb5f8b0b3aadae2c61833034c02799fb78e3fcd33",
+    "findings_pack.csv": "4c00a07a46bcb356a26bf7e79f8d5f79b89ab3fce57419ba7c253f6fe50e9ddc",
+    "findings_pack.json": "24d10af042f42fc3e0f52d16c60e9418fb2b931f24e8425aabb5c163204171ef",
+    "forecast_country.csv": "a364d337c6b4bb8b71438640cd01792dcfb9a41acbb704cb8adb49e814f3288a",
+    "forecast_metrics.csv": "0b1b08a58f518c6055d6c63797d4dd6339152ff85ea369342cfdc96c51c3688e",
+    "forecast_region.csv": "c4e7bd31d0b9fec99f65853bc27d1e17bcc05dbe89764c207d9968c6c9118a31",
+    "forecast_summary.csv": "8afc10c6c14ae42bf57e01f0c338fe8b7b9cdb811eca18b22f4aa115838b0e75",
+    "hri_indicators.csv": "423804ce3ea7c36201e7a3d25d60a2b7a8d9ca0ce3d2f70ef18cc0abc4cd440f",
+    "hri_summary.csv": "43f052a0b64833f65c941fda52785c0a92ef7e68937164ee4dfd1c67d53b876d",
+    "rei_diagnostics.csv": "676e37d1245f1748ae831e1d4a0e29fed04ab3f384487a4503ada4f07cefcad0",
+    "rei_reference.csv": "99e22606205ce879cb342fe668c97591f46fb6a9246adcdd83cea6460fe41ead",
+    "rei_scores.csv": "5ea7fde3b3ebc51fda480cc4ec7bfebeb9c189eeb75d5fe34a5439334a30cfae"
+  },
+  "rows": {
+    "csi_scores": 6832,
+    "csi_reference": 5,
+    "csi_stability": 42,
+    "hri_indicators": 1120,
+    "hri_summary": 160,
+    "rei_scores": 488,
+    "rei_diagnostics": 8,
+    "rei_reference": 16,
+    "forecast_summary": 3,
+    "forecast_metrics": 888,
+    "forecast_region": 3180,
+    "forecast_country": 480
+  },
+  "claims_added": [
+    "P4-CSI",
+    "P4-HRI",
+    "P4-REI",
+    "P4-FC-WAIT",
+    "P4-FC-ED",
+    "P4-FC-ICU"
+  ]
+}

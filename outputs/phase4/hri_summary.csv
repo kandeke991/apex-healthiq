@@ -1,0 +1,161 @@
+iso3,country_name,income_group,year,hri_pct,scored_indicators,baseline_indicators,observed_indicators,recovery_status,recovery_gap_weeks,wait_2019_weeks,wait_2024_weeks,archetype
+AUS,Australia,High income,2020,72.813296038329,5,1,5,,,,,Acute care ahead of elective access
+AUS,Australia,High income,2021,39.0519496175779,5,0,5,,,,,Less than half reversed
+AUS,Australia,High income,2022,0,5,0,5,,,,,Less than half reversed
+AUS,Australia,High income,2023,42.1590979447787,5,0,5,,,,,Less than half reversed
+AUS,Australia,High income,2024,67.6958959220183,5,0,5,Partial recovery,1.4075,8.53125,9.93875,Mixed recovery
+AUT,Austria,High income,2020,52.1425112403015,5,1,5,,,,,Mixed recovery
+AUT,Austria,High income,2021,23.5120355466793,5,0,5,,,,,Less than half reversed
+AUT,Austria,High income,2022,19.2244301201902,5,0,5,,,,,Less than half reversed
+AUT,Austria,High income,2023,54.2135481061843,5,1,5,,,,,Mixed recovery
+AUT,Austria,High income,2024,68.9907512054405,5,1,5,Partial recovery,2.9125,8.345,11.2575,Mixed recovery
+BRA,Brazil,Upper middle income,2020,60.4849211564251,5,0,5,,,,,Workforce ahead of acute care
+BRA,Brazil,Upper middle income,2021,19.4108737005868,5,0,5,,,,,Less than half reversed
+BRA,Brazil,Upper middle income,2022,14.0675550517504,5,0,5,,,,,Less than half reversed
+BRA,Brazil,Upper middle income,2023,43.0020640164824,5,0,5,,,,,Less than half reversed
+BRA,Brazil,Upper middle income,2024,65.224692978047,5,0,5,Partial recovery,4.0225,12.83,16.8525,Workforce ahead of acute care
+CAN,Canada,High income,2020,57.6410044897945,5,0,5,,,,,Mixed recovery
+CAN,Canada,High income,2021,24.6134772910018,5,0,5,,,,,Less than half reversed
+CAN,Canada,High income,2022,19.9878198577357,5,0,5,,,,,Less than half reversed
+CAN,Canada,High income,2023,60.8010865488801,5,1,5,,,,,Mixed recovery
+CAN,Canada,High income,2024,71.4033730535961,5,0,5,Partial recovery,2.745,6.815,9.56,Mixed recovery
+CHE,Switzerland,High income,2020,58.4449612598373,5,0,5,,,,,Mixed recovery
+CHE,Switzerland,High income,2021,21.9379566070013,5,0,5,,,,,Less than half reversed
+CHE,Switzerland,High income,2022,21.4047063831775,5,0,5,,,,,Less than half reversed
+CHE,Switzerland,High income,2023,54.7357163460408,5,1,5,,,,,Mixed recovery
+CHE,Switzerland,High income,2024,66.800895442817,5,1,5,Partial recovery,2.85125,8.465,11.31625,Mixed recovery
+CHN,China,Upper middle income,2020,75.1928814532882,5,0,5,,,,,Mixed recovery
+CHN,China,Upper middle income,2021,34.6378607242007,5,0,5,,,,,Less than half reversed
+CHN,China,Upper middle income,2022,0,5,0,5,,,,,Less than half reversed
+CHN,China,Upper middle income,2023,38.7277548329722,5,0,5,,,,,Less than half reversed
+CHN,China,Upper middle income,2024,78.2741616539454,5,1,5,Partial recovery,1.25,9.8725,11.1225,Mixed recovery
+DEU,Germany,High income,2020,56.403016805472,5,0,5,,,,,Mixed recovery
+DEU,Germany,High income,2021,18.3520976557092,5,0,5,,,,,Less than half reversed
+DEU,Germany,High income,2022,31.497443418152,5,0,5,,,,,Less than half reversed
+DEU,Germany,High income,2023,69.1074003907497,5,0,5,,,,,Mixed recovery
+DEU,Germany,High income,2024,78.3343272021037,5,1,5,Near recovery,0.0887499999999992,8.8275,8.91625,Mixed recovery
+DNK,Denmark,High income,2020,54.019671787741,5,0,5,,,,,Mixed recovery
+DNK,Denmark,High income,2021,18.3856052928928,5,0,5,,,,,Less than half reversed
+DNK,Denmark,High income,2022,32.5446853725853,5,0,5,,,,,Less than half reversed
+DNK,Denmark,High income,2023,65.6384240613934,5,1,5,,,,,Mixed recovery
+DNK,Denmark,High income,2024,76.9365035817809,5,0,5,Near recovery,0.17375,9.31875,9.4925,Mixed recovery
+EGY,Egypt,Lower middle income,2020,58.8189360116838,5,1,5,,,,,Mixed recovery
+EGY,Egypt,Lower middle income,2021,36.9365658998448,5,0,5,,,,,Less than half reversed
+EGY,Egypt,Lower middle income,2022,20.9589689130282,5,0,5,,,,,Less than half reversed
+EGY,Egypt,Lower middle income,2023,44.7315142566179,5,0,5,,,,,Less than half reversed
+EGY,Egypt,Lower middle income,2024,64.7652232636937,5,0,5,Partial recovery,2.0475,7.14,9.1875,Mixed recovery
+ESP,Spain,High income,2020,59.6924754149099,5,0,5,,,,,Workforce ahead of acute care
+ESP,Spain,High income,2021,23.7618389910047,5,0,5,,,,,Less than half reversed
+ESP,Spain,High income,2022,19.7958045103951,5,0,5,,,,,Less than half reversed
+ESP,Spain,High income,2023,50.504218233875,5,1,5,,,,,Mixed recovery
+ESP,Spain,High income,2024,71.9621042851889,5,1,5,Partial recovery,3.20625,9.10875,12.315,Mixed recovery
+ETH,Ethiopia,Low income,2020,59.5512083018512,5,0,5,,,,,Mixed recovery
+ETH,Ethiopia,Low income,2021,24.8537526252352,5,0,5,,,,,Less than half reversed
+ETH,Ethiopia,Low income,2022,21.3238380005517,5,0,5,,,,,Less than half reversed
+ETH,Ethiopia,Low income,2023,47.8227021041617,5,0,5,,,,,Less than half reversed
+ETH,Ethiopia,Low income,2024,73.8506989420836,5,1,5,Partial recovery,3.895,11.6125,15.5075,Workforce ahead of acute care
+FIN,Finland,High income,2020,52.3243026307286,5,0,5,,,,,Mixed recovery
+FIN,Finland,High income,2021,17.8956875135375,5,0,5,,,,,Less than half reversed
+FIN,Finland,High income,2022,27.5531965871472,5,0,5,,,,,Less than half reversed
+FIN,Finland,High income,2023,72.6789442006253,5,1,5,,,,,Mixed recovery
+FIN,Finland,High income,2024,87.3159704334921,5,2,5,Near recovery,0.0712499999999991,8.38625,8.4575,Workforce ahead of acute care
+FRA,France,High income,2020,47.0408496195098,5,0,5,,,,,Less than half reversed
+FRA,France,High income,2021,15.7414813026995,5,0,5,,,,,Less than half reversed
+FRA,France,High income,2022,20.776486448936,5,0,5,,,,,Less than half reversed
+FRA,France,High income,2023,46.4823142855914,5,1,5,,,,,Less than half reversed
+FRA,France,High income,2024,64.9029790163637,5,1,5,Partial recovery,6.64875,10.19875,16.8475,Mixed recovery
+GBR,United Kingdom,High income,2020,51.40242323924,5,0,5,,,,,Mixed recovery
+GBR,United Kingdom,High income,2021,23.0349164351268,5,0,5,,,,,Less than half reversed
+GBR,United Kingdom,High income,2022,15.2879700433741,5,0,5,,,,,Less than half reversed
+GBR,United Kingdom,High income,2023,36.8013543327629,5,1,5,,,,,Less than half reversed
+GBR,United Kingdom,High income,2024,45.6355267563181,5,1,5,No recovery,7.62168571803968,7.79999671528051,15.4216824333202,Less than half reversed
+IND,India,Lower middle income,2020,51.5598281394172,5,0,5,,,,,Mixed recovery
+IND,India,Lower middle income,2021,19.2709161777039,5,0,5,,,,,Less than half reversed
+IND,India,Lower middle income,2022,18.3573309315791,5,0,5,,,,,Less than half reversed
+IND,India,Lower middle income,2023,48.2368214613726,5,0,5,,,,,Less than half reversed
+IND,India,Lower middle income,2024,68.7839548606094,5,1,5,Partial recovery,3.7075,10.255,13.9625,Mixed recovery
+IRL,Ireland,High income,2020,58.4202244117204,5,1,5,,,,,Mixed recovery
+IRL,Ireland,High income,2021,16.836739625561,5,0,5,,,,,Less than half reversed
+IRL,Ireland,High income,2022,22.3419536740983,5,0,5,,,,,Less than half reversed
+IRL,Ireland,High income,2023,40.0344084582527,5,0,5,,,,,Less than half reversed
+IRL,Ireland,High income,2024,80.5510637984475,5,2,5,Partial recovery,3.51,7.385,10.895,Workforce ahead of acute care
+ITA,Italy,High income,2020,59.2990344377665,5,0,5,,,,,Mixed recovery
+ITA,Italy,High income,2021,13.2971453222631,5,0,5,,,,,Less than half reversed
+ITA,Italy,High income,2022,20.9383457370634,5,0,5,,,,,Less than half reversed
+ITA,Italy,High income,2023,48.9943643364679,5,1,5,,,,,Less than half reversed
+ITA,Italy,High income,2024,69.5912521787621,5,1,5,Partial recovery,4.13125,9.8825,14.01375,Mixed recovery
+JPN,Japan,High income,2020,61.7274983461162,5,0,5,,,,,Mixed recovery
+JPN,Japan,High income,2021,28.5631868057023,5,0,5,,,,,Less than half reversed
+JPN,Japan,High income,2022,0,5,0,5,,,,,Less than half reversed
+JPN,Japan,High income,2023,35.9574374892074,5,0,5,,,,,Less than half reversed
+JPN,Japan,High income,2024,67.7518060228416,5,1,5,Near recovery,0.790000000000001,9.1175,9.9075,Mixed recovery
+KEN,Kenya,Lower middle income,2020,55.855489037341,5,1,5,,,,,Mixed recovery
+KEN,Kenya,Lower middle income,2021,20.6606604576378,5,0,5,,,,,Less than half reversed
+KEN,Kenya,Lower middle income,2022,21.2874082899029,5,0,5,,,,,Less than half reversed
+KEN,Kenya,Lower middle income,2023,50.1991338015999,5,0,5,,,,,Mixed recovery
+KEN,Kenya,Lower middle income,2024,79.1202858031775,5,1,5,Partial recovery,3.4175,10.7675,14.185,Workforce ahead of acute care
+KOR,South Korea,High income,2020,71.9368255161627,5,0,5,,,,,Mixed recovery
+KOR,South Korea,High income,2021,42.077364389153,5,0,5,,,,,Less than half reversed
+KOR,South Korea,High income,2022,0,5,0,5,,,,,Less than half reversed
+KOR,South Korea,High income,2023,47.7932422050945,5,0,5,,,,,Less than half reversed
+KOR,South Korea,High income,2024,80.431441157502,5,2,5,Partial recovery,1.1575,12.72875,13.88625,Mixed recovery
+MEX,Mexico,Upper middle income,2020,65.5690068838036,5,1,5,,,,,Workforce ahead of acute care
+MEX,Mexico,Upper middle income,2021,37.9074737341528,5,0,5,,,,,Less than half reversed
+MEX,Mexico,Upper middle income,2022,18.0485213780693,5,0,5,,,,,Less than half reversed
+MEX,Mexico,Upper middle income,2023,52.4327853850128,5,1,5,,,,,Mixed recovery
+MEX,Mexico,Upper middle income,2024,72.3155454220224,5,1,5,Partial recovery,3.31,10.01,13.32,Acute care ahead of elective access
+MWI,Malawi,Low income,2020,58.7141805429705,5,1,5,,,,,Mixed recovery
+MWI,Malawi,Low income,2021,19.7444989690828,5,0,5,,,,,Less than half reversed
+MWI,Malawi,Low income,2022,19.9873053269695,5,0,5,,,,,Less than half reversed
+MWI,Malawi,Low income,2023,57.7639380964088,5,1,5,,,,,Acute care ahead of elective access
+MWI,Malawi,Low income,2024,72.7160591329885,5,1,5,Partial recovery,4.0075,10.8,14.8075,Mixed recovery
+NGA,Nigeria,Lower middle income,2020,56.2641886935855,5,0,5,,,,,Mixed recovery
+NGA,Nigeria,Lower middle income,2021,27.5131898861798,5,0,5,,,,,Less than half reversed
+NGA,Nigeria,Lower middle income,2022,20.9897631384322,5,0,5,,,,,Less than half reversed
+NGA,Nigeria,Lower middle income,2023,54.6831351416253,5,1,5,,,,,Mixed recovery
+NGA,Nigeria,Lower middle income,2024,72.0158313985235,5,1,5,Partial recovery,2.98,11.3425,14.3225,Mixed recovery
+NLD,Netherlands,High income,2020,55.9173924566377,5,0,5,,,,,Mixed recovery
+NLD,Netherlands,High income,2021,13.7140743845313,5,0,5,,,,,Less than half reversed
+NLD,Netherlands,High income,2022,19.5967800104061,5,0,5,,,,,Less than half reversed
+NLD,Netherlands,High income,2023,53.1757999032097,5,1,5,,,,,Mixed recovery
+NLD,Netherlands,High income,2024,70.6536051567221,5,1,5,Partial recovery,4.80125,9.2525,14.05375,Mixed recovery
+NOR,Norway,High income,2020,58.4857777010933,5,0,5,,,,,Acute care ahead of elective access
+NOR,Norway,High income,2021,30.5456202106626,5,0,5,,,,,Less than half reversed
+NOR,Norway,High income,2022,15.4915759194576,5,0,5,,,,,Less than half reversed
+NOR,Norway,High income,2023,51.7673787667643,5,0,5,,,,,Mixed recovery
+NOR,Norway,High income,2024,83.5969977499476,5,2,5,Near recovery,0.1875,7.7525,7.94,Mixed recovery
+NZL,New Zealand,High income,2020,62.5161099393176,5,0,5,,,,,Acute care ahead of elective access
+NZL,New Zealand,High income,2021,28.0082553295626,5,0,5,,,,,Less than half reversed
+NZL,New Zealand,High income,2022,0,5,0,5,,,,,Less than half reversed
+NZL,New Zealand,High income,2023,42.492682898672,5,0,5,,,,,Less than half reversed
+NZL,New Zealand,High income,2024,65.7873709305568,5,1,5,Near recovery,0.507499999999999,6.2525,6.76,Mixed recovery
+RWA,Rwanda,Low income,2020,52.1585611948535,5,0,5,,,,,Mixed recovery
+RWA,Rwanda,Low income,2021,29.9719103310466,5,0,5,,,,,Less than half reversed
+RWA,Rwanda,Low income,2022,17.4309535189689,5,0,5,,,,,Less than half reversed
+RWA,Rwanda,Low income,2023,64.9169619208359,5,1,5,,,,,Acute care ahead of elective access
+RWA,Rwanda,Low income,2024,77.9799224864388,5,1,5,Partial recovery,2.5425,8.585,11.1275,Acute care ahead of elective access
+SWE,Sweden,High income,2020,56.8490502664771,5,0,5,,,,,Mixed recovery
+SWE,Sweden,High income,2021,16.8872728583501,5,0,5,,,,,Less than half reversed
+SWE,Sweden,High income,2022,31.7601979944841,5,0,5,,,,,Less than half reversed
+SWE,Sweden,High income,2023,57.9998506187907,5,0,5,,,,,Mixed recovery
+SWE,Sweden,High income,2024,67.8780159562551,5,1,5,Near recovery,0.0274999999999999,8.78875,8.81625,Mixed recovery
+TUR,Türkiye,Upper middle income,2020,52.1452053099889,5,0,5,,,,,Mixed recovery
+TUR,Türkiye,Upper middle income,2021,27.944658488563,5,0,5,,,,,Less than half reversed
+TUR,Türkiye,Upper middle income,2022,22.7940444167495,5,0,5,,,,,Less than half reversed
+TUR,Türkiye,Upper middle income,2023,45.6810111797879,5,0,5,,,,,Less than half reversed
+TUR,Türkiye,Upper middle income,2024,66.0019522532569,5,0,5,Partial recovery,3.125,10.4725,13.5975,Mixed recovery
+UGA,Uganda,Low income,2020,66.5580335243206,5,1,5,,,,,Mixed recovery
+UGA,Uganda,Low income,2021,20.1298010381223,5,0,5,,,,,Less than half reversed
+UGA,Uganda,Low income,2022,22.056966825275,5,0,5,,,,,Less than half reversed
+UGA,Uganda,Low income,2023,54.3772514802105,5,1,5,,,,,Mixed recovery
+UGA,Uganda,Low income,2024,64.7410843973069,5,1,5,Partial recovery,3.7,11.2625,14.9625,Mixed recovery
+USA,United States,High income,2020,47.0687820144116,5,0,5,,,,,Less than half reversed
+USA,United States,High income,2021,12.6877524298128,5,0,5,,,,,Less than half reversed
+USA,United States,High income,2022,22.6329583012183,5,0,5,,,,,Less than half reversed
+USA,United States,High income,2023,48.7171630076893,5,1,5,,,,,Less than half reversed
+USA,United States,High income,2024,70.7888515114296,5,1,5,Partial recovery,1.94416569428238,5.79750223425702,7.7416679285394,Mixed recovery
+ZAF,South Africa,Upper middle income,2020,54.6299638900588,5,1,5,,,,,Mixed recovery
+ZAF,South Africa,Upper middle income,2021,16.6841187706253,5,0,5,,,,,Less than half reversed
+ZAF,South Africa,Upper middle income,2022,22.8797602251155,5,0,5,,,,,Less than half reversed
+ZAF,South Africa,Upper middle income,2023,59.8906964645544,5,0,5,,,,,Mixed recovery
+ZAF,South Africa,Upper middle income,2024,75.6490753124484,5,1,5,Partial recovery,3.7875,14.8025,18.59,Mixed recovery

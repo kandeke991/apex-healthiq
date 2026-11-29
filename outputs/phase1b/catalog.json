@@ -1,0 +1,775 @@
+{
+  "data_disclosure": "APEX HealthIQ • Data Source: 10Alytics 2026 Synthetic Scenario (2018–2024) — Simulated figures for analytical evaluation.",
+  "tables": {
+    "acute_icu_by_country": {
+      "file": "tables/acute_icu_by_country.csv",
+      "period": "2018 Q1–2021 Q3",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries; equal-quarter means within each phase",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "Pre-pandemic and acute phases",
+      "limitations": "Patient, visit, discharge and staffed ICU bed denominators are unavailable.",
+      "rows": 32,
+      "units": {
+        "pre_icu_pct": "%",
+        "acute_icu_pct": "%",
+        "change_pp": "percentage points"
+      },
+      "sha256": "8cdfc1131bd7151c64eecbd0510e9429ba6188220acb3bd9a7c7756c9291419e"
+    },
+    "acute_phase_comparison": {
+      "file": "tables/acute_phase_comparison.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries; equal-quarter means within each phase",
+      "weighting_label": "See per-row weighting_label for pooled and individual country results",
+      "filters": "Four phases by country and equal-country headline",
+      "limitations": "Patient, visit, discharge and staffed ICU bed denominators are unavailable.",
+      "rows": 132,
+      "units": {
+        "icu_occupancy_pct": "%",
+        "ed_4hr_pct": "%",
+        "respiratory_illness_pct": "%",
+        "icu_occupancy_change_pp": "percentage points",
+        "icu_occupancy_relative_change_pct": "%",
+        "ed_4hr_change_pp": "percentage points",
+        "ed_4hr_relative_change_pct": "%",
+        "respiratory_illness_change_pp": "percentage points",
+        "respiratory_illness_relative_change_pct": "%"
+      },
+      "sha256": "82891c4648ef5173b0581bda275d685054ba608480df04ecfedf71a0204e8791"
+    },
+    "bed_day_pressure_proxy": {
+      "file": "tables/bed_day_pressure_proxy.csv",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within country",
+      "weighting_label": "Population-weighted regions within each country",
+      "filters": "Mean length of stay scaled to a reference 100 stays",
+      "limitations": "Length of stay, beds, readmissions and ICU occupancy are operational measures. Waste and stock levels are unavailable.",
+      "rows": 224,
+      "units": {
+        "year": "calendar year",
+        "avg_length_of_stay_days": "days",
+        "readmission_30d_pct": "%",
+        "bed_days_per_100_stays_proxy": "bed-days per reference 100 stays"
+      },
+      "sha256": "114392546f242660cc10ca526c3b4111b4b4514e6a61eb1c48fa0671eeee75ee"
+    },
+    "burnout_high_income": {
+      "file": "tables/burnout_high_income.csv",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "United Kingdom and other high-income countries",
+      "limitations": "Observed annual Q4 surveys are used once per region-year.",
+      "rows": 14,
+      "units": {
+        "year": "calendar year",
+        "burnout_index": "index points"
+      },
+      "sha256": "2dea0d3a53c81d053c15f60d3ed59b98e7d3d3ae7372624f6140d5783a185311"
+    },
+    "cancer_by_income": {
+      "file": "tables/cancer_by_income.csv",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "High- and low-income countries only",
+      "limitations": "Recorded illness depends on access, diagnosis and reporting. Crude cardiovascular and cancer rates also depend on age.",
+      "rows": 14,
+      "units": {
+        "year": "calendar year",
+        "cancer_incidence_per_100k": "annualized diagnoses per 100,000 population"
+      },
+      "sha256": "99ca607daa00887c62a7b3c75c178ae48deb4c95e3ea7231ea3fb2ae2c9e7560"
+    },
+    "controlled_estimates": {
+      "file": "tables/controlled_estimates.csv",
+      "period": "2018–2024",
+      "aggregation": "Equal-region observations with country and time controls; region-clustered inference by default",
+      "weighting_label": "Equal-region observations",
+      "filters": "Four outcomes; pooled basic and full adjustment, country-clustered robustness, and income-group fits",
+      "limitations": "Associations in simulated data; omitted case mix and local prices can confound them. Intervals are pointwise.",
+      "rows": 248,
+      "units": {
+        "n": "observations",
+        "clusters": "clusters",
+        "coefficient": "Per row outcome and predictor units; correlations are unitless",
+        "std_error": "Same units as coefficient",
+        "ci_low": "Same units as coefficient",
+        "ci_high": "Same units as coefficient",
+        "p_value": "unitless probability",
+        "r_squared": "proportion (0–1)"
+      },
+      "sha256": "b789611e61e2a7740cfa29e051eb6c5856877dd10f2989dd579bce44bced1855"
+    },
+    "country_annual_overview": {
+      "file": "tables/country_annual_overview.csv",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within country",
+      "weighting_label": "Population-weighted regions within each country",
+      "filters": "Phase 1A country-year benchmark, all countries",
+      "limitations": "Patient, visit, discharge and staffed ICU bed denominators are unavailable. Observed annual Q4 surveys are used once per region-year.",
+      "rows": 224,
+      "units": {
+        "year": "calendar year",
+        "health_spend_per_capita_usd": "annualized USD per person",
+        "beds_per_1000": "beds per 1,000 population",
+        "ed_4hr_pct": "%",
+        "elective_wait_weeks": "weeks",
+        "readmission_30d_pct": "%",
+        "avg_length_of_stay_days": "days",
+        "burnout_index": "index points",
+        "vacancy_rate_pct": "%",
+        "doctors_per_1000": "doctors per 1,000 population",
+        "nurses_per_1000": "nurses and midwives per 1,000 population"
+      },
+      "sha256": "1e685a4046c6743b7575cec0ccbc5b299664310393f19d382f65c625c56495c1"
+    },
+    "country_quarter": {
+      "file": "tables/country_quarter.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Population-weighted regions within country",
+      "weighting_label": "Population-weighted regions within each country",
+      "filters": "All eligible rows in the challenge dataset",
+      "limitations": "Patient, visit, discharge and staffed ICU bed denominators are unavailable. Country values are population-weighted averages of regional median waits.",
+      "rows": 896,
+      "units": {
+        "year": "calendar year",
+        "quarter": "calendar quarter",
+        "beds_per_1000": "beds per 1,000 population",
+        "icu_occupancy_pct": "%",
+        "ed_4hr_pct": "%",
+        "elective_wait_weeks": "weeks",
+        "excess_mortality_per_100k": "quarterly deaths per 100,000 population",
+        "mortality_per_1000": "annualized deaths per 1,000 population",
+        "readmission_30d_pct": "%",
+        "avg_length_of_stay_days": "days",
+        "cardiovascular_prevalence_pct": "%",
+        "diabetes_prevalence_pct": "%",
+        "cancer_incidence_per_100k": "annualized diagnoses per 100,000 population",
+        "respiratory_illness_pct": "%",
+        "health_spend_per_capita_usd": "annualized USD per person"
+      },
+      "sha256": "14b3093d61b0acb31afeb0d190f6bd2c50180c10e95960798ecf40fb11db6a63"
+    },
+    "disease_by_who_region": {
+      "file": "tables/disease_by_who_region.csv",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "Six WHO regions; annual performance",
+      "limitations": "Recorded illness depends on access, diagnosis and reporting. Crude cardiovascular and cancer rates also depend on age. Diabetes is age-adjusted. Two WHO regions have one country each.",
+      "rows": 42,
+      "units": {
+        "year": "calendar year",
+        "cardiovascular_prevalence_pct": "%",
+        "diabetes_prevalence_pct": "%"
+      },
+      "sha256": "ab36ac0cac438a7fa6f4956235525107c129b51659a54fb61dfe8a25632a44dd"
+    },
+    "disease_operational_associations": {
+      "file": "tables/disease_operational_associations.csv",
+      "period": "2018–2024",
+      "aggregation": "Equal-region observations with country and time controls; region-clustered inference by default",
+      "weighting_label": "Equal-region observations",
+      "filters": "Recorded disease terms in the full models for all four operational outcomes",
+      "limitations": "Recorded illness depends on access, diagnosis and reporting. Crude cardiovascular and cancer rates also depend on age. Associations in simulated data; omitted case mix and local prices can confound them. Intervals are pointwise.",
+      "rows": 96,
+      "units": {
+        "n": "observations",
+        "clusters": "clusters",
+        "coefficient": "Per row outcome and predictor units; correlations are unitless",
+        "std_error": "Same units as coefficient",
+        "ci_low": "Same units as coefficient",
+        "ci_high": "Same units as coefficient",
+        "p_value": "unitless probability",
+        "r_squared": "proportion (0–1)"
+      },
+      "sha256": "0db74ef9432ceee6c8a3d5bf232e586a6a07e54ba9480bd48f94a951750f9ce5"
+    },
+    "elective_recovery_quarters": {
+      "file": "tables/elective_recovery_quarters.csv",
+      "period": "2022 Q1–2024 Q4",
+      "aggregation": "Population-weighted regions within country",
+      "weighting_label": "Population-weighted regions within each country",
+      "filters": "Sweden, Norway, Denmark, Finland and Germany",
+      "limitations": "Country values are population-weighted averages of regional median waits.",
+      "rows": 60,
+      "units": {
+        "elective_wait_weeks": "weeks"
+      },
+      "sha256": "e53484191febcd03d3e69ddecf154a08ebea901ea0ccd735105fcf8fa4da31ed"
+    },
+    "elective_recovery_rank": {
+      "file": "tables/elective_recovery_rank.csv",
+      "period": "2019, 2021 and 2024",
+      "aggregation": "Population-weighted regions within country",
+      "weighting_label": "Population-weighted regions within each country",
+      "filters": "All countries; near recovery threshold is one week above baseline",
+      "limitations": "Country values are population-weighted averages of regional median waits.",
+      "rows": 32,
+      "units": {
+        "wait_2019_weeks": "weeks",
+        "wait_2021_weeks": "weeks",
+        "wait_2024_weeks": "weeks",
+        "change_2019_2021_weeks": "weeks",
+        "change_2019_2024_weeks": "weeks",
+        "recovery_gap_weeks": "weeks",
+        "acute_increase_weeks": "weeks",
+        "wait_change_vs_2019_relative_pct": "%",
+        "increase_reversed_pct": "%"
+      },
+      "sha256": "551b76d85859d45a45a32365d846cef91875c3259725eef2101a518b2f486c83"
+    },
+    "elective_wait_by_country": {
+      "file": "tables/elective_wait_by_country.csv",
+      "period": "2019, 2021 and 2024",
+      "aggregation": "Population-weighted regions within country",
+      "weighting_label": "Population-weighted regions within each country",
+      "filters": "Equal-quarter annual means; all countries",
+      "limitations": "Country values are population-weighted averages of regional median waits.",
+      "rows": 32,
+      "units": {
+        "wait_2019_weeks": "weeks",
+        "wait_2021_weeks": "weeks",
+        "wait_2024_weeks": "weeks",
+        "change_2019_2021_weeks": "weeks",
+        "change_2019_2024_weeks": "weeks"
+      },
+      "sha256": "e9de8d7102f0e3768c0b88cd133469540db9e22111123207c6ab90ff4c587da4"
+    },
+    "feature_eligibility": {
+      "file": "tables/feature_eligibility.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Equal-region observations at the stated time grain",
+      "weighting_label": "Unweighted record or metric counts",
+      "filters": "History of four consecutive quarters and previous year's available Q4 survey",
+      "limitations": "Counts eligible historical targets. This is preparation for later modeling.",
+      "rows": 7,
+      "units": {
+        "year": "calendar year",
+        "source_region_quarters": "region-quarters",
+        "eligible_region_quarters": "region-quarters",
+        "excluded_region_quarters": "region-quarters"
+      },
+      "sha256": "ddefcbd121b5e01280e94c7be893be71161625e55014ad4d3defd9c1d8f4ab7a"
+    },
+    "icu_occupancy_recovery": {
+      "file": "tables/icu_occupancy_recovery.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries; equal-quarter means within each phase",
+      "weighting_label": "See per-row weighting_label for pooled and individual country results",
+      "filters": "Pre-pandemic, acute and post-pandemic phases; percent closed needs positive acute rise",
+      "limitations": "Patient, visit, discharge and staffed ICU bed denominators are unavailable.",
+      "rows": 33,
+      "units": {
+        "pre_icu_pct": "%",
+        "acute_icu_pct": "%",
+        "post_icu_pct": "%",
+        "acute_increase_pp": "percentage points",
+        "acute_to_post_reduction_pp": "percentage points",
+        "post_gap_to_pre_pp": "percentage points",
+        "acute_increase_closed_pct": "%"
+      },
+      "sha256": "7783f8fb8cc82d5bdd68a7c5238d7ed7abeb6c5eb74e47bfa9aec1e36e4c6192"
+    },
+    "icu_surge": {
+      "file": "tables/icu_surge.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Equal-region observations at the stated time grain",
+      "weighting_label": "Equal-region observations",
+      "filters": "Country × phase × threshold 80%, 85% or 90%; strict exceedance",
+      "limitations": "Length of stay, beds, readmissions and ICU occupancy are operational measures. Waste and stock levels are unavailable.",
+      "rows": 384,
+      "units": {
+        "surge_observations": "region-quarters",
+        "valid_observations": "region-quarters",
+        "threshold_pct": "%",
+        "surge_proportion": "proportion (0–1)"
+      },
+      "sha256": "48958e99cd6fd2afdc64173c9d685e7e05053335687ee17d66c8338c3a88badc"
+    },
+    "icu_surge_sensitivity": {
+      "file": "tables/icu_surge_sensitivity.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Equal-region observations at the stated time grain",
+      "weighting_label": "Equal-region observations",
+      "filters": "Across country records pooled within phase; thresholds 80%, 85% and 90%",
+      "limitations": "Length of stay, beds, readmissions and ICU occupancy are operational measures. Waste and stock levels are unavailable.",
+      "rows": 12,
+      "units": {
+        "threshold_pct": "%",
+        "surge_observations": "region-quarters",
+        "valid_observations": "region-quarters",
+        "surge_proportion": "proportion (0–1)"
+      },
+      "sha256": "a6e7b19433c1787512c44f3478302bbb114d1a54c678eb88d2eced7a4eb09bd6"
+    },
+    "lagged_operational_associations": {
+      "file": "tables/lagged_operational_associations.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Equal-region observations with country and time controls; region-clustered inference by default",
+      "weighting_label": "Equal-region observations",
+      "filters": "Within-region lags of 1, 2 and 4 quarters or 1 and 2 survey years",
+      "limitations": "Timing is associational. Holm adjustment is within frequency and workforce is never expanded to quarters.",
+      "rows": 10,
+      "units": {
+        "n": "observations",
+        "clusters": "clusters",
+        "coefficient": "Per row outcome and predictor units; correlations are unitless",
+        "std_error": "Same units as coefficient",
+        "ci_low": "Same units as coefficient",
+        "ci_high": "Same units as coefficient",
+        "p_value": "unitless probability",
+        "r_squared": "proportion (0–1)",
+        "lag": "per row lag_unit",
+        "p_holm_within_grain": "unitless probability"
+      },
+      "sha256": "75cdb105e81fa50fc7eb89f93cb7e78924fff2dc499753b1697e7cc1d8fd519f"
+    },
+    "null_category_contrasts": {
+      "file": "tables/null_category_contrasts.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Equal-region observations with country and time controls; region-clustered inference by default",
+      "weighting_label": "Equal-region observations",
+      "filters": "Area categories and quarter labels against their respective model reference",
+      "limitations": "Intervals are pointwise. Joint tests and Holm-adjusted p values are in null_diagnostics.",
+      "rows": 51,
+      "units": {
+        "coefficient": "Per row outcome and predictor units; correlations are unitless",
+        "std_error": "Same units as coefficient",
+        "ci_low": "Same units as coefficient",
+        "ci_high": "Same units as coefficient",
+        "n": "observations",
+        "clusters": "clusters"
+      },
+      "sha256": "59d0697f6617b37df0e95ace4f46f4605272d20979820de2a1302a7b65834b47"
+    },
+    "null_diagnostics": {
+      "file": "tables/null_diagnostics.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Equal-region observations with country and time controls; region-clustered inference by default",
+      "weighting_label": "Equal-region observations",
+      "filters": "Area type, quarter, beds versus readmissions, and doctors versus burnout; Holm across tests",
+      "limitations": "An inconclusive test is compatible with several effect sizes.",
+      "rows": 19,
+      "units": {
+        "statistic": "test statistic, unitless",
+        "p_value": "unitless probability",
+        "df_num": "degrees of freedom",
+        "df_denom": "degrees of freedom",
+        "n": "observations",
+        "clusters": "clusters",
+        "coefficient": "Per row outcome and predictor units; correlations are unitless",
+        "std_error": "Same units as coefficient",
+        "ci_low": "Same units as coefficient",
+        "ci_high": "Same units as coefficient",
+        "p_holm": "unitless probability"
+      },
+      "sha256": "caf29bfcdcc3de0ff8a8932ab77641eb5311bd4e45067f449e17b75478ff5a2a"
+    },
+    "outlier_summary": {
+      "file": "tables/outlier_summary.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Equal-region observations at the stated time grain",
+      "weighting_label": "Unweighted record or metric counts",
+      "filters": "Source, metric, country, income group and phase; Q4 date for surveys",
+      "limitations": "Denominator is valid metric cells. IQR flags do not imply invalid values.",
+      "rows": 98,
+      "units": {
+        "valid_metric_values": "count",
+        "flagged_metric_values": "count",
+        "flagged_percent": "%"
+      },
+      "sha256": "762fa9979b3a8e03e06ee677e7cfeb9958618b3454e002f339d46fd44c2b6adc"
+    },
+    "quarterly_signals": {
+      "file": "tables/quarterly_signals.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "All 28 quarters",
+      "limitations": "Patient, visit, discharge and staffed ICU bed denominators are unavailable.",
+      "rows": 28,
+      "units": {
+        "year": "calendar year",
+        "quarter": "calendar quarter",
+        "icu_occupancy_pct": "%",
+        "ed_4hr_pct": "%",
+        "respiratory_illness_pct": "%"
+      },
+      "sha256": "bbb4bf7e5edfd5d52daa8832d33ab119e53971aba0419d32681eace728ba9751"
+    },
+    "resource_pressure_by_region": {
+      "file": "tables/resource_pressure_by_region.csv",
+      "period": "2018–2024",
+      "aggregation": "Equal-region observations compared with equal-country peer means",
+      "weighting_label": "Equal-region counts against equal-country peer benchmarks",
+      "filters": "Peer set excludes the region's country and matches income group and year",
+      "limitations": "Length of stay, beds, readmissions and ICU occupancy are operational measures. Waste and stock levels are unavailable.",
+      "rows": 1484,
+      "units": {
+        "system_id": "identifier",
+        "year": "calendar year",
+        "avg_length_of_stay_days": "days",
+        "readmission_30d_pct": "%",
+        "beds_per_1000": "beds per 1,000 population",
+        "health_spend_per_capita_usd": "annualized USD per person",
+        "avg_length_of_stay_days_peer": "days",
+        "readmission_30d_pct_peer": "%",
+        "peer_countries": "count",
+        "stay_gap_days": "days",
+        "readmission_gap_pp": "percentage points",
+        "bed_days_per_100_stays_proxy": "bed-days per reference 100 stays",
+        "surge_quarters": "quarters",
+        "valid_quarters": "quarters",
+        "surge_proportion": "proportion (0–1)"
+      },
+      "sha256": "ede2ebfa5ef442eca7b0e6f31e1dca069358705c3561cdac0998028436313275"
+    },
+    "respiratory_phases": {
+      "file": "tables/respiratory_phases.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries; equal-quarter means within each phase",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "All four phases; pre-pandemic is the reference",
+      "limitations": "Recorded illness depends on access, diagnosis and reporting. Crude cardiovascular and cancer rates also depend on age.",
+      "rows": 4,
+      "units": {
+        "respiratory_illness_pct": "%",
+        "change_to_pre_pp": "percentage points"
+      },
+      "sha256": "e9e89869da4e8dada4a21d2ed9332951e583c900bc7086f9cb498b4995a2b90a"
+    },
+    "signal_peak_timing": {
+      "file": "tables/signal_peak_timing.csv",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "Calendar-quarter extrema for ICU, ED and waits; workforce extrema from Q4 surveys",
+      "limitations": "Observed timing does not establish causality.",
+      "rows": 5,
+      "units": {
+        "quarters_from_icu_peak": "quarters"
+      },
+      "sha256": "00904397f003427977cf484ef5776ae6c9e985309256195deacbf1a26b045deb"
+    },
+    "spending_by_country": {
+      "file": "tables/spending_by_country.csv",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within country; equal-year average",
+      "weighting_label": "Population-weighted regions within each country",
+      "filters": "All countries and the latest year",
+      "limitations": "Annualized nominal USD per person. Purchasing power and service volume are unavailable.",
+      "rows": 32,
+      "units": {
+        "health_spend_per_capita_usd": "annualized USD per person",
+        "spend_latest_annualized_usd": "annualized USD per person"
+      },
+      "sha256": "e6ddad6d9a6ff014c455289f6e5be5a9ecd19a2edf0b0cf1269fe3bfb3c483b1"
+    },
+    "spending_peer_groups": {
+      "file": "tables/spending_peer_groups.csv",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "By supplied income group or healthcare financing label; equal-country each year",
+      "limitations": "Financing categories are editorial. One group contains a single country. Spending is nominal USD.",
+      "rows": 63,
+      "units": {
+        "year": "calendar year",
+        "health_spend_per_capita_usd": "annualized USD per person",
+        "beds_per_1000": "beds per 1,000 population",
+        "ed_4hr_pct": "%",
+        "elective_wait_weeks": "weeks",
+        "readmission_30d_pct": "%",
+        "avg_length_of_stay_days": "days",
+        "burnout_index": "index points",
+        "vacancy_rate_pct": "%",
+        "doctors_per_1000": "doctors per 1,000 population",
+        "nurses_per_1000": "nurses and midwives per 1,000 population",
+        "countries": "count"
+      },
+      "sha256": "28eafe130e07ae85d40d88c9811bfb81afa1ac3484243b2ca7dd10842b044fa2"
+    },
+    "staffing_annual_trends": {
+      "file": "tables/staffing_annual_trends.csv",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "All annual Q4 surveys",
+      "limitations": "Observed annual Q4 surveys are used once per region-year.",
+      "rows": 7,
+      "units": {
+        "year": "calendar year",
+        "burnout_index": "index points",
+        "vacancy_rate_pct": "%",
+        "doctors_per_1000": "doctors per 1,000 population",
+        "nurses_per_1000": "nurses and midwives per 1,000 population"
+      },
+      "sha256": "4aeb58eed76ef06ec7bce52532b76d161c8967fb9b777fcf7a7fdf84854ad65b"
+    },
+    "uk_eu_annual": {
+      "file": "tables/uk_eu_annual.csv",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "United Kingdom versus the ten EU members in the data; 2019 UK baseline",
+      "limitations": "Country values are population-weighted averages of regional median waits. Nominal USD and annual Q4 vacancies.",
+      "rows": 7,
+      "units": {
+        "year": "calendar year",
+        "uk_wait_weeks": "weeks",
+        "uk_wait_vs_2019_weeks": "weeks",
+        "eu_wait_weeks": "weeks",
+        "uk_spend_usd": "annualized USD per person",
+        "eu_spend_usd": "annualized USD per person",
+        "uk_vacancy_pct": "%",
+        "eu_vacancy_pct": "%",
+        "wait_gap_weeks": "weeks",
+        "spend_gap_usd": "annualized USD per person",
+        "vacancy_gap_pp": "percentage points"
+      },
+      "sha256": "958cf53bc468c583b6be2464b1182a4990d8e97bdf8c01fe45aa847fed2b7824"
+    },
+    "vacancy_burnout_correlations": {
+      "file": "tables/vacancy_burnout_correlations.csv",
+      "period": "2018–2024",
+      "aggregation": "Equal-region observations at the stated time grain",
+      "weighting_label": "Equal-region observations",
+      "filters": "Complete vacancy and burnout pairs; Pearson and Spearman",
+      "limitations": "95% region-block bootstrap intervals. Pooled correlations include between-region and time variation.",
+      "rows": 2,
+      "units": {
+        "coefficient": "correlation (unitless)",
+        "ci_low": "correlation (unitless)",
+        "ci_high": "correlation (unitless)",
+        "n": "observations",
+        "clusters": "clusters"
+      },
+      "sha256": "18a2afd0cbea882d627ace78f92dbade50091e53dd5b7521f843d4678924c90a"
+    },
+    "vacancy_burnout_points": {
+      "file": "tables/vacancy_burnout_points.csv",
+      "period": "2018–2024",
+      "aggregation": "Equal-region observations at the stated time grain",
+      "weighting_label": "Equal-region observations",
+      "filters": "All region-year survey pairs",
+      "limitations": "Observed annual Q4 surveys are used once per region-year.",
+      "rows": 1484,
+      "units": {
+        "system_id": "identifier",
+        "year": "calendar year",
+        "vacancy_rate_pct": "%",
+        "burnout_index": "index points"
+      },
+      "sha256": "b04bdecd032f38fa519fb807c1271d091a86c2781e8c8faaa27fe668ca46d27d"
+    },
+    "workforce_annual": {
+      "file": "tables/workforce_annual.csv",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "filters": "All Q4 surveys",
+      "limitations": "Observed annual Q4 surveys are used once per region-year.",
+      "rows": 7,
+      "units": {
+        "year": "calendar year",
+        "burnout_index": "index points",
+        "vacancy_rate_pct": "%"
+      },
+      "sha256": "bb65451b9cfb8bbdc53880274654d150ace0d12b7ef932a921dd5d9e51354e2f"
+    }
+  },
+  "figures": {
+    "capacity.png": {
+      "primary_source_table": "quarterly_signals",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "filters": "All 28 quarters",
+      "limitations": "Patient, visit, discharge and staffed ICU bed denominators are unavailable.",
+      "units": {
+        "year": "calendar year",
+        "quarter": "calendar quarter",
+        "icu_occupancy_pct": "%",
+        "ed_4hr_pct": "%",
+        "respiratory_illness_pct": "%"
+      },
+      "caption": "Source: 10Alytics Simulated Health Dataset (2018–2024)",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "companion_tables": {},
+      "sha256": "1940fd3b275ba49d16b670ae8845ca8d567dce0077cd777bd286a04a18d85754"
+    },
+    "elective_recovery.png": {
+      "primary_source_table": "elective_recovery_quarters",
+      "period": "2022 Q1–2024 Q4",
+      "aggregation": "Population-weighted regions within country",
+      "filters": "Sweden, Norway, Denmark, Finland and Germany",
+      "limitations": "Country values are population-weighted averages of regional median waits.",
+      "units": {
+        "elective_wait_weeks": "weeks"
+      },
+      "caption": "Source: 10Alytics Simulated Health Dataset (2018–2024)",
+      "weighting_label": "Population-weighted regions within each country",
+      "companion_tables": {},
+      "sha256": "a04eabab77dfe39aff36aeb191cc24b6cf0fd60f2fdd5106ce6c4565bfa6c5c7"
+    },
+    "uk_eu.png": {
+      "primary_source_table": "uk_eu_annual",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "filters": "United Kingdom versus the ten EU members in the data; 2019 UK baseline",
+      "limitations": "Country values are population-weighted averages of regional median waits. Nominal USD and annual Q4 vacancies.",
+      "units": {
+        "year": "calendar year",
+        "uk_wait_weeks": "weeks",
+        "uk_wait_vs_2019_weeks": "weeks",
+        "eu_wait_weeks": "weeks",
+        "uk_spend_usd": "annualized USD per person",
+        "eu_spend_usd": "annualized USD per person",
+        "uk_vacancy_pct": "%",
+        "eu_vacancy_pct": "%",
+        "wait_gap_weeks": "weeks",
+        "spend_gap_usd": "annualized USD per person",
+        "vacancy_gap_pp": "percentage points"
+      },
+      "caption": "Source: 10Alytics Simulated Health Dataset (2018–2024)",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "companion_tables": {},
+      "sha256": "33befa71e2b1c46b9ca1576742c91b60edff0b8b56336971cbdea3fc52566b17"
+    },
+    "workforce.png": {
+      "primary_source_table": "vacancy_burnout_points",
+      "period": "2018–2024",
+      "aggregation": "Equal-region observations at the stated time grain",
+      "filters": "All region-year survey pairs",
+      "limitations": "Observed annual Q4 surveys are used once per region-year.",
+      "units": {
+        "system_id": "identifier",
+        "year": "calendar year",
+        "vacancy_rate_pct": "%",
+        "burnout_index": "index points"
+      },
+      "caption": "Source: 10Alytics Simulated Health Dataset (2018–2024)",
+      "weighting_label": "Equal-region survey points and equal-country annual averages",
+      "companion_tables": {
+        "workforce_annual": {
+          "file": "tables/workforce_annual.csv",
+          "period": "2018–2024",
+          "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+          "weighting_label": "Equal-country average of population-weighted regional estimates",
+          "filters": "All Q4 surveys",
+          "limitations": "Observed annual Q4 surveys are used once per region-year.",
+          "rows": 7,
+          "units": {
+            "year": "calendar year",
+            "burnout_index": "index points",
+            "vacancy_rate_pct": "%"
+          },
+          "sha256": "bb65451b9cfb8bbdc53880274654d150ace0d12b7ef932a921dd5d9e51354e2f"
+        }
+      },
+      "sha256": "86b898bda804fd4aca5650994c91901f9c826816feca92a33e72c576ee14fe65"
+    },
+    "disease.png": {
+      "primary_source_table": "disease_by_who_region",
+      "period": "2018–2024",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "filters": "Six WHO regions; annual performance",
+      "limitations": "Recorded illness depends on access, diagnosis and reporting. Crude cardiovascular and cancer rates also depend on age. Diabetes is age-adjusted. Two WHO regions have one country each.",
+      "units": {
+        "year": "calendar year",
+        "cardiovascular_prevalence_pct": "%",
+        "diabetes_prevalence_pct": "%"
+      },
+      "caption": "Source: 10Alytics Simulated Health Dataset (2018–2024)",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "companion_tables": {
+        "cancer_by_income": {
+          "file": "tables/cancer_by_income.csv",
+          "period": "2018–2024",
+          "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+          "weighting_label": "Equal-country average of population-weighted regional estimates",
+          "filters": "High- and low-income countries only",
+          "limitations": "Recorded illness depends on access, diagnosis and reporting. Crude cardiovascular and cancer rates also depend on age.",
+          "rows": 14,
+          "units": {
+            "year": "calendar year",
+            "cancer_incidence_per_100k": "annualized diagnoses per 100,000 population"
+          },
+          "sha256": "99ca607daa00887c62a7b3c75c178ae48deb4c95e3ea7231ea3fb2ae2c9e7560"
+        }
+      },
+      "sha256": "7431eb9cb2c8107c5f58d89c18fb975ef95978dfc0cdcdff88e98bfbf9cb1c61"
+    },
+    "surge_sensitivity.png": {
+      "primary_source_table": "icu_surge_sensitivity",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Equal-region observations at the stated time grain",
+      "filters": "Across country records pooled within phase; thresholds 80%, 85% and 90%",
+      "limitations": "Length of stay, beds, readmissions and ICU occupancy are operational measures. Waste and stock levels are unavailable.",
+      "units": {
+        "threshold_pct": "%",
+        "surge_observations": "region-quarters",
+        "valid_observations": "region-quarters",
+        "surge_proportion": "proportion (0–1)"
+      },
+      "caption": "Source: 10Alytics Simulated Health Dataset (2018–2024)",
+      "weighting_label": "Equal-region observations",
+      "companion_tables": {},
+      "sha256": "f2521efece56dc518b26cccbf93a11b129b58f44eee07ac58dad0ce6a9eb3914"
+    },
+    "elective_gap.png": {
+      "primary_source_table": "elective_recovery_rank",
+      "period": "2019, 2021 and 2024",
+      "aggregation": "Population-weighted regions within country",
+      "filters": "All countries; near recovery threshold is one week above baseline The eight smallest and eight largest 2024 gaps to 2019.",
+      "limitations": "Country values are population-weighted averages of regional median waits.",
+      "units": {
+        "wait_2019_weeks": "weeks",
+        "wait_2021_weeks": "weeks",
+        "wait_2024_weeks": "weeks",
+        "change_2019_2021_weeks": "weeks",
+        "change_2019_2024_weeks": "weeks",
+        "recovery_gap_weeks": "weeks",
+        "acute_increase_weeks": "weeks",
+        "wait_change_vs_2019_relative_pct": "%",
+        "increase_reversed_pct": "%"
+      },
+      "caption": "Source: 10Alytics Simulated Health Dataset (2018–2024)",
+      "weighting_label": "Population-weighted regions within each country",
+      "companion_tables": {},
+      "sha256": "082d251455cf127e01534f5ab534a129949107116f4cf84fda6f5278b96f2751"
+    },
+    "outlier_metrics.png": {
+      "primary_source_table": "outlier_summary",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Equal-region observations at the stated time grain",
+      "filters": "Source, metric, country, income group and phase; Q4 date for surveys The ten metrics with the most flags.",
+      "limitations": "Denominator is valid metric cells. IQR flags do not imply invalid values.",
+      "units": {
+        "valid_metric_values": "count",
+        "flagged_metric_values": "count",
+        "flagged_percent": "%"
+      },
+      "caption": "Source: 10Alytics Simulated Health Dataset (2018–2024)",
+      "weighting_label": "Unweighted record or metric counts",
+      "companion_tables": {},
+      "sha256": "3572c89f8348b141cf7ced2cf77f705ac258a84096ef26ff9e1719d3b10c4781"
+    },
+    "peak_timing.png": {
+      "primary_source_table": "signal_peak_timing",
+      "period": "2018 Q1–2024 Q4",
+      "aggregation": "Population-weighted regions within each country, then equal-country across countries",
+      "filters": "Calendar-quarter extrema for ICU, ED and waits; workforce extrema from Q4 surveys",
+      "limitations": "Observed timing does not establish causality.",
+      "units": {
+        "quarters_from_icu_peak": "quarters"
+      },
+      "caption": "Source: 10Alytics Simulated Health Dataset (2018–2024)",
+      "weighting_label": "Equal-country average of population-weighted regional estimates",
+      "companion_tables": {},
+      "sha256": "7a9ed27a8cd0e727a3e3c8eec1156dd7b9673d965451201d7c8d81776b3e4bb1"
+    }
+  },
+  "provisional_findings_sha256": "bcaf8e68e9affcc0aed707d527bbb32689a5c74913d184188e542d2dc4ad7c63"
+}
