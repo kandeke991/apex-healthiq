@@ -70,8 +70,15 @@ def _board_briefing(store, claims):
                            "APEX-HealthIQ-executive-briefing.md", "text/markdown", on_click="ignore",
                            icon=":material/download:")
     st.subheader("Five verified discoveries")
-    card_grid([(published_stat(claim), claim["headline"], f'{claim["evidence_tier"]} · {claim["period"]}',
-                f"{claim['value']} {claim['display_unit']}") for claim in claims], columns=5)
+    card_grid([
+        (
+            published_stat(claim),
+            claim["headline"],
+            f'{claim["evidence_tier"]} · {claim["period"]}',
+            f"{claim['claim_id']} · {claim['value']} {claim['display_unit']}",
+        )
+        for claim in claims
+    ], columns=5)
     if capacity:
         outcome = capacity["calculated_outcomes"]
         st.subheader("Capacity and sustainability scenario")
