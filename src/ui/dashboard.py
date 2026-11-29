@@ -27,6 +27,34 @@ def _intelligence(store):
 
 def _board_briefing(store, claims):
     capacity = None
+    coverage = store.get_claim("F-01")["calculated_value"]
+    with st.container(key="executive_period_strip"):
+        st.markdown(
+            '<div class="apex-period-strip">'
+            f'<div><span>Study period</span><strong>{config.STUDY_START[:4]}–{config.STUDY_END[:4]}</strong></div>'
+            f'<div><span>Coverage</span><strong>{coverage["country.csv"]} countries</strong></div>'
+            f'<div><span>Health regions</span><strong>{coverage["health_system.csv"]}</strong></div>'
+            f'<div><span>Observed quarters</span><strong>{coverage["date.csv"]}</strong></div>'
+            '</div>',
+            unsafe_allow_html=True,
+        )
+    steps = (
+        ("01", "Identify", "Capacity strain"),
+        ("02", "Compare", "Pandemic recovery"),
+        ("03", "Explain", "Workforce and spending"),
+        ("04", "Forecast", "Future access"),
+        ("05", "Act", "Recovery scenarios"),
+    )
+    with st.container(key="executive_decision_path"):
+        st.markdown(
+            '<div class="apex-decision-path">'
+            + "".join(
+                f'<div><span>{number}</span><strong>{title}</strong><small>{description}</small></div>'
+                for number, title, description in steps
+            )
+            + "</div>",
+            unsafe_allow_html=True,
+        )
     with st.container(key="card_slot_board"), st.container(border=True, key="panel_board_briefing"):
         st.subheader("Board recommendation")
         st.write(BOARD_RECOMMENDATION)
@@ -42,7 +70,7 @@ def _board_briefing(store, claims):
                            "APEX-HealthIQ-executive-briefing.md", "text/markdown", on_click="ignore",
                            icon=":material/download:")
     st.subheader("Five verified discoveries")
-    card_grid([(published_stat(claim), claim["headline"], claim["period"],
+    card_grid([(published_stat(claim), claim["headline"], f'{claim["evidence_tier"]} · {claim["period"]}',
                 f"{claim['value']} {claim['display_unit']}") for claim in claims], columns=5)
     if capacity:
         outcome = capacity["calculated_outcomes"]
@@ -50,7 +78,7 @@ def _board_briefing(store, claims):
         share = capacity["assumptions"]["gap_closure"]
         released = outcome["bed_days_released"]
         card_grid([(compact_number(released), "Projected annual bed-days released",
-                    f"{share:.0%} peer gap closure · {outcome['regions']} regions · fixed volume", released)], columns=2)
+                    f"Scenario projection · {share:.0%} peer gap closure · {outcome['regions']} regions · fixed volume", released)], columns=2)
         st.caption("Review staffing, readmissions, inventory and metered resource use before applying these projections at a facility.")
         st.markdown("[Explore the Capacity Recovery Engine](./capacity-recovery-engine) · "
                     "[Explore sustainability and procurement](./sustainability-and-procurement)")
