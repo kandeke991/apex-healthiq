@@ -37,29 +37,6 @@ def welcome(dashboard):
         (f"{coverage['date.csv']:,}", "Calendar quarters"),
     ])
 
-    st.subheader("Choose your starting point")
-    roles = (
-        ("Health Authority", "Compare national trends, pandemic recovery and resource allocation.", "public", "./executive-dashboard"),
-        ("Hospital Administrator", "Review capacity strain, workforce pressure and regional interventions.", "monitor_heart", "./capacity-and-recovery"),
-        ("Evidence Analyst", "Inspect claim calculations, assumptions, confidence and methodology.", "fact_check", "./evidence-inspector"),
-    )
-    for column, (title, description, icon, target) in zip(st.columns(3), roles):
-        with column, st.container(key=f"card_slot_role_{icon}"), st.container(border=True, key=f"panel_role_{icon}"):
-            st.markdown(f":material/{icon}: **{title}**")
-            st.caption(description)
-            st.markdown(f'<a class="apex-inline-link" href="{target}">Open workspace <span aria-hidden="true">→</span></a>', unsafe_allow_html=True)
-
-    st.subheader("Explore the platform")
-    options = (
-        ("Capacity and Recovery", "Compare ICU occupancy, emergency access and elective waits.", "monitor_heart", "./capacity-and-recovery"),
-        ("Workforce Intelligence", "Follow staffing pressure through annual vacancy and burnout surveys.", "groups", "./workforce-intelligence"),
-        ("Evidence Inspector", "Trace individual findings to their source, weighting and limitations.", "fact_check", "./evidence-inspector"),
-    )
-    for column, (title, description, icon, target) in zip(st.columns(3), options):
-        with column, st.container(key=f"card_slot_home_{icon}"), st.container(border=True, key=f"panel_home_{icon}"):
-            st.markdown(f":material/{icon}: **{title}**")
-            st.caption(description)
-            st.markdown(f'[Open workspace <span aria-hidden="true">→</span>]({target})')
     st.markdown(f'<section class="apex-disclosure" aria-label="Data disclosure">'
                 f'{escape(config.SYNTHETIC_EXPLANATION)}</section>', unsafe_allow_html=True)
     end_page()
