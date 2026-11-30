@@ -17,7 +17,7 @@
 .stApp:has(.st-key-welcome_hero) :is([data-testid="stSidebar"], [data-testid="stExpandSidebarButton"], [data-testid="stSidebarCollapsedControl"]) {
   display: none;
 }
-[data-testid="stMainBlockContainer"] { max-width: 1510px; padding: 2.7rem 2.5rem 1rem; }
+[data-testid="stMainBlockContainer"] { max-width: 1510px; padding: 1.8rem 2.5rem 1rem; }
 [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] {
   gap: .9rem;
 }
@@ -87,12 +87,12 @@
 .stApp h3 { letter-spacing: -.02em; font-size: 1.13rem; padding: .14em 0; }
 .st-key-welcome_hero, .st-key-workspace_pending {
   background: var(--apex-white); border: 1px solid var(--apex-border);
-  border-radius: 23px; padding: clamp(1.25rem, 3.1vw, 3rem); box-shadow: var(--apex-shadow);
+  border-radius: 23px; padding: clamp(1.1rem, 2.2vw, 2rem); box-shadow: var(--apex-shadow);
 }
 .st-key-welcome_hero [data-testid="stHorizontalBlock"] { align-items: center; }
 .apex-product { font-size: 1.1rem; font-weight: 750; color: var(--apex-charcoal); margin: 1.05rem 0 .4rem; }
 .st-key-welcome_hero .apex-hero-title {
-  padding: 0; margin: 0; font-size: clamp(2.75rem, 5.25vw, 5.45rem);
+  padding: 0; margin: 0; font-size: clamp(2.35rem, 4.4vw, 4.75rem);
   color: var(--apex-charcoal); font-weight: 850; line-height: .99; letter-spacing: -.063em; text-wrap: balance;
 }
 .st-key-welcome_hero .apex-hero-title span { color: #b74000; }
@@ -102,7 +102,7 @@
   background: radial-gradient(circle at 50% 55%, #fff2e8 0 55%, #fff 55.2%);
   border-radius: 22px; justify-items: center; overflow: hidden;
 }
-.st-key-hero_art [data-testid="stImage"] img { object-fit: contain; max-height: 410px; mix-blend-mode: multiply; }
+.st-key-hero_art [data-testid="stImage"] img { object-fit: contain; max-height: 330px; mix-blend-mode: multiply; }
 .st-key-enter_platform { max-width: 15rem; }
 .st-key-enter_platform [data-testid="stPageLink-NavLink"] {
   justify-content: center; padding: .63rem .85rem; border-radius: 9px;
@@ -157,13 +157,13 @@
 .apex-coverage-carousel {
   position: relative;
   width: 100%;
-  height: 112px;
-  margin: .625rem 0 .55rem;
+  height: 98px;
+  margin: .45rem 0 .35rem;
 }
 .apex-coverage-track {
   position: relative;
   width: 100%;
-  height: 92px;
+  height: 78px;
 }
 .apex-coverage-pair {
   position: absolute;
@@ -182,7 +182,7 @@
   animation: apex-coverage-pair-2 16s cubic-bezier(.22, 1, .36, 1) infinite;
 }
 .apex-coverage-card {
-  height: 92px;
+  height: 78px;
   box-sizing: border-box;
   padding: 1rem;
   background: var(--apex-white);
@@ -448,10 +448,25 @@
   .apex-grid-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
-  [data-testid="stMainBlockContainer"] { padding: 3.3rem .95rem 1rem; }
+  [data-testid="stMainBlockContainer"] { padding: 1.2rem .75rem .8rem; }
   .apex-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .st-key-welcome_hero .apex-hero-title { font-size: clamp(2.6rem, 10vw, 4.25rem); }
-  .st-key-hero_art [data-testid="stImage"] img { max-height: 250px; }
+  .st-key-welcome_hero { padding: 1rem; border-radius: 17px; }
+  .st-key-welcome_hero [data-testid="stHorizontalBlock"] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(110px, .48fr);
+  }
+  .st-key-welcome_hero .apex-hero-title { font-size: clamp(1.9rem, 8.5vw, 3rem); }
+  .st-key-welcome_hero .apex-hero-subtitle { font-size: .9rem; margin-top: .65rem; }
+  .stApp p.apex-hero-description { font-size: .78rem; margin-bottom: .65rem; }
+  .st-key-enter_platform { max-width: 12rem; }
+  .st-key-enter_platform [data-testid="stPageLink-NavLink"] { min-height: 38px; padding: .45rem .55rem; }
+  .st-key-hero_art [data-testid="stImage"] img { max-height: 180px; }
+  .apex-coverage-carousel { height: 86px; margin-top: .35rem; }
+  .apex-coverage-track { height: 68px; }
+  .apex-coverage-pair { gap: .5rem; }
+  .apex-coverage-card { height: 68px; padding: .68rem; border-radius: 11px; }
+  .apex-coverage-value { font-size: 1.28rem; }
+  .apex-coverage-label { font-size: .72rem; margin-top: .28rem; }
   .apex-period-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: .55rem; }
   .apex-period-strip > div:nth-child(2) { border-right: 0; }
   .apex-decision-path { grid-template-columns: repeat(2, minmax(0, 1fr)); }

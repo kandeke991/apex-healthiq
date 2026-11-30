@@ -107,7 +107,11 @@ def render():
         with column, st.container(key=f"card_slot_role_{icon}"), st.container(border=True, key=f"panel_role_{icon}"):
             st.markdown(f":material/{icon}: **{title}**")
             st.caption(description)
-            st.markdown(f'<a class="apex-inline-link" href="{target}">Open workspace <span aria-hidden="true">→</span></a>', unsafe_allow_html=True)
+            st.markdown(
+                f'<a class="apex-inline-link" href="{target}" target="_self" '
+                'rel="noopener">Open workspace <span aria-hidden="true">→</span></a>',
+                unsafe_allow_html=True,
+            )
     _board_briefing(store, claims)
     if store.has_models:
         _intelligence(store)
