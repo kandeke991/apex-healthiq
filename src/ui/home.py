@@ -4,7 +4,7 @@ import streamlit as st
 
 from src import config
 
-from .components import card_grid, end_page
+from .components import end_page
 from .data import evidence, table
 
 
@@ -30,12 +30,39 @@ def welcome(dashboard):
     st.subheader("Dataset coverage")
     coverage = store.get_claim("F-01")["calculated_value"]
     years = table(store, "country_annual_overview")["year"].nunique()
-    card_grid([
-        (f"{coverage['country.csv']:,}", "Countries"),
-        (f"{coverage['health_system.csv']:,}", "Healthcare regions"),
-        (str(years), "Years of healthcare data"),
-        (f"{coverage['date.csv']:,}", "Calendar quarters"),
-    ])
+    pairs = (
+        (
+            (f"{coverage['country.csv']:,}", "Countries"),
+            (f"{coverage['health_system.csv']:,}", "Healthcare regions"),
+        ),
+        (
+            (str(years), "Years of healthcare data"),
+            (f"{coverage['date.csv']:,}", "Calendar quarters"),
+        ),
+    )
+    pair_html = []
+    for pair_index, pair in enumerate(pairs):
+        cards = "".join(
+            f'<article class="apex-coverage-card apex-coverage-card-{card_index + 1}">'
+            f'<div class="apex-coverage-value">{escape(str(value))}</div>'
+            f'<div class="apex-coverage-label">{escape(label)}</div>'
+            '</article>'
+            for card_index, (value, label) in enumerate(pair)
+        )
+        pair_html.append(
+            f'<div class="apex-coverage-pair apex-coverage-pair-{pair_index + 1}" '
+            f'aria-label="Dataset coverage pair {pair_index + 1} of {len(pairs)}">{cards}</div>'
+        )
+    st.markdown(
+        '<div class="apex-coverage-carousel" aria-live="polite">'
+        f'<div class="apex-coverage-track">{"".join(pair_html)}</div>'
+        '<div class="apex-coverage-pagination" aria-hidden="true">'
+        '<span class="apex-coverage-dot apex-coverage-dot-1"></span>'
+        '<span class="apex-coverage-dot apex-coverage-dot-2"></span>'
+        '</div>'
+        '</div>',
+        unsafe_allow_html=True,
+    )
 
     st.markdown(f'<section class="apex-disclosure" aria-label="Data disclosure">'
                 f'{escape(config.SYNTHETIC_EXPLANATION)}</section>', unsafe_allow_html=True)
