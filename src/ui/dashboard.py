@@ -87,8 +87,6 @@ def _board_briefing(store, claims):
         card_grid([(compact_number(released), "Projected annual bed-days released",
                     f"Scenario projection · {share:.0%} peer gap closure · {outcome['regions']} regions · fixed volume", released)], columns=2)
         st.caption("Review staffing, readmissions, inventory and metered resource use before applying these projections at a facility.")
-        st.markdown("[Explore the Capacity Recovery Engine](./capacity-recovery-engine) · "
-                    "[Explore sustainability and procurement](./sustainability-and-procurement)")
 
 
 def render():
@@ -97,21 +95,6 @@ def render():
     heading("Executive Dashboard",
             f"Compare healthcare capacity, access and staffing from {config.STUDY_START[:4]} to {config.STUDY_END[:4]}.",
             "Overview")
-    st.subheader("Choose your starting point")
-    roles = (
-        ("Health Authority", "Compare national trends, pandemic recovery and resource allocation.", "public", "./global-intelligence"),
-        ("Hospital Administrator", "Review capacity strain, workforce pressure and regional interventions.", "monitor_heart", "./capacity-and-recovery"),
-        ("Evidence Analyst", "Inspect claim calculations, assumptions, confidence and methodology.", "fact_check", "./evidence-inspector"),
-    )
-    for column, (title, description, icon, target) in zip(st.columns(3), roles):
-        with column, st.container(key=f"card_slot_role_{icon}"), st.container(border=True, key=f"panel_role_{icon}"):
-            st.markdown(f":material/{icon}: **{title}**")
-            st.caption(description)
-            st.markdown(
-                f'<a class="apex-inline-link" href="{target}" target="_self" '
-                'rel="noopener">Open workspace <span aria-hidden="true">→</span></a>',
-                unsafe_allow_html=True,
-            )
     _board_briefing(store, claims)
     if store.has_models:
         _intelligence(store)
